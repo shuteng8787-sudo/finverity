@@ -1,16 +1,16 @@
 {
   "schema_version": "finverity-b3-v1",
-  "generated_at": "2026-12-22T18:01:07Z",
+  "generated_at": "2026-12-22T18:01:47Z",
   "metaculus_mode": "dry_run_ready",
   "today_count": 25,
-  "new_commitments": 6,
+  "new_commitments": 0,
   "ledger_total": 31,
   "resolved_count": 0,
   "rolling_brier_score": null,
   "forecasts": [
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7547086",
       "question": "Boxing: Jake Paul vs. Cédric Doumbé",
       "end_date": "2026-12-25",
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "666861",
       "question": "Trump out as President before 2027?",
       "end_date": "2027-01-01",
@@ -34,7 +34,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7969050",
       "question": "Valorant: BBL Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
       "end_date": "2026-12-22",
@@ -46,7 +46,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "561974",
       "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
       "end_date": "2028-11-08",
@@ -58,7 +58,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "3215012",
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "end_date": "2027-01-28",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "2772258",
       "question": "Will Spider-Man die in Avengers: Doomsday?",
       "end_date": "2026-12-19",
@@ -82,7 +82,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7745903",
       "question": "US x Iran effective ceasefire continues through December 25, 2026?",
       "end_date": "2026-12-26",
@@ -94,7 +94,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7706415",
       "question": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
       "end_date": "2028-01-01",
@@ -106,7 +106,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7760864",
       "question": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
       "end_date": "2026-12-22",
@@ -118,7 +118,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "2431413",
       "question": "Will Anthropic have the best AI model at the end of December 2026?",
       "end_date": "2027-01-01",
@@ -130,7 +130,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "2431414",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "end_date": "2027-01-01",
@@ -142,7 +142,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "1144471",
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "end_date": "2027-01-01",
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7693999",
       "question": "Delaware vs. Miami (OH)",
       "end_date": "2026-12-22",
@@ -166,7 +166,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "561289",
       "question": "Will John McEntee win the 2028 US Presidential Election?",
       "end_date": "2028-11-08",
@@ -178,7 +178,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7820657",
       "question": "Will Académico de Viseu FC win on 2026-12-22?",
       "end_date": "2026-12-22",
@@ -190,7 +190,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7760865",
       "question": "Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026?",
       "end_date": "2026-12-22",
@@ -202,7 +202,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7737435",
       "question": "Will Recursion default before 2028?",
       "end_date": "2028-01-31",
@@ -214,7 +214,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "690683",
       "question": "Will Variational launch a token by December 31, 2026?",
       "end_date": "2027-01-01",
@@ -226,7 +226,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7922670",
       "question": "Sri Lanka Tour of India T20s: India vs Sri Lanka",
       "end_date": "2026-12-29",
@@ -238,7 +238,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "561287",
       "question": "Will Chris Van Hollen win the 2028 US Presidential Election?",
       "end_date": "2028-11-08",
@@ -250,7 +250,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "679018",
       "question": "Will Marine Le Pen win the 2027 French presidential election?",
       "end_date": "2027-04-19",
@@ -262,7 +262,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7846033",
       "question": "Will Inter Milano win on 2026-12-22?",
       "end_date": "2026-12-22",
@@ -274,7 +274,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "7737437",
       "question": "Will Cohere default before 2028?",
       "end_date": "2028-01-31",
@@ -286,7 +286,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "2431412",
       "question": "Will Google have the best AI model at the end of December 2026?",
       "end_date": "2027-01-01",
@@ -298,7 +298,7 @@
     },
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T18:01:07Z",
+      "generated_at": "2026-12-22T18:01:47Z",
       "market_id": "2243299",
       "question": "Will Charlotte Hornets win the 2027 NBA Finals?",
       "end_date": "2027-07-01",
