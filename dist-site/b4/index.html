@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FinVerity B4 — DeFi Depeg &amp; Lending Risk Oracle</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 1120px; margin: 2rem auto; padding: 0 1rem; color: #111827; background: #f9fafb; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+  .meta { color: #4b5563; font-size: .88rem; margin-bottom: 1rem; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 2px rgba(0,0,0,.06); font-size: .84rem; }
+  th, td { padding: .5rem .65rem; border-bottom: 1px solid #e5e7eb; text-align: left; }
+  th { background: #f3f4f6; font-weight: 600; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  a { color: #0f766e; text-decoration: none; }
+</style>
+</head>
+<body>
+<p><a href="../">&larr; Back to FinVerity</a></p>
+<h1>B4 — DeFi Stablecoin Depeg &amp; Lending Stress Oracle</h1>
+<p class="meta">Updated: <code>2026-12-22T16:03:15Z</code> · Stablecoins: <strong>20</strong> (Depeg alerts C/F: 0) · Lending protocols: <strong>14</strong> · APY spikes (&ge;20%): <strong>16</strong></p>
+
+<h2>USD Stablecoin Peg Health</h2>
+<table><thead><tr><th>Symbol</th><th>Name</th><th class="num">Supply</th><th class="num">Price</th><th class="num">Deviation</th><th>Grade</th></tr></thead><tbody><tr><td><strong>USDT</strong></td><td>Tether</td><td class='num'>$169.98B</td><td class='num'>$0.9990</td><td class='num'>10.0 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDC</strong></td><td>USD Coin</td><td class='num'>$69.01B</td><td class='num'>$0.9999</td><td class='num'>1.5 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDe</strong></td><td>Ethena USDe</td><td class='num'>$4.96B</td><td class='num'>$0.9992</td><td class='num'>7.5 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDS</strong></td><td>Sky Dollar</td><td class='num'>$4.49B</td><td class='num'>$1.0001</td><td class='num'>1.1 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>DAI</strong></td><td>Dai</td><td class='num'>$3.60B</td><td class='num'>$1.0000</td><td class='num'>0.0 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>RLUSD</strong></td><td>Ripple USD</td><td class='num'>$3.10B</td><td class='num'>$1.0000</td><td class='num'>0.5 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDG</strong></td><td>Global Dollar</td><td class='num'>$2.59B</td><td class='num'>$1.0001</td><td class='num'>0.5 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>PYUSD</strong></td><td>PayPal USD</td><td class='num'>$2.45B</td><td class='num'>$0.9994</td><td class='num'>5.5 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USD1</strong></td><td>World Liberty Financial USD</td><td class='num'>$1.97B</td><td class='num'>$0.9991</td><td class='num'>8.9 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>U</strong></td><td>United Stables</td><td class='num'>$1.79B</td><td class='num'>$0.9996</td><td class='num'>4.3 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>OUSD</strong></td><td>Open USD</td><td class='num'>$1.53B</td><td class='num'>$0.9993</td><td class='num'>7.2 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDD</strong></td><td>USDD</td><td class='num'>$1.46B</td><td class='num'>$0.9974</td><td class='num'>26.4 bps</td><td><strong>A</strong></td></tr>
+<tr><td><strong>USDf</strong></td><td>Falcon USD</td><td class='num'>$1.46B</td><td class='num'>$0.9955</td><td class='num'>45.1 bps</td><td><strong>B</strong></td></tr>
+<tr><td><strong>USDGO</strong></td><td>USDGO</td><td class='num'>$1.25B</td><td class='num'>$1.0000</td><td class='num'>0.2 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>SOFID</strong></td><td>SoFiUSD</td><td class='num'>$0.71B</td><td class='num'>$0.9997</td><td class='num'>3.0 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USDX</strong></td><td>USDX Money USDX</td><td class='num'>$0.68B</td><td class='num'>$1.0000</td><td class='num'>0.0 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>USD0</strong></td><td>Usual USD</td><td class='num'>$0.53B</td><td class='num'>$0.9976</td><td class='num'>23.9 bps</td><td><strong>A</strong></td></tr>
+<tr><td><strong>TUSD</strong></td><td>TrueUSD</td><td class='num'>$0.48B</td><td class='num'>$0.9985</td><td class='num'>15.1 bps</td><td><strong>A</strong></td></tr>
+<tr><td><strong>pUSD</strong></td><td>Polymarket USD</td><td class='num'>$0.45B</td><td class='num'>$0.9993</td><td class='num'>6.8 bps</td><td><strong>A+</strong></td></tr>
+<tr><td><strong>rwaUSDi</strong></td><td>Multipli rwaUSDi</td><td class='num'>$0.41B</td><td class='num'>$0.9999</td><td class='num'>1.5 bps</td><td><strong>A+</strong></td></tr></tbody></table>
+
+<h2>Major DeFi Lending TVL Stress</h2>
+<table><thead><tr><th>Protocol</th><th class="num">TVL</th><th class="num">1d Change</th><th class="num">7d Change</th><th class="num">Health Score</th></tr></thead><tbody><tr><td>Aave V3</td><td class='num'>$12.11B</td><td class='num'>-0.84%</td><td class='num'>+2.61%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Morpho Blue</td><td class='num'>$8.43B</td><td class='num'>-0.97%</td><td class='num'>+2.09%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>SparkLend</td><td class='num'>$2.77B</td><td class='num'>+0.07%</td><td class='num'>+6.30%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>JustLend V1</td><td class='num'>$2.55B</td><td class='num'>-0.17%</td><td class='num'>+2.66%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Maple</td><td class='num'>$1.74B</td><td class='num'>+6.43%</td><td class='num'>+5.19%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Hyperliquid Earn</td><td class='num'>$1.51B</td><td class='num'>-0.52%</td><td class='num'>+1.27%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Aave V4</td><td class='num'>$0.98B</td><td class='num'>+1.80%</td><td class='num'>+7.41%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Compound V3</td><td class='num'>$0.94B</td><td class='num'>-0.09%</td><td class='num'>+2.34%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Jupiter Lend</td><td class='num'>$0.88B</td><td class='num'>-2.50%</td><td class='num'>-1.92%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Kamino Lend</td><td class='num'>$0.85B</td><td class='num'>-0.24%</td><td class='num'>-2.47%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Venus Core Pool</td><td class='num'>$0.73B</td><td class='num'>+0.72%</td><td class='num'>-1.40%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Lista Lending</td><td class='num'>$0.61B</td><td class='num'>+0.46%</td><td class='num'>-1.69%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Fluid Lending</td><td class='num'>$0.57B</td><td class='num'>-0.50%</td><td class='num'>+3.90%</td><td class='num'><strong>100</strong></td></tr>
+<tr><td>Euler V2</td><td class='num'>$0.17B</td><td class='num'>-0.38%</td><td class='num'>-0.20%</td><td class='num'><strong>100</strong></td></tr></tbody></table>
+
+<h2>Stablecoin Pool APY Spikes (&ge;$1M TVL, &ge;20% APY)</h2>
+<table><thead><tr><th>Project</th><th>Chain</th><th>Symbol</th><th class="num">TVL</th><th class="num">APY</th></tr></thead><tbody><tr><td>curve-dex</td><td>Ethereum</td><td>IDAI-IUSDC-IUSDT</td><td class='num'>$2.3M</td><td class='num'>120.99%</td></tr>
+<tr><td>ensuro</td><td>Ethereum</td><td>USDC</td><td class='num'>$1.4M</td><td class='num'>51.55%</td></tr>
+<tr><td>growihf</td><td>Hyperliquid L1</td><td>USDC</td><td class='num'>$7.9M</td><td class='num'>42.78%</td></tr>
+<tr><td>kamino-liquidity</td><td>Solana</td><td>USDG-USX</td><td class='num'>$2.0M</td><td class='num'>41.40%</td></tr>
+<tr><td>brix</td><td>Ethereum</td><td>WITRY</td><td class='num'>$1.8M</td><td class='num'>40.68%</td></tr>
+<tr><td>ember</td><td>Ethereum</td><td>USDC</td><td class='num'>$1.9M</td><td class='num'>39.71%</td></tr>
+<tr><td>yearn-finance</td><td>Ethereum</td><td>YBOLD</td><td class='num'>$9.1M</td><td class='num'>38.97%</td></tr>
+<tr><td>pendle-v2</td><td>Ethereum</td><td>SUSDFR</td><td class='num'>$4.8M</td><td class='num'>27.64%</td></tr>
+<tr><td>beefy</td><td>Ethereum</td><td>USDS-STUSDS</td><td class='num'>$1.1M</td><td class='num'>27.57%</td></tr>
+<tr><td>neutral-trade</td><td>Solana</td><td>USDC</td><td class='num'>$1.9M</td><td class='num'>27.41%</td></tr>
+<tr><td>risex</td><td>RISE</td><td>USDC.E</td><td class='num'>$5.1M</td><td class='num'>26.96%</td></tr>
+<tr><td>sky-lending</td><td>Ethereum</td><td>STUSDS</td><td class='num'>$87.4M</td><td class='num'>26.32%</td></tr>
+<tr><td>midas-rwa</td><td>Ethereum</td><td>USDC</td><td class='num'>$20.0M</td><td class='num'>26.10%</td></tr>
+<tr><td>morpho-blue</td><td>Arbitrum</td><td>SARGT</td><td class='num'>$9.7M</td><td class='num'>25.50%</td></tr>
+<tr><td>pendle-v2</td><td>Ethereum</td><td>SUSDFR</td><td class='num'>$4.8M</td><td class='num'>23.64%</td></tr></tbody></table>
+</body>
+</html>

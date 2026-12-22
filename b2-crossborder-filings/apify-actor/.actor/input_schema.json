@@ -1,0 +1,20 @@
+{
+  "title": "Cross-Border Filings Query",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "source": {
+      "title": "Data Source",
+      "type": "string",
+      "description": "Filter by 'all', 'hkex', or 'sec'.",
+      "default": "all",
+      "editor": "textfield"
+    },
+    "snapshotUrl": {
+      "title": "Snapshot URL",
+      "type": "string",
+      "default": "https://shuteng8787-sudo.github.io/finverity/b2/data/filings_latest.json",
+      "editor": "textfield"
+    }
+  }
+}

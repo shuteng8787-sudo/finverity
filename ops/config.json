@@ -1,0 +1,27 @@
+{
+  "project_name": "FinVerity",
+  "project_root": ".",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "start_time": "02:00",
+    "hard_stop_time": "02:55",
+    "enforce_window_range": ["01:30", "03:00"],
+    "max_total_runtime_seconds": 3000
+  },
+  "limits": {
+    "max_retries": 2,
+    "step_timeouts_seconds": {
+      "b1_audit": 300,
+      "b1_test": 90,
+      "b2_collect": 300,
+      "b2_test": 90,
+      "b3_forecast": 180,
+      "b3_test": 90,
+      "b4_oracle": 300,
+      "b4_test": 90,
+      "edge_worker_test": 90,
+      "build_site": 120,
+      "publish_if_enabled": 180
+    }
+  }
+}

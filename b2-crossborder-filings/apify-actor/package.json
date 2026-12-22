@@ -1,0 +1,10 @@
+{
+  "name": "finverity-hkex-sec-filings",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Lightweight HTTP-only Apify Actor serving Point-in-Time HKEXnews disclosures and SEC EDGAR Form 4 clusters.",
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}

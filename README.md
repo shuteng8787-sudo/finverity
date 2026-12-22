@@ -1,0 +1,44 @@
+# FinVerity
+
+[![FinVerity CI](https://github.com/shuteng8787-sudo/finverity/actions/workflows/ci.yml/badge.svg)](https://github.com/shuteng8787-sudo/finverity/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Open-source, provenance-hashed financial intelligence & risk-calibration infrastructure for both **human researchers** and **autonomous AI agents**.
+
+**Live Site:** https://shuteng8787-sudo.github.io/finverity/  
+**Live Edge API (`x402`-ready):** https://finverity-api.veritylab.workers.dev/v1/health
+
+> **Disclaimer:** FinVerity provides objective regulatory filings, deterministic rule-risk audits, structural DeFi health metrics, and SHA-256 committed probability calibration snapshots strictly for informational and research purposes. Nothing published here constitutes investment, legal, or financial advice.
+
+## Four Pillars
+
+| Pillar | Directory | Live View | What It Provides |
+| :--- | :--- | :--- | :--- |
+| **B1. Prediction Market Rule-Risk Radar** | `b1-prediction-risk/` | [/b1/](https://shuteng8787-sudo.github.io/finverity/b1/) | Audits high-volume Polymarket event descriptions for ambiguous resolution phrasing, missing primary sources, timestamp gaps, and UMA dispute risk (0–100 safety score). |
+| **B2. Cross-Border Filings (HKEX + SEC)** | `b2-crossborder-filings/` | [/b2/](https://shuteng8787-sudo.github.io/finverity/b2/) | Point-in-time (SHA-256 stamped) public disclosures from HKEXnews (buyback/disclosure returns & insider filings) and SEC EDGAR Form 4 issuer clusters. Includes HTTP-only Apify Actor template. |
+| **B3. Verifiable Forecasting Ledger** | `b3-forecasting-bot/` | [/b3/](https://shuteng8787-sudo.github.io/finverity/b3/) | Base-rate anchored, crowd-shrinkage probability commitments logged append-only with SHA-256 hashes and rolling Brier score tracking, plus a dry-run-ready Metaculus bot adapter. |
+| **B4. DeFi Risk & Depeg Oracle** | `b4-defi-risk-oracle/` | [/b4/](https://shuteng8787-sudo.github.io/finverity/b4/) | Monitors USD stablecoin peg deviation (bps) and major DeFi lending protocols (TVL drain stress + abnormal stablecoin APY spikes) via DeFiLlama public feeds. |
+
+## Edge API Endpoints
+
+- `GET /v1/health` — status & route index
+- `GET /v1/b1/markets?grade=C&q=fed` — prediction market resolution-risk lookup
+- `GET /v1/b2/filings?source=hkex` — latest HKEXnews & SEC Form 4 cluster snapshot
+- `GET /v1/b3/forecasts` — latest SHA-256 committed forecast ledger
+- `GET /v1/b4/defi-risk?grade=F` — stablecoin depeg & lending stress snapshot
+
+## Quick Start
+
+```bash
+python -m unittest discover -s b1-prediction-risk/tests -v
+python -m unittest discover -s b2-crossborder-filings/tests -v
+python -m unittest discover -s b3-forecasting-bot/tests -v
+python -m unittest discover -s b4-defi-risk-oracle/tests -v
+node --test edge-worker/test/worker.test.js
+
+python ops/build_site.py
+```
+
+## License
+
+[MIT](LICENSE)

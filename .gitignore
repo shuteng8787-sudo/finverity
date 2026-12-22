@@ -1,0 +1,12 @@
+.env
+.env.local
+private/
+reports/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+name: FinVerity CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test B1 (Prediction Market Rule-Risk)
+        run: python -m unittest discover -s b1-prediction-risk/tests -v
+
+      - name: Test B2 (Cross-Border Filings)
+        run: python -m unittest discover -s b2-crossborder-filings/tests -v
+
+      - name: Test B3 (Forecasting Calibration)
+        run: python -m unittest discover -s b3-forecasting-bot/tests -v
+
+      - name: Test B4 (DeFi Risk Oracle)
+        run: python -m unittest discover -s b4-defi-risk-oracle/tests -v
+
+      - name: Test Unified Edge Worker
+        run: node --test edge-worker/test/worker.test.js
