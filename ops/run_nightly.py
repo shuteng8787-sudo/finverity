@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -19,9 +20,24 @@ if hasattr(sys.stderr, "reconfigure"):
 OPS_DIR = Path(__file__).resolve().parent
 ROOT_DIR = OPS_DIR.parent
 CONFIG_FILE = OPS_DIR / "config.json"
+ENV_FILE = ROOT_DIR / ".env"
 REPORTS_DIR = ROOT_DIR / "reports"
 NIGHTLY_DIR = REPORTS_DIR / "nightly"
 METRICS_FILE = REPORTS_DIR / "metrics.jsonl"
+
+
+def _load_proxy_env() -> dict[str, str]:
+    env = dict(os.environ)
+    if ENV_FILE.exists():
+        for raw in ENV_FILE.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            key = k.strip()
+            if key in ("HTTP_PROXY", "HTTPS_PROXY") and key not in env:
+                env[key] = v.strip().strip('"').strip("'")
+    return env
 
 
 def _hm(s: str) -> int:
@@ -36,20 +52,20 @@ def check_deadline(start_mono: float, cfg: dict[str, Any], enforce_window: bool)
     if enforce_window:
         now = datetime.now()
         cur = now.hour * 60 + now.minute
-        win = sched.get("enforce_window_range", ["01:30", "03:00"])
-        if _hm(win[0]) <= cur <= _hm(win[1]) and cur >= _hm(sched.get("hard_stop_time", "02:55")):
-            return "STOPPED_BY_0255_DEADLINE"
+        win = sched.get("enforce_window_range", ["00:45", "02:30"])
+        if _hm(win[0]) <= cur <= _hm(win[1]) and cur >= _hm(sched.get("hard_stop_time", "02:15")):
+            return "STOPPED_BY_0215_DEADLINE"
     return None
 
 
-def run_step(name: str, cmd: list[str], timeout_sec: int, max_retries: int, cwd: Path) -> dict[str, Any]:
+def run_step(name: str, cmd: list[str], timeout_sec: int, max_retries: int, cwd: Path, env: dict[str, str] | None = None) -> dict[str, Any]:
     t0 = time.monotonic()
     last = None
     attempts = 0
     for attempt in range(max_retries + 1):
         attempts = attempt + 1
         try:
-            proc = subprocess.run(cmd, cwd=str(cwd), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout_sec)
+            proc = subprocess.run(cmd, cwd=str(cwd), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout_sec)
             last = proc
             if proc.returncode == 0:
                 return {"name": name, "ok": True, "attempts": attempts, "duration_sec": round(time.monotonic() - t0, 2), "stdout": proc.stdout.strip(), "stderr": proc.stderr.strip()}
@@ -79,6 +95,7 @@ def main() -> int:
     timeouts = limits.get("step_timeouts_seconds", {})
     max_retries = int(limits.get("max_retries", 2))
     py = sys.executable
+    step_env = _load_proxy_env()
 
     plan = [
         ("b1_audit", [py, str(ROOT_DIR / "b1-prediction-risk" / "auditor.py")], ROOT_DIR / "b1-prediction-risk", max_retries),
@@ -106,7 +123,7 @@ def main() -> int:
             stop_reason = reason
             results.append({"name": name, "ok": False, "skipped": True, "reason": reason, "attempts": 0, "duration_sec": 0.0})
             continue
-        results.append(run_step(name, cmd, int(timeouts.get(name, 240)), retries, cwd))
+        results.append(run_step(name, cmd, int(timeouts.get(name, 240)), retries, cwd, step_env))
 
     finished_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     total_sec = round(time.monotonic() - t_start, 2)
@@ -141,7 +158,7 @@ def main() -> int:
         f"# FinVerity（Plan B）夜间运行日报（{date_str}）",
         "",
         f"- **运行状态**：`{status}`（耗时 `{total_sec}s`，`{row['steps_ok']} / {row['steps_total']}` PASS）",
-        f"- **时间红线**：`enforce_window={args.enforce_window}`（硬停线 `02:55 Asia/Shanghai`）",
+        f"- **时间红线**：`enforce_window={args.enforce_window}`（`01:00` 启动 / `02:15` 硬停线）",
         "",
         "## 四路径核心指标",
         "",

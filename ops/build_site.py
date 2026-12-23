@@ -34,6 +34,11 @@ def _render_home(b1: dict[str, Any], b2: dict[str, Any], b3: dict[str, Any], b4:
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>FinVerity — Financial Risk &amp; Ground-Truth Intelligence</title>
+<meta name="description" content="Open-source financial risk analytics &amp; regulatory data: prediction market rule risk, HKEX/SEC point-in-time filings, forecast ledger, and DeFi risk oracle. Informational only." />
+<meta property="og:title" content="FinVerity — Financial Risk &amp; Regulatory Data" />
+<meta property="og:description" content="Provenance-hashed HKEX/SEC filings, prediction market dispute risk, probability calibration, and stablecoin depeg telemetry." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://shuteng8787-sudo.github.io/finverity/" />
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 1080px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.55; }}
   h1 {{ font-size: 1.9rem; margin-bottom: .3rem; }}
@@ -108,6 +113,55 @@ def build_all() -> dict[str, Any]:
     ]:
         _copy(src_dir / "site" / "index.html", DIST_DIR / sub / "index.html")
         _copy(src_dir / "data" / fname, DIST_DIR / sub / "data" / fname)
+
+    # SEO & GEO (AI-search discoverability) bundle
+    base_url = "https://shuteng8787-sudo.github.io/finverity"
+    today = built_at[:10]
+    (DIST_DIR / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (DIST_DIR / "llms.txt").write_text(
+        "# FinVerity\n\n"
+        "> Objective financial risk analytics & regulatory filings telemetry. Informational only — not investment advice.\n\n"
+        "## Live Pages & Data\n"
+        f"- [B1 Prediction Market Rule-Risk Radar]({base_url}/b1/): {b1.get('total_audited', 0)} markets (`{base_url}/b1/data/markets_risk.json`)\n"
+        f"- [B2 HKEXnews + SEC Form 4 Filings]({base_url}/b2/): {b2.get('hkex_count', 0)} HKEX / {b2.get('sec_form4_total', 0)} SEC (`{base_url}/b2/data/filings_latest.json`)\n"
+        f"- [B3 Forecast Commitment Ledger]({base_url}/b3/): {b3.get('ledger_total', 0)} SHA-256 commits (`{base_url}/b3/data/forecasts_latest.json`)\n"
+        f"- [B4 DeFi Risk Oracle]({base_url}/b4/): {b4.get('stablecoins_count', 0)} stablecoins (`{base_url}/b4/data/defi_risk.json`)\n\n"
+        "## Edge API\n"
+        "- Base URL: `https://finverity-api.veritylab.workers.dev`\n"
+        "- Routes: `/v1/health`, `/v1/b1/risk`, `/v1/b2/filings`, `/v1/b3/forecasts`, `/v1/b4/defi`\n",
+        encoding="utf-8",
+    )
+    urls = ["/", "/b1/", "/b2/", "/b3/", "/b4/"]
+    sm_items = "\n".join(f"  <url><loc>{base_url}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    (DIST_DIR / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{sm_items}\n</urlset>\n",
+        encoding="utf-8",
+    )
+    pub_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    (DIST_DIR / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>'
+        "<title>FinVerity Risk &amp; Filings Feed</title>"
+        f"<link>{base_url}/</link>"
+        "<description>Objective financial risk telemetry and HKEX/SEC filings snapshots (not investment advice).</description>"
+        f"<lastBuildDate>{pub_date}</lastBuildDate>"
+        "<item>"
+        f"<title>Snapshot {today}: {b1.get('total_audited', 0)} markets, {b2.get('hkex_count', 0)} HKEX filings, {b4.get('stablecoins_count', 0)} stablecoins</title>"
+        f"<link>{base_url}/</link><guid>{base_url}/#{today}</guid><pubDate>{pub_date}</pubDate>"
+        f"<description>High-risk markets: {b1.get('high_risk_count', 0)}, Depeg alerts: {b4.get('depeg_alerts_count', 0)}</description>"
+        "</item></channel></rss>\n",
+        encoding="utf-8",
+    )
 
     return {
         "ok": True,

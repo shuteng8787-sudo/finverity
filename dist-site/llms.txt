@@ -1,0 +1,13 @@
+# FinVerity
+
+> Objective financial risk analytics & regulatory filings telemetry. Informational only — not investment advice.
+
+## Live Pages & Data
+- [B1 Prediction Market Rule-Risk Radar](https://shuteng8787-sudo.github.io/finverity/b1/): 80 markets (`https://shuteng8787-sudo.github.io/finverity/b1/data/markets_risk.json`)
+- [B2 HKEXnews + SEC Form 4 Filings](https://shuteng8787-sudo.github.io/finverity/b2/): 80 HKEX / 1404 SEC (`https://shuteng8787-sudo.github.io/finverity/b2/data/filings_latest.json`)
+- [B3 Forecast Commitment Ledger](https://shuteng8787-sudo.github.io/finverity/b3/): 31 SHA-256 commits (`https://shuteng8787-sudo.github.io/finverity/b3/data/forecasts_latest.json`)
+- [B4 DeFi Risk Oracle](https://shuteng8787-sudo.github.io/finverity/b4/): 20 stablecoins (`https://shuteng8787-sudo.github.io/finverity/b4/data/defi_risk.json`)
+
+## Edge API
+- Base URL: `https://finverity-api.veritylab.workers.dev`
+- Routes: `/v1/health`, `/v1/b1/risk`, `/v1/b2/filings`, `/v1/b3/forecasts`, `/v1/b4/defi`
