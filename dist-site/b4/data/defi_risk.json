@@ -1,144 +1,144 @@
 {
   "schema_version": "finverity-b4-v1",
-  "generated_at": "2026-12-23T09:18:33Z",
+  "generated_at": "2026-12-23T11:42:37Z",
   "depeg_alerts_count": 0,
   "stablecoins_count": 20,
   "lending_count": 14,
-  "apy_spikes_count": 15,
+  "apy_spikes_count": 14,
   "stablecoins": [
     {
       "symbol": "USDT",
       "name": "Tether",
       "mechanism": "fiat-backed",
-      "circulating_usd": 169682844041.47,
-      "price_usd": 0.99874,
-      "deviation_bps": 12.6,
+      "circulating_usd": 169701532702.03,
+      "price_usd": 0.99885,
+      "deviation_bps": 11.5,
       "peg_grade": "A+"
     },
     {
       "symbol": "USDC",
       "name": "USD Coin",
       "mechanism": "fiat-backed",
-      "circulating_usd": 68665220162.81,
+      "circulating_usd": 68666427348.74,
       "price_usd": 0.99977,
-      "deviation_bps": 2.3,
+      "deviation_bps": 2.26,
       "peg_grade": "A+"
     },
     {
       "symbol": "USDe",
       "name": "Ethena USDe",
       "mechanism": "crypto-backed",
-      "circulating_usd": 4987708579.7,
-      "price_usd": 0.99913,
-      "deviation_bps": 8.66,
+      "circulating_usd": 4997440559.04,
+      "price_usd": 0.99929,
+      "deviation_bps": 7.06,
       "peg_grade": "A+"
     },
     {
       "symbol": "USDS",
       "name": "Sky Dollar",
       "mechanism": "crypto-backed",
-      "circulating_usd": 4495147482.79,
-      "price_usd": 0.99994,
-      "deviation_bps": 0.64,
+      "circulating_usd": 4498960021.25,
+      "price_usd": 0.99974,
+      "deviation_bps": 2.56,
       "peg_grade": "A+"
     },
     {
       "symbol": "DAI",
       "name": "Dai",
       "mechanism": "crypto-backed",
-      "circulating_usd": 3600901876.98,
-      "price_usd": 1.00002,
-      "deviation_bps": 0.24,
+      "circulating_usd": 3601036565.9,
+      "price_usd": 1.00005,
+      "deviation_bps": 0.51,
       "peg_grade": "A+"
     },
     {
       "symbol": "RLUSD",
       "name": "Ripple USD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 3109282032.87,
-      "price_usd": 0.99983,
-      "deviation_bps": 1.66,
+      "circulating_usd": 3109600523.56,
+      "price_usd": 0.99984,
+      "deviation_bps": 1.56,
       "peg_grade": "A+"
     },
     {
       "symbol": "USDG",
       "name": "Global Dollar",
       "mechanism": "fiat-backed",
-      "circulating_usd": 2582300310.13,
-      "price_usd": 0.99983,
-      "deviation_bps": 1.66,
+      "circulating_usd": 2582657388.71,
+      "price_usd": 0.99997,
+      "deviation_bps": 0.28,
       "peg_grade": "A+"
     },
     {
       "symbol": "PYUSD",
       "name": "PayPal USD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 2434652351.53,
-      "price_usd": 0.99933,
-      "deviation_bps": 6.66,
+      "circulating_usd": 2435163848.54,
+      "price_usd": 0.99954,
+      "deviation_bps": 4.56,
       "peg_grade": "A+"
     },
     {
       "symbol": "USD1",
       "name": "World Liberty Financial USD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 1971092087.98,
-      "price_usd": 0.99844,
-      "deviation_bps": 15.65,
-      "peg_grade": "A"
+      "circulating_usd": 1971338761.25,
+      "price_usd": 0.99856,
+      "deviation_bps": 14.4,
+      "peg_grade": "A+"
     },
     {
       "symbol": "U",
       "name": "United Stables",
       "mechanism": "crypto-backed",
-      "circulating_usd": 1791590220.61,
-      "price_usd": 0.99885,
-      "deviation_bps": 11.46,
+      "circulating_usd": 1792541834.59,
+      "price_usd": 0.99938,
+      "deviation_bps": 6.15,
       "peg_grade": "A+"
     },
     {
       "symbol": "OUSD",
       "name": "Open USD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 1517788555.81,
-      "price_usd": 0.99908,
-      "deviation_bps": 9.21,
+      "circulating_usd": 1524936187.95,
+      "price_usd": 0.99913,
+      "deviation_bps": 8.73,
       "peg_grade": "A+"
-    },
-    {
-      "symbol": "USDD",
-      "name": "USDD",
-      "mechanism": "crypto-backed",
-      "circulating_usd": 1465353781.98,
-      "price_usd": 0.99685,
-      "deviation_bps": 31.52,
-      "peg_grade": "A"
     },
     {
       "symbol": "USDf",
       "name": "Falcon USD",
       "mechanism": "crypto-backed",
-      "circulating_usd": 1456599081.47,
-      "price_usd": 0.99531,
-      "deviation_bps": 46.88,
+      "circulating_usd": 1456220453.9,
+      "price_usd": 0.99505,
+      "deviation_bps": 49.47,
       "peg_grade": "B"
+    },
+    {
+      "symbol": "USDD",
+      "name": "USDD",
+      "mechanism": "crypto-backed",
+      "circulating_usd": 1452147951.87,
+      "price_usd": 0.99672,
+      "deviation_bps": 32.81,
+      "peg_grade": "A"
     },
     {
       "symbol": "USDGO",
       "name": "USDGO",
       "mechanism": "fiat-backed",
-      "circulating_usd": 1255402241.9,
-      "price_usd": 0.99989,
-      "deviation_bps": 1.13,
+      "circulating_usd": 1260537629.77,
+      "price_usd": 0.99999,
+      "deviation_bps": 0.06,
       "peg_grade": "A+"
     },
     {
       "symbol": "SOFID",
       "name": "SoFiUSD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 713933495.93,
-      "price_usd": 0.99928,
-      "deviation_bps": 7.23,
+      "circulating_usd": 714031649.35,
+      "price_usd": 0.99941,
+      "deviation_bps": 5.86,
       "peg_grade": "A+"
     },
     {
@@ -154,36 +154,36 @@
       "symbol": "USD0",
       "name": "Usual USD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 533771582.49,
-      "price_usd": 0.99806,
-      "deviation_bps": 19.38,
+      "circulating_usd": 533537572.15,
+      "price_usd": 0.99762,
+      "deviation_bps": 23.76,
       "peg_grade": "A"
     },
     {
       "symbol": "TUSD",
       "name": "TrueUSD",
       "mechanism": "fiat-backed",
-      "circulating_usd": 483741827.99,
-      "price_usd": 0.99847,
-      "deviation_bps": 15.33,
+      "circulating_usd": 483756934.66,
+      "price_usd": 0.9985,
+      "deviation_bps": 15.02,
       "peg_grade": "A"
     },
     {
       "symbol": "pUSD",
       "name": "Polymarket USD",
       "mechanism": "crypto-backed",
-      "circulating_usd": 439337398.98,
-      "price_usd": 0.99907,
-      "deviation_bps": 9.26,
+      "circulating_usd": 439304079.98,
+      "price_usd": 0.99926,
+      "deviation_bps": 7.4,
       "peg_grade": "A+"
     },
     {
       "symbol": "rwaUSDi",
       "name": "Multipli rwaUSDi",
       "mechanism": "crypto-backed",
-      "circulating_usd": 410168019.65,
+      "circulating_usd": 410169630.28,
       "price_usd": 0.99977,
-      "deviation_bps": 2.3,
+      "deviation_bps": 2.26,
       "peg_grade": "A+"
     }
   ],
@@ -191,113 +191,113 @@
     {
       "slug": "aave-v3",
       "name": "Aave V3",
-      "tvl_usd": 12543744849.94,
-      "change_1d_pct": 4.0,
-      "change_7d_pct": 6.48,
+      "tvl_usd": 12521469116.52,
+      "change_1d_pct": 2.67,
+      "change_7d_pct": 7.1,
       "health_score": 100
     },
     {
       "slug": "morpho-blue",
       "name": "Morpho Blue",
-      "tvl_usd": 8632070272.75,
-      "change_1d_pct": 3.07,
-      "change_7d_pct": 4.96,
+      "tvl_usd": 8611835722.83,
+      "change_1d_pct": 1.88,
+      "change_7d_pct": 5.59,
       "health_score": 100
     },
     {
       "slug": "sparklend",
       "name": "SparkLend",
-      "tvl_usd": 2851943095.91,
-      "change_1d_pct": 4.38,
-      "change_7d_pct": 10.46,
+      "tvl_usd": 2839537982.05,
+      "change_1d_pct": 3.05,
+      "change_7d_pct": 11.07,
       "health_score": 100
     },
     {
       "slug": "justlend-v1",
       "name": "JustLend V1",
-      "tvl_usd": 2605422605.6,
-      "change_1d_pct": 2.71,
-      "change_7d_pct": 4.75,
+      "tvl_usd": 2592589816.91,
+      "change_1d_pct": 1.93,
+      "change_7d_pct": 4.96,
       "health_score": 100
     },
     {
       "slug": "maple",
       "name": "Maple",
-      "tvl_usd": 1772464085.85,
-      "change_1d_pct": 5.08,
-      "change_7d_pct": 13.34,
+      "tvl_usd": 1768440365.3,
+      "change_1d_pct": 4.07,
+      "change_7d_pct": 14.17,
       "health_score": 100
     },
     {
       "slug": "hyperliquid-earn",
       "name": "Hyperliquid Earn",
-      "tvl_usd": 1550428008.26,
-      "change_1d_pct": 4.59,
-      "change_7d_pct": 3.72,
+      "tvl_usd": 1552634926.82,
+      "change_1d_pct": 3.2,
+      "change_7d_pct": 3.54,
       "health_score": 100
     },
     {
       "slug": "aave-v4",
       "name": "Aave V4",
-      "tvl_usd": 997506086.18,
-      "change_1d_pct": 3.95,
-      "change_7d_pct": 9.08,
+      "tvl_usd": 996846569.84,
+      "change_1d_pct": 2.94,
+      "change_7d_pct": 9.51,
       "health_score": 100
     },
     {
       "slug": "compound-v3",
       "name": "Compound V3",
-      "tvl_usd": 966764990.93,
-      "change_1d_pct": 4.23,
-      "change_7d_pct": 5.55,
+      "tvl_usd": 963313490.36,
+      "change_1d_pct": 2.35,
+      "change_7d_pct": 7.08,
       "health_score": 100
     },
     {
       "slug": "jupiter-lend",
       "name": "Jupiter Lend",
-      "tvl_usd": 893602031.33,
-      "change_1d_pct": 2.69,
-      "change_7d_pct": 1.0,
+      "tvl_usd": 893493986.33,
+      "change_1d_pct": 1.98,
+      "change_7d_pct": 0.84,
       "health_score": 100
     },
     {
       "slug": "kamino-lend",
       "name": "Kamino Lend",
-      "tvl_usd": 869899589.51,
-      "change_1d_pct": 1.94,
-      "change_7d_pct": 1.99,
+      "tvl_usd": 869968569.42,
+      "change_1d_pct": 1.45,
+      "change_7d_pct": 2.19,
       "health_score": 100
     },
     {
       "slug": "venus-core-pool",
       "name": "Venus Core Pool",
-      "tvl_usd": 716539380.95,
-      "change_1d_pct": -0.96,
-      "change_7d_pct": -1.83,
+      "tvl_usd": 717071587.69,
+      "change_1d_pct": -2.01,
+      "change_7d_pct": -1.7,
       "health_score": 100
     },
     {
       "slug": "lista-lending",
       "name": "Lista Lending",
-      "tvl_usd": 614556384.07,
-      "change_1d_pct": 1.03,
-      "change_7d_pct": -0.8,
+      "tvl_usd": 616105013.44,
+      "change_1d_pct": 1.65,
+      "change_7d_pct": 0.11,
       "health_score": 100
     },
     {
       "slug": "fluid-lending",
       "name": "Fluid Lending",
-      "tvl_usd": 595678707.44,
-      "change_1d_pct": 4.37,
-      "change_7d_pct": 7.56,
+      "tvl_usd": 595084936.69,
+      "change_1d_pct": 3.51,
+      "change_7d_pct": 7.99,
       "health_score": 100
     },
     {
       "slug": "euler-v2",
       "name": "Euler V2",
-      "tvl_usd": 169070606.26,
-      "change_1d_pct": 0.87,
-      "change_7d_pct": 0.07,
+      "tvl_usd": 169030667.4,
+      "change_1d_pct": 0.67,
+      "change_7d_pct": 0.23,
       "health_score": 100
     }
   ],
@@ -306,64 +306,57 @@
       "project": "curve-dex",
       "chain": "Ethereum",
       "symbol": "IDAI-IUSDC-IUSDT",
-      "tvl_usd": 2279518.0,
-      "apy_pct": 120.24
+      "tvl_usd": 2279538.0,
+      "apy_pct": 120.08
     },
     {
       "project": "growihf",
       "chain": "Hyperliquid L1",
       "symbol": "USDC",
-      "tvl_usd": 7757614.0,
-      "apy_pct": 66.03
+      "tvl_usd": 7762805.0,
+      "apy_pct": 84.75
     },
     {
       "project": "brix",
       "chain": "Ethereum",
       "symbol": "WITRY",
-      "tvl_usd": 1806404.0,
+      "tvl_usd": 1806394.0,
       "apy_pct": 40.93
     },
     {
       "project": "ember",
       "chain": "Ethereum",
       "symbol": "USDC",
-      "tvl_usd": 1898756.0,
+      "tvl_usd": 1898697.0,
       "apy_pct": 39.71
     },
     {
       "project": "yearn-finance",
       "chain": "Ethereum",
       "symbol": "YBOLD",
-      "tvl_usd": 9533131.0,
-      "apy_pct": 37.73
+      "tvl_usd": 9532863.0,
+      "apy_pct": 37.53
     },
     {
       "project": "ensuro",
       "chain": "Ethereum",
       "symbol": "USDC",
-      "tvl_usd": 1380000.0,
-      "apy_pct": 33.04
+      "tvl_usd": 1380104.0,
+      "apy_pct": 32.24
     },
     {
       "project": "sky-lending",
       "chain": "Ethereum",
       "symbol": "STUSDS",
-      "tvl_usd": 107034321.0,
+      "tvl_usd": 107143549.0,
       "apy_pct": 31.32
     },
     {
       "project": "pendle-v2",
       "chain": "Ethereum",
       "symbol": "SUSDFR",
-      "tvl_usd": 4777613.0,
-      "apy_pct": 27.62
-    },
-    {
-      "project": "neutral-trade",
-      "chain": "Solana",
-      "symbol": "USDC",
-      "tvl_usd": 1852402.0,
-      "apy_pct": 27.41
+      "tvl_usd": 4777989.0,
+      "apy_pct": 27.61
     },
     {
       "project": "midas-rwa",
@@ -376,36 +369,36 @@
       "project": "morpho-blue",
       "chain": "Arbitrum",
       "symbol": "SARGT",
-      "tvl_usd": 9669786.0,
+      "tvl_usd": 9669587.0,
       "apy_pct": 25.5
     },
     {
       "project": "beefy",
       "chain": "Ethereum",
       "symbol": "USDS-STUSDS",
-      "tvl_usd": 1109348.0,
-      "apy_pct": 24.65
+      "tvl_usd": 1109828.0,
+      "apy_pct": 24.52
     },
     {
       "project": "pendle-v2",
       "chain": "Ethereum",
       "symbol": "SUSDFR",
-      "tvl_usd": 4777613.0,
-      "apy_pct": 23.62
-    },
-    {
-      "project": "risex",
-      "chain": "RISE",
-      "symbol": "USDC.E",
-      "tvl_usd": 5047228.0,
-      "apy_pct": 22.77
+      "tvl_usd": 4777989.0,
+      "apy_pct": 23.61
     },
     {
       "project": "convex-finance",
       "chain": "Ethereum",
       "symbol": "DOLA-SUSDS",
-      "tvl_usd": 1309197.0,
-      "apy_pct": 22.44
+      "tvl_usd": 1309286.0,
+      "apy_pct": 22.47
+    },
+    {
+      "project": "risex",
+      "chain": "RISE",
+      "symbol": "USDC.E",
+      "tvl_usd": 5047178.0,
+      "apy_pct": 20.7
     }
   ]
 }
