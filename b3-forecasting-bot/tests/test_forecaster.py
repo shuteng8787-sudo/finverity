@@ -35,6 +35,20 @@ class TestForecastingEngine(unittest.TestCase):
         self.assertTrue(res["ok"])
         self.assertEqual(res["mode"], "dry_run")
 
+    def test_same_day_rerun_preserves_immutable_commitment(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 23, 8, 0, tzinfo=timezone.utc)
+        m1 = {"id": "7547086", "question": "Test?", "yes_prob": 0.70, "volume_24h_usd": 50000, "end_date": "2027-01-31"}
+        r1, is_new1 = forecaster.build_forecast_record(m1, "2026-12-23", "2026-12-23T08:00:00Z", now, {})
+        self.assertTrue(is_new1)
+
+        m2 = {**m1, "yes_prob": 0.55}
+        r2, is_new2 = forecaster.build_forecast_record(m2, "2026-12-23", "2026-12-23T12:00:00Z", now, {"2026-12-23|7547086": r1})
+        self.assertFalse(is_new2)
+        self.assertEqual(r2["calibrated_prob"], r1["calibrated_prob"])
+        self.assertEqual(r2["commitment_sha256"], r1["commitment_sha256"])
+        self.assertEqual(r2["latest_market_prob"], 0.55)
+
 
 if __name__ == "__main__":
     unittest.main()

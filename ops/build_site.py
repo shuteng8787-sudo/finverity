@@ -68,6 +68,7 @@ def _render_home(b1: dict[str, Any], b2: dict[str, Any], b3: dict[str, Any], b4:
     <div class="stat">{b2.get('hkex_count', 0)} HK / {b2.get('sec_form4_total', 0)} US</div>
     <p class="meta">HKEX buyback/return: <strong>{b2.get('hkex_buyback_count', 0)}</strong> · SEC clusters: {b2.get('sec_clusters_count', 0)}</p>
     <a class="btn" href="./b2/">Open B2</a>
+    <a class="btn" style="background:#0f766e;margin-left:.35rem;" href="https://apify.com/veritydata/hkex-sec-filings-pit" target="_blank" rel="noopener">Apify API</a>
   </section>
   <section class="card">
     <h2>B3. Forecast Ledger</h2>
@@ -131,7 +132,7 @@ def build_all() -> dict[str, Any]:
         "> Objective financial risk analytics & regulatory filings telemetry. Informational only — not investment advice.\n\n"
         "## Live Pages & Data\n"
         f"- [B1 Prediction Market Rule-Risk Radar]({base_url}/b1/): {b1.get('total_audited', 0)} markets (`{base_url}/b1/data/markets_risk.json`)\n"
-        f"- [B2 HKEXnews + SEC Form 4 Filings]({base_url}/b2/): {b2.get('hkex_count', 0)} HKEX / {b2.get('sec_form4_total', 0)} SEC (`{base_url}/b2/data/filings_latest.json`)\n"
+        f"- [B2 HKEXnews + SEC Form 4 Filings]({base_url}/b2/): {b2.get('hkex_count', 0)} HKEX / {b2.get('sec_form4_total', 0)} SEC (`{base_url}/b2/data/filings_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/hkex-sec-filings-pit)\n"
         f"- [B3 Forecast Commitment Ledger]({base_url}/b3/): {b3.get('ledger_total', 0)} SHA-256 commits (`{base_url}/b3/data/forecasts_latest.json`)\n"
         f"- [B4 DeFi Risk Oracle]({base_url}/b4/): {b4.get('stablecoins_count', 0)} stablecoins (`{base_url}/b4/data/defi_risk.json`)\n\n"
         "## Edge API\n"

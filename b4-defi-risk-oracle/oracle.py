@@ -53,20 +53,31 @@ def normalize_stablecoins(pegged_assets: list[dict[str, Any]], top_n: int = 20) 
         price = asset.get("price")
         if not isinstance(circ, (int, float)) or circ <= 0:
             continue
-        try:
-            p = float(price) if price is not None else 1.0
-        except (TypeError, ValueError):
-            p = 1.0
-        dev_bps = round(abs(p - 1.0) * 10_000, 2)
+        p: float | None = None
+        if price is not None:
+            try:
+                cand = float(price)
+                if cand > 0:
+                    p = cand
+            except (TypeError, ValueError):
+                p = None
+        if p is None:
+            dev_bps: float | None = None
+            grade = "UNKNOWN"
+            price_out: float | None = None
+        else:
+            dev_bps = round(abs(p - 1.0) * 10_000, 2)
+            grade = peg_grade(dev_bps)
+            price_out = round(p, 5)
         rows.append(
             {
                 "symbol": str(asset.get("symbol", "")),
                 "name": str(asset.get("name", "")),
                 "mechanism": str(asset.get("pegMechanism", "")),
                 "circulating_usd": round(float(circ), 2),
-                "price_usd": round(p, 5),
+                "price_usd": price_out,
                 "deviation_bps": dev_bps,
-                "peg_grade": peg_grade(dev_bps),
+                "peg_grade": grade,
             }
         )
     rows.sort(key=lambda r: -r["circulating_usd"])
@@ -140,14 +151,22 @@ def _fetch_json(url: str, timeout: int = 20) -> Any:
     raise RuntimeError(f"Failed to fetch {url}")
 
 
+def _fmt_price(val: float | None) -> str:
+    return "N/A (Unknown)" if val is None else f"${val:.4f}"
+
+
+def _fmt_bps(val: float | None) -> str:
+    return "Unknown" if val is None else f"{val:.1f} bps"
+
+
 def render_html(snapshot: dict[str, Any]) -> str:
     st_rows = "\n".join(
         f"<tr><td><strong>{html.escape(s['symbol'])}</strong></td>"
         f"<td>{html.escape(s['name'])}</td>"
         f"<td class='num'>${s['circulating_usd']/1e9:.2f}B</td>"
-        f"<td class='num'>${s['price_usd']:.4f}</td>"
-        f"<td class='num'>{s['deviation_bps']:.1f} bps</td>"
-        f"<td><strong>{s['peg_grade']}</strong></td></tr>"
+        f"<td class='num'>{_fmt_price(s['price_usd'])}</td>"
+        f"<td class='num'>{_fmt_bps(s['deviation_bps'])}</td>"
+        f"<td><strong>{html.escape(s['peg_grade'])}</strong></td></tr>"
         for s in snapshot["stablecoins"]
     )
     ld_rows = "\n".join(

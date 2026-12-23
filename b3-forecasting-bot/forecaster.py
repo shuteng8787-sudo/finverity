@@ -136,6 +136,45 @@ def render_html(snapshot: dict[str, Any]) -> str:
 """
 
 
+def build_forecast_record(
+    market: dict[str, Any],
+    date_str: str,
+    now_iso: str,
+    today_dt: datetime,
+    existing_by_key: dict[str, dict[str, Any]],
+) -> tuple[dict[str, Any], bool]:
+    """Return (record, is_new_commit). Reuses immutable same-day ledger commitment if already written."""
+    mid = str(market["id"])
+    key = f"{date_str}|{mid}"
+    prev = existing_by_key.get(key)
+    if prev:
+        return {
+            **prev,
+            "committed_at": prev.get("committed_at") or prev.get("generated_at") or now_iso,
+            "latest_market_prob": float(market["yes_prob"]),
+            "commitment_status": "immutable_committed",
+        }, False
+    days = _days_until(str(market.get("end_date", "")), today_dt)
+    cal_p, rationale = calibrate_probability(float(market["yes_prob"]), float(market.get("volume_24h_usd", 0.0)), days)
+    chash = commitment_hash(date_str, mid, cal_p, rationale)
+    rec = {
+        "date": date_str,
+        "generated_at": now_iso,
+        "committed_at": now_iso,
+        "market_id": mid,
+        "question": str(market["question"]),
+        "end_date": str(market.get("end_date", "")),
+        "market_prob": float(market["yes_prob"]),
+        "latest_market_prob": float(market["yes_prob"]),
+        "calibrated_prob": cal_p,
+        "rationale": rationale,
+        "commitment_sha256": chash,
+        "commitment_status": "immutable_committed",
+        "resolved_outcome": None,
+    }
+    return rec, True
+
+
 def run_forecaster(max_items: int = 25) -> dict[str, Any]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     SITE_DIR.mkdir(parents=True, exist_ok=True)
@@ -151,7 +190,11 @@ def run_forecaster(max_items: int = 25) -> dict[str, Any]:
 
     ledger_path = DATA_DIR / "calibration_ledger.jsonl"
     existing = _load_existing_ledger(ledger_path)
-    seen_keys = {f"{r.get('date')}|{r.get('market_id')}" for r in existing}
+    existing_by_key: dict[str, dict[str, Any]] = {}
+    for r in existing:
+        k = f"{r.get('date')}|{r.get('market_id')}"
+        if k not in existing_by_key:
+            existing_by_key[k] = r
 
     today_forecasts: list[dict[str, Any]] = []
     new_rows: list[dict[str, Any]] = []
@@ -159,25 +202,10 @@ def run_forecaster(max_items: int = 25) -> dict[str, Any]:
     for m in b1_data.get("markets", []):
         if m.get("yes_prob") is None or m.get("grade") == "F":
             continue
-        days = _days_until(str(m.get("end_date", "")), now)
-        cal_p, rationale = calibrate_probability(float(m["yes_prob"]), float(m.get("volume_24h_usd", 0.0)), days)
-        chash = commitment_hash(date_str, str(m["id"]), cal_p, rationale)
-        rec = {
-            "date": date_str,
-            "generated_at": now_iso,
-            "market_id": str(m["id"]),
-            "question": str(m["question"]),
-            "end_date": str(m.get("end_date", "")),
-            "market_prob": float(m["yes_prob"]),
-            "calibrated_prob": cal_p,
-            "rationale": rationale,
-            "commitment_sha256": chash,
-            "resolved_outcome": None,
-        }
+        rec, is_new = build_forecast_record(m, date_str, now_iso, now, existing_by_key)
         today_forecasts.append(rec)
-        key = f"{date_str}|{rec['market_id']}"
-        if key not in seen_keys:
-            seen_keys.add(key)
+        if is_new:
+            existing_by_key[f"{date_str}|{rec['market_id']}"] = rec
             new_rows.append(rec)
         if len(today_forecasts) >= max_items:
             break

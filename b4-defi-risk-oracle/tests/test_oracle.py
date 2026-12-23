@@ -27,6 +27,16 @@ class TestDefiRiskOracle(unittest.TestCase):
         self.assertEqual(out[1]["peg_grade"], "F")
         self.assertEqual(out[1]["deviation_bps"], 300.0)
 
+    def test_missing_price_is_unknown_not_a_plus(self):
+        assets = [
+            {"symbol": "NOPRICE", "name": "MissingUSD", "pegType": "peggedUSD", "circulating": {"peggedUSD": 1e8}, "price": None},
+        ]
+        out = oracle.normalize_stablecoins(assets)
+        self.assertEqual(len(out), 1)
+        self.assertIsNone(out[0]["price_usd"])
+        self.assertIsNone(out[0]["deviation_bps"])
+        self.assertEqual(out[0]["peg_grade"], "UNKNOWN")
+
     def test_lending_drain_penalizes_health(self):
         protos = [
             {"slug": "aave-v3", "name": "Aave V3", "category": "Lending", "tvl": 2e10, "change_1d": 0.5, "change_7d": 2.0},

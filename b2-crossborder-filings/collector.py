@@ -47,8 +47,8 @@ def classify_hkex_filing(title: str, short_text: str) -> str:
 def normalize_hkex_records(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     for it in raw_items:
-        stock_code = str(it.get("STOCK_CODE", "")).strip()
-        stock_name = str(it.get("STOCK_NAME", "")).strip()
+        stock_code = " ".join(re.sub(r"<[^>]+>", " ", str(it.get("STOCK_CODE", ""))).split())
+        stock_name = " ".join(re.sub(r"<[^>]+>", " ", str(it.get("STOCK_NAME", ""))).split())
         title = re.sub(r"<[^>]+>", " ", str(it.get("TITLE", ""))).strip()
         short_text = re.sub(r"<[^>]+>", " ", str(it.get("SHORT_TEXT", ""))).strip()
         dt_str = str(it.get("DATE_TIME", "")).strip()
@@ -178,6 +178,7 @@ def render_html(snapshot: dict[str, Any]) -> str:
 <h1>B2 — Cross-Border Filings (HKEXnews + SEC EDGAR Form 4)</h1>
 <p class="meta">Updated: <code>{html.escape(snapshot['generated_at'])}</code> · HKEX filings: <strong>{snapshot['hkex_count']}</strong> (buyback/return: {snapshot['hkex_buyback_count']}) · SEC Form 4 total hits (window): <strong>{snapshot['sec_form4_total']}</strong> · Provenance SHA-256: <code>{html.escape(snapshot['snapshot_sha256'][:16])}</code></p>
 <p class="meta">Objective public disclosures only (not investment advice). Machine JSON: <code>data/filings_latest.json</code></p>
+<p style="background:#f0fdfa;border:1px solid #99f6e4;padding:.6rem .85rem;border-radius:8px;font-size:.86rem;margin-bottom:1rem;"><strong>API / MCP Access (Free Open-Data Tier):</strong> Query cross-border HKEXnews &amp; SEC Form 4 samples in automated research pipelines &rarr; <a href="https://apify.com/veritydata/hkex-sec-filings-pit" target="_blank" rel="noopener"><strong>Open on Apify Store</strong></a></p>
 
 <h2>HKEXnews Recent Disclosures</h2>
 <table>
@@ -220,7 +221,7 @@ def run_collector() -> dict[str, Any]:
     buyback_count = sum(1 for r in hkex_filings if r["category"] == "share_buyback_or_return")
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     payload_digest = hashlib.sha256(
-        json.dumps({"hkex": hkex_filings[:20], "sec": sec_clusters[:20]}, sort_keys=True, ensure_ascii=False).encode("utf-8")
+        json.dumps({"hkex": hkex_filings, "sec": sec_clusters}, sort_keys=True, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
 
     snapshot = {
