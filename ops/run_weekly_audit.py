@@ -41,7 +41,7 @@ def main() -> int:
         f"- **B3 校准账本**：累计 `{latest.get('b3_commits', 0)}` 条承诺",
         f"- **B4 DeFi 风险**：稳定币 `{latest.get('b4_stables', 0)}` 个 / 脱锚预警 `{latest.get('b4_depeg_alerts', 0)}`",
         "",
-        "> 变现配置提醒见 `private/PlanB调研蓝图与上线清单.md`。",
+        "> 合宪说明：当前维持零本金免费公开积累不可倒推快照；未达 G2 门禁且未获董事长批准前，绝不开启收费或催办 KYC。",
     ]
     out = WEEKLY_DIR / f"{week_id}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
