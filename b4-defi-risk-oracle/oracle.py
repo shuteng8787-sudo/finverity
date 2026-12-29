@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -140,14 +141,22 @@ def detect_yield_spikes(pools: list[dict[str, Any]], min_tvl: float = 1_000_000,
 
 
 def _fetch_json(url: str, timeout: int = 20) -> Any:
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    openers: list[urllib.request.OpenerDirector] = []
+    if proxy:
+        openers.append(urllib.request.build_opener(urllib.request.ProxyHandler({"http": proxy, "https": proxy})))
+    openers.append(urllib.request.build_opener(urllib.request.ProxyHandler({})))
+
     for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+        for op in openers:
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+                with op.open(req, timeout=timeout) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
+                continue
+        if attempt < 2:
+            time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"Failed to fetch {url}")
 
 
