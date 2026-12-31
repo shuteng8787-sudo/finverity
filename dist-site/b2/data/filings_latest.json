@@ -1,815 +1,953 @@
 {
   "schema_version": "finverity-b2-v1",
-  "generated_at": "2026-12-30T17:04:29Z",
-  "snapshot_sha256": "2f4394e70779e8e49754aa9552512ca56de5f211e95a1b5b0e3f8d55ee249db0",
+  "generated_at": "2026-12-31T17:04:35Z",
+  "snapshot_sha256": "00ae952ce487dd469d7dad93e665b9d1c11a94fe1f930b595c9289bbe1d69470",
   "hkex_count": 80,
   "hkex_buyback_count": 5,
-  "sec_form4_total": 805,
+  "sec_form4_total": 1112,
   "sec_clusters_count": 40,
   "errors": [],
   "hkex_filings": [
     {
-      "stock_code": "03908",
-      "stock_name": "CICC",
+      "stock_code": "00529",
+      "stock_name": "SIS INT'L",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:59",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001868.htm",
-      "sha256": "c0b8fafe4678c7d0"
+      "title": "Discloseable Continuing Connected Transactions - Tenancy Agreements",
+      "published_hkt": "31/12/2026 22:58",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102337.pdf",
+      "sha256": "fdd1808912cccc9b"
     },
     {
-      "stock_code": "02198",
-      "stock_name": "CHINA SANJIANG",
+      "stock_code": "01449",
+      "stock_name": "LEADER EDU",
       "category": "corporate_disclosure",
-      "title": "VOTING RESULTS OF THE EXTRAORDINARY GENERAL MEETING\nHELD ON 30 DECEMBER 2026",
-      "published_hkt": "30/12/2026 22:58",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001865.pdf",
-      "sha256": "2e51e84f7bda49a4"
+      "title": "FORM OF PROXY FOR USE AT ANNUAL GENERAL MEETING",
+      "published_hkt": "31/12/2026 22:55",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102335.pdf",
+      "sha256": "76accce9c4e6a813"
     },
     {
-      "stock_code": "02198",
-      "stock_name": "CHINA SANJIANG",
+      "stock_code": "01449",
+      "stock_name": "LEADER EDU",
       "category": "corporate_disclosure",
-      "title": "VOTING RESULTS OF THE EXTRAORDINARY GENERAL MEETING\nHELD ON 30 DECEMBER 2026",
-      "published_hkt": "30/12/2026 22:57",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001863.pdf",
-      "sha256": "5d8df098b878adff"
+      "title": "NOTICE OF THE ANNUAL GENERAL MEETING",
+      "published_hkt": "31/12/2026 22:52",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102333.pdf",
+      "sha256": "019e2ade167e8325"
     },
     {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
+      "stock_code": "08159",
+      "stock_name": "CU VENTURE INV",
       "category": "insider_or_equity",
-      "title": "OVERSEAS REGULATORY ANNOUNCEMENT - ANNOUNCEMENT ON RESOLUTIONS OF THE BOARD OF DIRECTORS",
-      "published_hkt": "30/12/2026 22:55",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001861.pdf",
-      "sha256": "2ad5c01372ccbf48"
+      "title": "APPLICATION FOR WAIVER AND EXTENSION OF TIME FOR APPOINTMENT(S) OF INDEPENDENT NON-EXECUTIVE DIRECTOR(S)",
+      "published_hkt": "31/12/2026 22:52",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102331.pdf",
+      "sha256": "d38d7fc39101e43e"
     },
     {
-      "stock_code": "00524",
-      "stock_name": "GW TERROIR",
+      "stock_code": "01449",
+      "stock_name": "LEADER EDU",
+      "category": "share_buyback_or_return",
+      "title": "(1) PROPOSED GRANT OF GENERAL MANDATES\nTO ISSUE AND BUY BACK SHARES,\n(2) RE-ELECTION OF DIRECTORS,\n(3) PROPOSED RE-APPOINTMENT OF AUDITOR\nAND\n(4) NOTICE OF ANNU",
+      "published_hkt": "31/12/2026 22:52",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102329.pdf",
+      "sha256": "b3270dfcc4000fac"
+    },
+    {
+      "stock_code": "01449",
+      "stock_name": "LEADER EDU",
+      "category": "corporate_disclosure",
+      "title": "2026 ENVIRONMENTAL, SOCIAL AND GOVERNANCE REPORT",
+      "published_hkt": "31/12/2026 22:50",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102327.pdf",
+      "sha256": "1a1654ccb5e0caab"
+    },
+    {
+      "stock_code": "02007",
+      "stock_name": "COUNTRY GARDEN",
+      "category": "corporate_disclosure",
+      "title": "OVERSEAS REGULATORY ANNOUNCEMENT",
+      "published_hkt": "31/12/2026 22:50",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102325.pdf",
+      "sha256": "cb7aa05ca941dc6c"
+    },
+    {
+      "stock_code": "01449",
+      "stock_name": "LEADER EDU",
+      "category": "corporate_disclosure",
+      "title": "2026 ANNUAL REPORT",
+      "published_hkt": "31/12/2026 22:50",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102323.pdf",
+      "sha256": "12df4ec1bc4625e3"
+    },
+    {
+      "stock_code": "01959",
+      "stock_name": "ZHONG JU INVEST",
+      "category": "corporate_disclosure",
+      "title": "CONTINUING CONNECTED TRANSACTIONS - RENEWAL OF PROPERTY LEASING FRAMEWORK AGREEMENT",
+      "published_hkt": "31/12/2026 22:49",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102321.pdf",
+      "sha256": "7841f98783326f54"
+    },
+    {
+      "stock_code": "01124",
+      "stock_name": "COASTAL GL",
+      "category": "corporate_disclosure",
+      "title": "INTERIM REPORT 2026",
+      "published_hkt": "31/12/2026 22:48",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102319.pdf",
+      "sha256": "4527ec9b487f9486"
+    },
+    {
+      "stock_code": "08613",
+      "stock_name": "ORIENTAL PAY",
       "category": "insider_or_equity",
-      "title": "LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS",
-      "published_hkt": "30/12/2026 22:55",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001859.pdf",
-      "sha256": "201be467eb25b4da"
+      "title": "APPLICATION FOR WAIVER AND EXTENSION OF TIME FOR APPOINTMENT(S) OF INDEPENDENT NON-EXECUTIVE DIRECTOR(S)",
+      "published_hkt": "31/12/2026 22:48",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102317.pdf",
+      "sha256": "b927e6ae1d429a2e"
     },
     {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
+      "stock_code": "00318",
+      "stock_name": "VONGROUP",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:52",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001858.htm",
-      "sha256": "faec0a5c0bd2dc88"
+      "title": "(1) DELAY IN PUBLICATION OF INTERIM RESULTS FOR THE SIX MONTHS ENDED 31 OCTOBER 2026&#x3b; (2) EXPECTED DELAY IN DESPATCH OF INTERIM REPORT&#x3b; AND (3) CONTIN",
+      "published_hkt": "31/12/2026 22:46",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102315.pdf",
+      "sha256": "27f31979568dcb7a"
     },
     {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
+      "stock_code": "02415",
+      "stock_name": "MEDSCI",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:51",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001856.htm",
-      "sha256": "82b70f3a6b5cc783"
+      "title": "CHANGE OF USE OF PROCEEDS AND EXTENSION OF THE\nEXPECTED TIMELINE FOR THE USE OF PROCEEDS",
+      "published_hkt": "31/12/2026 22:44",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102313.pdf",
+      "sha256": "b5adee83041f73d2"
     },
     {
-      "stock_code": "02373",
-      "stock_name": "BEAUTYFARM MED",
+      "stock_code": "08450",
+      "stock_name": "EDICO HOLDINGS",
       "category": "corporate_disclosure",
-      "title": "DISCLOSEABLE TRANSACTION SUBSCRIPTION OF\nWEALTH MANAGEMENT PRODUCTS",
-      "published_hkt": "30/12/2026 22:51",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001853.pdf",
-      "sha256": "48cfd59b30b72db8"
+      "title": "ANNUAL RESULTS ANNOUNCEMENT FOR THE YEAR ENDED 30TH SEPTEMBER 2026",
+      "published_hkt": "31/12/2026 22:41",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102311.pdf",
+      "sha256": "8721935cf8832c78"
     },
     {
-      "stock_code": "00580",
-      "stock_name": "SUN.KING TECH",
-      "category": "corporate_disclosure",
-      "title": "DISCLOSEABLE TRANSACTION - SUBSCRIPTION TO NEW CAPITAL OF SUNKING SEMICONDUCTOR",
-      "published_hkt": "30/12/2026 22:50",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001851.pdf",
-      "sha256": "ec4ef38cc193c889"
-    },
-    {
-      "stock_code": "06093",
-      "stock_name": "HEVOL SERVICES",
-      "category": "corporate_disclosure",
-      "title": "CONTINUING CONNECTED TRANSACTIONS&#x3b;REVISION OF THE ANNUAL CAPS FOR CONTINUING CONNECTED TRANSACTIONS&#x3b; AND RENEWAL OF CONTINUING CONNECTED TRANSACTIONS",
-      "published_hkt": "30/12/2026 22:49",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001849.pdf",
-      "sha256": "179410bb9051d07d"
-    },
-    {
-      "stock_code": "02631",
-      "stock_name": "SICC",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:48",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001848.htm",
-      "sha256": "0259af38bff2f8a1"
-    },
-    {
-      "stock_code": "02631",
-      "stock_name": "SICC",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:48",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001846.htm",
-      "sha256": "7c856fb57169ca69"
-    },
-    {
-      "stock_code": "01776",
-      "stock_name": "GF SEC",
-      "category": "corporate_disclosure",
-      "title": "ANNOUNCEMENT ON PROGRESS OF A MATERIAL LITIGATION",
-      "published_hkt": "30/12/2026 22:48",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001843.pdf",
-      "sha256": "adf8ed6cd8d592fe"
-    },
-    {
-      "stock_code": "02631",
-      "stock_name": "SICC",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:47",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001842.htm",
-      "sha256": "01de35b61045c30e"
-    },
-    {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:47",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001840.htm",
-      "sha256": "8e5151ca603e4b92"
-    },
-    {
-      "stock_code": "02631",
-      "stock_name": "SICC",
-      "category": "corporate_disclosure",
-      "title": "Articles of Association",
-      "published_hkt": "30/12/2026 22:47",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001837.pdf",
-      "sha256": "c68850b9f55f8ac2"
-    },
-    {
-      "stock_code": "03589",
-      "stock_name": "A HSTECHCC",
-      "category": "corporate_disclosure",
-      "title": "Hang Seng TECH Covered Call Active ETF &lt;03589&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:46",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001835.xlsx",
-      "sha256": "3b19f12fd90ffe4b"
-    },
-    {
-      "stock_code": "01026",
-      "stock_name": "UNIVERSAL TECH",
-      "category": "corporate_disclosure",
-      "title": "POLL RESULTS OF ANNUAL GENERAL MEETING",
-      "published_hkt": "30/12/2026 22:45",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001833.pdf",
-      "sha256": "5766c1e880c18e45"
-    },
-    {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:45",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001832.htm",
-      "sha256": "51d8cb574c126555"
-    },
-    {
-      "stock_code": "03519",
-      "stock_name": "A HSCEICC",
-      "category": "corporate_disclosure",
-      "title": "Hang Seng HSCEI Covered Call Active ETF &lt;03519&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:45",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001829.xlsx",
-      "sha256": "194b4f46b7a66f8a"
-    },
-    {
-      "stock_code": "03438",
-      "stock_name": "HSAI ETF",
-      "category": "corporate_disclosure",
-      "title": "Hang Seng AI Advancement ETF &lt;03438&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:44",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001827.xlsx",
-      "sha256": "06f2460828297870"
-    },
-    {
-      "stock_code": "00323",
-      "stock_name": "MAANSHAN IRON",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:43",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001826.htm",
-      "sha256": "3fe5b450d329774c"
-    },
-    {
-      "stock_code": "00805",
-      "stock_name": "NEW GONOW RV",
-      "category": "corporate_disclosure",
-      "title": "VOLUNTARY ANNOUNCEMENT\nRESOLVING OF HIGH CONCENTRATION OF SHAREHOLDING",
-      "published_hkt": "30/12/2026 22:43",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001823.pdf",
-      "sha256": "e826d1e704addfc7"
-    },
-    {
-      "stock_code": "02529",
-      "stock_name": "HOLLWIN URBAN",
-      "category": "corporate_disclosure",
-      "title": "MAJOR AND CONTINUING CONNECTED TRANSACTIONS (1) RENEWAL OF EXISTING CONTINUING CONNECTED TRANSACTIONS&#x3b; AND (2) NEW CONTINUING CONNECTED TRANSACTIONS UNDER ",
-      "published_hkt": "30/12/2026 22:43",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001821.pdf",
-      "sha256": "ced4fc9f3a50a8dd"
-    },
-    {
-      "stock_code": "03444",
-      "stock_name": "HS HK EQUITY",
-      "category": "corporate_disclosure",
-      "title": "Hang Seng FTSE HONG KONG ETF &lt;03444&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:43",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001819.xlsx",
-      "sha256": "270897368f5ce892"
-    },
-    {
-      "stock_code": "02126",
-      "stock_name": "JW THERAP-B",
-      "category": "corporate_disclosure",
-      "title": "GRANT OF EXTENSION OF WAIVER FROM STRICT COMPLIANCE\nWITH RULE 14A.53 OF THE LISTING RULES UNDER THE LICENSE\nAND STRATEGIC ALLIANCE AGREEMENT",
-      "published_hkt": "30/12/2026 22:41",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001817.pdf",
-      "sha256": "eea08692daffba31"
-    },
-    {
-      "stock_code": "03170",
-      "stock_name": "HS GOLD ETF",
-      "category": "corporate_disclosure",
-      "title": "HANG SENG GOLD ETF &lt; 03170&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:41",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001815.xlsx",
-      "sha256": "e69294b55a7fabd6"
-    },
-    {
-      "stock_code": "00524",
-      "stock_name": "GW TERROIR",
+      "stock_code": "02009",
+      "stock_name": "BBMG",
       "category": "insider_or_equity",
-      "title": "(1) APPOINTMENT OF EXECUTIVE DIRECTOR&#x3b;\n(2) CHANGE OF CHAIRMAN OF THE BOARD AND ACTING\nCHIEF EXECUTIVE OFFICER OF THE COMPANY&#x3b; AND\n(3) CHANGES IN COMPO",
-      "published_hkt": "30/12/2026 22:40",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001813.pdf",
-      "sha256": "9101b919368ae2e5"
+      "title": "FURTHER UPDATE ANNOUNCEMENT PURSUANT TO RULES 13.51B(2), 13.51(2)(h) AND (n) OF THE LISTING RULES",
+      "published_hkt": "31/12/2026 22:40",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102309.pdf",
+      "sha256": "51e00ec3498974dd"
     },
     {
-      "stock_code": "03466",
-      "stock_name": "HS HIGH DIV",
+      "stock_code": "01124",
+      "stock_name": "COASTAL GL",
       "category": "corporate_disclosure",
-      "title": "HANG SENG HIGH DIVIDEND 30 INDEX ETF &lt;03466&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:39",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001811.xlsx",
-      "sha256": "da7c5c103dbb73a7"
+      "title": "JOINT ANNOUNCEMENT\nFURTHER DELAY IN DESPATCH OF THE COMPOSITE DOCUMENT\nIN RELATION TO THE MANDATORY CONDITIONAL CASH OFFER BY\nQUAM SECURITIES LIMITED\nFOR AND ON",
+      "published_hkt": "31/12/2026 22:39",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102307.pdf",
+      "sha256": "4fe8f0072b460b5a"
     },
     {
-      "stock_code": "03410",
-      "stock_name": "HS JAPAN TPX100",
+      "stock_code": "00399",
+      "stock_name": "STARCOIN GROUP",
       "category": "corporate_disclosure",
-      "title": "HANG SENG JAPAN TOPIX 100 INDEX ETF &lt; 03410&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:37",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001809.xlsx",
-      "sha256": "9f78e65463189ce8"
+      "title": "QUARTERLY UPDATES ON THE IMPLEMENTATION OF ACTION\nPLANS TO RESOLVE THE DISCLAIMER OF OPINION\nAND CONTINUED SUSPENSION OF TRADING",
+      "published_hkt": "31/12/2026 22:38",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102305.pdf",
+      "sha256": "94a061b798e5d3b1"
     },
     {
-      "stock_code": "03136",
-      "stock_name": "HSI ESG ETF",
+      "stock_code": "01085",
+      "stock_name": "HXTL",
       "category": "corporate_disclosure",
-      "title": "HSI ESG ENHANCED SELECT INDEX ETF&lt;03136&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:36",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001807.xlsx",
-      "sha256": "4d8ca435e178a831"
+      "title": "SUPPLEMENTAL ANNOUNCEMENT - DISCLOSEABLE TRANSACTION IN RELATION TO THE PROPOSED GROUP RESTRUCTURING AND PROFIT FORECAST",
+      "published_hkt": "31/12/2026 22:36",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102303.pdf",
+      "sha256": "bc6684708bb79bd5"
     },
     {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
+      "stock_code": "00854",
+      "stock_name": "WILLAS-ARRAY",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:35",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001806.htm",
-      "sha256": "fdf95bf944e8fc27"
+      "title": "Resignation of Chief Financial Officer",
+      "published_hkt": "31/12/2026 22:36",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102301.pdf",
+      "sha256": "22a449885a70baf6"
     },
     {
-      "stock_code": "02631",
-      "stock_name": "SICC",
+      "stock_code": "01376",
+      "stock_name": "RAFFLESINTERIOR",
       "category": "corporate_disclosure",
-      "title": "POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING",
-      "published_hkt": "30/12/2026 22:35",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001803.pdf",
-      "sha256": "11dd780512daa757"
+      "title": "QUARTERLY UPDATE ON RESUMPTION PROCESS AND CONTINUED SUSPENSION OF TRADING",
+      "published_hkt": "31/12/2026 22:34",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102299.pdf",
+      "sha256": "65394e2b32c24f8f"
     },
     {
-      "stock_code": "03128 83128",
-      "stock_name": "HS AINDTOPETF HS AINDTOPETF-R",
+      "stock_code": "02105",
+      "stock_name": "LAEKNA-B",
       "category": "corporate_disclosure",
-      "title": "HANG SENG CHINA A INDUSTRY TOP INDEX ETF &lt;83128&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:34",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001801.xlsx",
-      "sha256": "1b47ca01236927fc"
+      "title": "CHANGE OF NAME OF PRINCIPAL SHARE REGISTRAR AND\nTRANSFER OFFICE AND REGISTERED OFFICE\nIN CAYMAN ISLANDS",
+      "published_hkt": "31/12/2026 22:33",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102297.pdf",
+      "sha256": "dea293a8d611309a"
     },
     {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:34",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001800.htm",
-      "sha256": "fd6b0843075c3bb8"
+      "stock_code": "02623",
+      "stock_name": "HK GOLD IND GP",
+      "category": "insider_or_equity",
+      "title": "LIST OF DIRECTORS AND THEIR ROLE AND FUNCTION",
+      "published_hkt": "31/12/2026 22:32",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102295.pdf",
+      "sha256": "c83715f211434708"
     },
     {
-      "stock_code": "01756",
-      "stock_name": "CHI SCI&EDU IND",
-      "category": "corporate_disclosure",
-      "title": "FORM OF PROXY FOR USE AT ANNUAL GENERAL MEETING TO BE HELD ON JANUARY 22, 2027",
-      "published_hkt": "30/12/2026 22:34",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001797.pdf",
-      "sha256": "932b5e7029246b20"
-    },
-    {
-      "stock_code": "07525",
-      "stock_name": "XI2EFUND HKTECH",
-      "category": "corporate_disclosure",
-      "title": "7525 NEWS",
-      "published_hkt": "30/12/2026 22:34",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001795.xlsx",
-      "sha256": "0ed3dba0a346829b"
-    },
-    {
-      "stock_code": "06190",
-      "stock_name": "BANKOFJIUJIANG",
-      "category": "corporate_disclosure",
-      "title": "ARTICLES OF ASSOCIATION",
-      "published_hkt": "30/12/2026 22:34",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001793.pdf",
-      "sha256": "0d5c5b945eb9935d"
-    },
-    {
-      "stock_code": "03509",
-      "stock_name": "EFUND MPF CN A",
-      "category": "corporate_disclosure",
-      "title": "3509 NEWS",
-      "published_hkt": "30/12/2026 22:33",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001791.xlsx",
-      "sha256": "a84cfe7dd8ef063d"
-    },
-    {
-      "stock_code": "02580",
-      "stock_name": "AUX ELECTRIC",
-      "category": "corporate_disclosure",
-      "title": "POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON DECEMBER 30, 2026",
-      "published_hkt": "30/12/2026 22:33",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001789.pdf",
-      "sha256": "f42790cbd698efc2"
-    },
-    {
-      "stock_code": "03032",
-      "stock_name": "HSTECH ETF",
-      "category": "corporate_disclosure",
-      "title": "HANG SENG TECH INDEX ETF &lt; 03032&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:33",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001787.xlsx",
-      "sha256": "b79ecc84bfd83e38"
-    },
-    {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
-      "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:32",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001786.htm",
-      "sha256": "8c27de432c4d57d1"
-    },
-    {
-      "stock_code": "07225",
-      "stock_name": "XL2EFUND HKTECH",
-      "category": "corporate_disclosure",
-      "title": "7225 NEWS",
-      "published_hkt": "30/12/2026 22:32",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001783.xlsx",
-      "sha256": "8d18af2ba87a1e18"
-    },
-    {
-      "stock_code": "06190",
-      "stock_name": "BANKOFJIUJIANG",
+      "stock_code": "02350",
+      "stock_name": "MTT GROUP",
       "category": "share_buyback_or_return",
       "title": "Next Day Disclosure Return",
-      "published_hkt": "30/12/2026 22:32",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001781.pdf",
-      "sha256": "0bc120bb086166c8"
+      "published_hkt": "31/12/2026 22:32",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102293.pdf",
+      "sha256": "55566288c2b08edc"
     },
     {
-      "stock_code": "01756",
-      "stock_name": "CHI SCI&EDU IND",
+      "stock_code": "01362",
+      "stock_name": "SIS MOBILE",
       "category": "corporate_disclosure",
-      "title": "NOTICE OF ANNUAL GENERAL MEETING",
-      "published_hkt": "30/12/2026 22:32",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001779.pdf",
-      "sha256": "f985bb3e520fb007"
+      "title": "Discloseable Continuing Connected Transactions - Tenancy Agreements",
+      "published_hkt": "31/12/2026 22:32",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102291.pdf",
+      "sha256": "debf564a2a7ed6a3"
     },
     {
-      "stock_code": "02838",
-      "stock_name": "HS FCI50 ETF",
+      "stock_code": "08052",
+      "stock_name": "LUK HING ENT",
       "category": "corporate_disclosure",
-      "title": "HS FCI50 ETF &lt;02838&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:31",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001777.xlsx",
-      "sha256": "4752c3ebaa6dd25f"
+      "title": "(1) QUARTERLY UPDATE ON PROGRESS OF RESUMPTION&#x3b; AND\n(2) CONTINUED SUSPENSION OF TRADING",
+      "published_hkt": "31/12/2026 22:31",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102289.pdf",
+      "sha256": "10ed1dd87212a6f1"
     },
     {
-      "stock_code": "03579",
-      "stock_name": "EFUND MPF HK",
+      "stock_code": "08510",
+      "stock_name": "TOPSTANDARDCORP",
       "category": "corporate_disclosure",
-      "title": "3579 NEWS",
-      "published_hkt": "30/12/2026 22:31",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001775.xlsx",
-      "sha256": "2707eb0cce8c6dbc"
+      "title": "COMPANY INFORMATION SHEET",
+      "published_hkt": "31/12/2026 22:31",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102287.pdf",
+      "sha256": "2c9241e6aea4321a"
     },
     {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
+      "stock_code": "03752",
+      "stock_name": "ROKAE ROBOTICS",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:31",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001774.htm",
-      "sha256": "96c08d95446311bc"
+      "title": "2027 Share Award Scheme",
+      "published_hkt": "31/12/2026 22:31",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102285.pdf",
+      "sha256": "581611655735f023"
+    },
+    {
+      "stock_code": "08510",
+      "stock_name": "TOPSTANDARDCORP",
+      "category": "insider_or_equity",
+      "title": "LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS",
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102283.pdf",
+      "sha256": "6033fd57c3277bfc"
+    },
+    {
+      "stock_code": "02623",
+      "stock_name": "HK GOLD IND GP",
+      "category": "insider_or_equity",
+      "title": "(1) RESIGNATION OF EXECUTIVE DIRECTOR AND\nNON-EXECUTIVE DIRECTORS&#x3b;\nAND\n(2) CHANGE IN COMPOSITION OF\nBOARD COMMITTEE",
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102281.pdf",
+      "sha256": "2bd967cdd1c43b45"
+    },
+    {
+      "stock_code": "01703",
+      "stock_name": "EASYHOLD GROUP",
+      "category": "corporate_disclosure",
+      "title": "Notification Letter and Reply Form to Non-Registered Holder",
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102279.pdf",
+      "sha256": "84b206734e8d945a"
+    },
+    {
+      "stock_code": "06699",
+      "stock_name": "ANGELALIGN",
+      "category": "corporate_disclosure",
+      "title": "DATA SECURITY INCIDENT",
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102277.pdf",
+      "sha256": "acc58d8baaa24f56"
+    },
+    {
+      "stock_code": "08510",
+      "stock_name": "TOPSTANDARDCORP",
+      "category": "insider_or_equity",
+      "title": "RESIGNATION OF CHIEF EXECUTIVE OFFICER,\nCHANGE OF EXECUTIVE DIRECTORS, CHAIRMAN OF THE BOARD,\nAUTHORISED REPRESENTATIVE, PROCESS AGENT AND\nCOMPOSITION OF BOARD ",
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102275.pdf",
+      "sha256": "7ca445eaa022ec8f"
     },
     {
       "stock_code": "01783",
       "stock_name": "ENVISION GREEN",
       "category": "share_buyback_or_return",
       "title": "Next Day Disclosure Return",
-      "published_hkt": "30/12/2026 22:30",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001771.pdf",
-      "sha256": "9311c7981120e766"
+      "published_hkt": "31/12/2026 22:30",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102273.pdf",
+      "sha256": "2485e40eee40726c"
     },
     {
-      "stock_code": "01628",
-      "stock_name": "YUZHOU GROUP",
+      "stock_code": "01703",
+      "stock_name": "EASYHOLD GROUP",
       "category": "corporate_disclosure",
-      "title": "INSIDE INFORMATION (1) UPDATE ON THE LIQUIDITY OF THE GROUP (2) UPDATE ON THE DEBT RESTRUCTURING",
-      "published_hkt": "30/12/2026 22:30",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001769.pdf",
-      "sha256": "fba210c6381b8117"
+      "title": "Notification Letter and Reply Form to Registered Shareholders",
+      "published_hkt": "31/12/2026 22:29",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102271.pdf",
+      "sha256": "6fe28a5e42e391e7"
     },
     {
-      "stock_code": "06190",
-      "stock_name": "BANKOFJIUJIANG",
+      "stock_code": "03081 09081 83081",
+      "stock_name": "VALUEGOLD ETF VALUEGOLD ETF-U VALUEGOLD ETF-R",
       "category": "corporate_disclosure",
-      "title": "COMPLETION OF ISSUANCE OF DOMESTIC SHARES UNDER SPECIFIC MANDATE, ADOPTION OF THE ALTERNATIVE THRESHOLD FOR THE MINIMUM PRESCRIBED PUBLIC FLOAT AND CHANGE IN RE",
-      "published_hkt": "30/12/2026 22:30",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001767.pdf",
-      "sha256": "711fd014c130819f"
-    },
-    {
-      "stock_code": "01208",
-      "stock_name": "MMG",
-      "category": "corporate_disclosure",
-      "title": "NOTIFICATION OF SPECIFIED DATE UNDER UNCERTIFICATED SECURITIES MARKET REGIME",
-      "published_hkt": "30/12/2026 22:30",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001765.pdf",
-      "sha256": "39959247bd524f03"
+      "title": "03081, 83081, 9081 Information",
+      "published_hkt": "31/12/2026 22:29",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102269.xlsx",
+      "sha256": "5b4f5d16267ec40d"
     },
     {
       "stock_code": "02802 03121 03133 03149 03431 03469 03473 03499 03537",
       "stock_name": "A CSOP HSCEICC CSOP KOSPI CSOP CSI300 CSOP PIONR TECH CSOP HKKRTECH CSOP SCHIGHDIV CSOP A TEC&DIV CSOP AI BOTTLNK A CSOP KOSPICC",
       "category": "corporate_disclosure",
       "title": "2802, 3431, 3473, 3469, 3133, 3121, 3537, 3149, 3499 NEWS",
-      "published_hkt": "30/12/2026 22:29",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001763.xlsx",
-      "sha256": "cb2969bc1b06e81b"
+      "published_hkt": "31/12/2026 22:28",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102267.xlsx",
+      "sha256": "1b38e50e9a0a2928"
     },
     {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
+      "stock_code": "03752",
+      "stock_name": "ROKAE ROBOTICS",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:29",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001762.htm",
-      "sha256": "d06f119cd337deda"
+      "title": "PROXY FORM FOR EXTRAORDINARY GENERAL MEETING",
+      "published_hkt": "31/12/2026 22:27",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102265.pdf",
+      "sha256": "68a5ba4ff3a123d3"
     },
     {
-      "stock_code": "02828 82828",
-      "stock_name": "HSCEI ETF HSCEI ETF-R",
+      "stock_code": "01777",
+      "stock_name": "FANTASIA",
       "category": "corporate_disclosure",
-      "title": "HANG SENG CHINA ENTERPRISES INDEX ETF &lt;02828&gt; INFORMATION",
-      "published_hkt": "30/12/2026 22:29",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001759.xlsx",
-      "sha256": "9b52d1862acfc0da"
-    },
-    {
-      "stock_code": "03456",
-      "stock_name": "EFUND HKEX TECH",
-      "category": "corporate_disclosure",
-      "title": "3456 NEWS",
-      "published_hkt": "30/12/2026 22:29",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001757.xlsx",
-      "sha256": "c1475594c92cb823"
-    },
-    {
-      "stock_code": "01756",
-      "stock_name": "CHI SCI&EDU IND",
-      "category": "share_buyback_or_return",
-      "title": "(1) ADOPTION OF AUDITED CONSOLIDATED FINANCIAL STATEMENTS AND REPORTS OF DIRECTORS AND INDEPENDENT AUDITOR&#x3b; (2) PROPOSED GRANT OF GENERAL MANDATES TO ISSUE",
-      "published_hkt": "30/12/2026 22:28",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001755.pdf",
-      "sha256": "7bab326aafd9d8ad"
-    },
-    {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
-      "category": "corporate_disclosure",
-      "title": "IMPLEMENTATION RULES FOR\nTHE AUDIT AND RISK CONTROL COMMITTEE\nUNDER THE BOARD",
-      "published_hkt": "30/12/2026 22:27",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001753.pdf",
-      "sha256": "899bbf0c8721104d"
-    },
-    {
-      "stock_code": "03030 03101 03443 03447",
-      "stock_name": "CSOP GOLD CSOP A500 CSOP HK EQUITY CSOP AP REITS",
-      "category": "corporate_disclosure",
-      "title": "3443, 3101, 3030, 3447 NEWS",
-      "published_hkt": "30/12/2026 22:27",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001751.xlsx",
-      "sha256": "f4983e8e0973371e"
+      "title": "QUARTERLY UPDATE ANNOUNCEMENT IN RELATION TO\nTHE ACTIONS TAKEN BY THE COMPANY TO ADDRESS\nTHE AUDIT DISCLAIMER OF OPINION",
+      "published_hkt": "31/12/2026 22:26",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102263.pdf",
+      "sha256": "0c3f2064d86af179"
     },
     {
       "stock_code": "02822 03005 03033 03147 03153 03193 03432",
       "stock_name": "CSOP A50 ETF X CSOPCSI500 CSOP HS TECH X CSOPCHINEXT CSOP NIKKEI225 CSOP CSI 5G CSOP HKCNCON",
       "category": "corporate_disclosure",
       "title": "3005, 3033, 3153, 3432, 3193, 2822, 3147 NEWS",
-      "published_hkt": "30/12/2026 22:26",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001749.xlsx",
-      "sha256": "f72d355fd7989bd2"
+      "published_hkt": "31/12/2026 22:25",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102261.xlsx",
+      "sha256": "27bca99bffd980c8"
     },
     {
-      "stock_code": "08493",
-      "stock_name": "S. DRAGON",
+      "stock_code": "00866",
+      "stock_name": "CHINA QINFA",
       "category": "corporate_disclosure",
-      "title": "INSIDE INFORMATION (1) KEY FINDINGS OF THE INTERNAL CONTROL REVIEW&#x3b; AND (2) CONTINUED SUSPENSION OF TRADING",
-      "published_hkt": "30/12/2026 22:25",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1230/2026123001747.pdf",
-      "sha256": "dab5f9ae9a09f58e"
+      "title": "CONTINUING CONNECTED TRANSACTION - COAL SALE UNDER THE 2026 COAL SUPPLY AGREEMENT",
+      "published_hkt": "31/12/2026 22:23",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102259.pdf",
+      "sha256": "a7dfff10438556ee"
     },
     {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
-      "category": "insider_or_equity",
-      "title": "ANNOUNCEMENT ON THE AMENDMENTS\nTO THE IMPLEMENTATION\nRULES OF THE AUDIT AND RISK CONTROL COMMITTEE",
-      "published_hkt": "30/12/2026 22:24",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001745.pdf",
-      "sha256": "cba6301c5d43e434"
-    },
-    {
-      "stock_code": "01756",
-      "stock_name": "CHI SCI&EDU IND",
+      "stock_code": "00607",
+      "stock_name": "FULLSHARE",
       "category": "corporate_disclosure",
-      "title": "2026 Annual Report",
-      "published_hkt": "30/12/2026 22:23",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001743.pdf",
-      "sha256": "a00131691ac63454"
+      "title": "Documents on Display",
+      "published_hkt": "31/12/2026 22:22",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102226.htm",
+      "sha256": "b373bd54f94e9e87"
     },
     {
-      "stock_code": "01657",
-      "stock_name": "SEFON HOLDINGS",
+      "stock_code": "03752",
+      "stock_name": "ROKAE ROBOTICS",
       "category": "corporate_disclosure",
-      "title": "INTERIM REPORT 2026",
-      "published_hkt": "30/12/2026 22:23",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001741.pdf",
-      "sha256": "87e9e8e2bbfce938"
-    },
-    {
-      "stock_code": "01756",
-      "stock_name": "CHI SCI&EDU IND",
-      "category": "corporate_disclosure",
-      "title": "RETIREMENT OF EXISTING AUDITOR AND PROPOSED APPOINTMENT OF NEW AUDITOR",
-      "published_hkt": "30/12/2026 22:23",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001739.pdf",
-      "sha256": "dbff42a48626bd74"
-    },
-    {
-      "stock_code": "02800 82800",
-      "stock_name": "TRACKER FUND TRACKER FUND-R",
-      "category": "corporate_disclosure",
-      "title": "Summary Information",
-      "published_hkt": "30/12/2026 22:23",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001737.xlsx",
-      "sha256": "fe04a38ea8d041ea"
-    },
-    {
-      "stock_code": "06896",
-      "stock_name": "GOLDEN THROAT",
-      "category": "corporate_disclosure",
-      "title": "ANNOUNCEMENT\nRENEWAL OF CONTINUING CONNECTED TRANSACTION\n2027 PROCUREMENT FRAMEWORK AGREEMENT",
-      "published_hkt": "30/12/2026 22:22",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001735.pdf",
-      "sha256": "a8d04f88464f3d40"
-    },
-    {
-      "stock_code": "01065",
-      "stock_name": "TIANJIN CAPITAL",
-      "category": "corporate_disclosure",
-      "title": "INSIDE INFORMATION\nANNOUNCEMENT IN RELATION TO COLLECTION OF\nACCOUNTS RECEIVABLE",
-      "published_hkt": "30/12/2026 22:22",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001733.pdf",
-      "sha256": "9f9b96e252689985"
-    },
-    {
-      "stock_code": "03437 09437 83437",
-      "stock_name": "BOS CSOE HIDV BOS CSOE HIDV-U BOS CSOE HIDV-R",
-      "category": "corporate_disclosure",
-      "title": "03437 &amp; 09437 &amp; 83437 news",
-      "published_hkt": "30/12/2026 22:20",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001731.xlsx",
-      "sha256": "1138de254c83defe"
+      "title": "NOTICE OF THE EXTRAORDINARY GENERAL MEETING",
+      "published_hkt": "31/12/2026 22:22",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102227.pdf",
+      "sha256": "f89f4edd3d17c197"
     },
     {
       "stock_code": "03199",
       "stock_name": "ICBCCSOP CGPB",
       "category": "corporate_disclosure",
       "title": "3199 NEWS",
-      "published_hkt": "30/12/2026 22:19",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001729.xlsx",
-      "sha256": "48ae69462009591f"
+      "published_hkt": "31/12/2026 22:22",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102223.xlsx",
+      "sha256": "d3948ff01d0d4ecf"
     },
     {
-      "stock_code": "02269",
-      "stock_name": "WUXI BIO",
+      "stock_code": "03589",
+      "stock_name": "A HSTECHCC",
       "category": "corporate_disclosure",
-      "title": "Terms of Reference of the Nomination Committee (Adopted by the Board on May 17, 2017 and\nrevised by the Board on December 30, 2026)",
-      "published_hkt": "30/12/2026 22:19",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001727.pdf",
-      "sha256": "1e4cdb891eff090c"
+      "title": "Hang Seng TECH Covered Call Active ETF &lt;03589&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:19",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102219.xlsx",
+      "sha256": "5cb51757ba6dfaa0"
     },
     {
-      "stock_code": "08156",
-      "stock_name": "SINOPHARM TECH",
+      "stock_code": "03519",
+      "stock_name": "A HSCEICC",
       "category": "corporate_disclosure",
-      "title": "MAJOR AND CONNECTED TRANSACTION IN RELATION TO THE DISPOSAL OF THE ENTIRE EQUITY INTEREST IN THE TARGET COMPANY",
-      "published_hkt": "30/12/2026 22:19",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1230/2026123001725.pdf",
-      "sha256": "4dd8dab225ba1f09"
+      "title": "Hang Seng HSCEI Covered Call Active ETF &lt;03519&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:18",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102217.xlsx",
+      "sha256": "f182dbc89c513c7d"
     },
     {
-      "stock_code": "09896",
-      "stock_name": "MNSO",
+      "stock_code": "03752",
+      "stock_name": "ROKAE ROBOTICS",
+      "category": "corporate_disclosure",
+      "title": "(1) PROPOSED GRANT OF GENERAL MANDATE TO ISSUE H SHARES&#x3b;\n(2) PROPOSED ADOPTION OF THE 2027 SHARE AWARD SCHEME\nAND SCHEME MANDATE LIMIT&#x3b;\n(3) PROPOSED A",
+      "published_hkt": "31/12/2026 22:17",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102215.pdf",
+      "sha256": "366108c9eed9b90a"
+    },
+    {
+      "stock_code": "03476",
+      "stock_name": "A HSJPUSINCOME",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG JPMORGAN US EQUITY PREMIUM INCOME ACTIVE ETF&lt;03476&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:16",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102213.xlsx",
+      "sha256": "76694504aa356e26"
+    },
+    {
+      "stock_code": "03438",
+      "stock_name": "HSAI ETF",
+      "category": "corporate_disclosure",
+      "title": "Hang Seng AI Advancement ETF &lt;03438&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:14",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102211.xlsx",
+      "sha256": "332a62968c18f2cf"
+    },
+    {
+      "stock_code": "03509",
+      "stock_name": "EFUND MPF CN A",
+      "category": "corporate_disclosure",
+      "title": "3509 NEWS",
+      "published_hkt": "31/12/2026 22:14",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102209.xlsx",
+      "sha256": "4f03f421d683981d"
+    },
+    {
+      "stock_code": "03444",
+      "stock_name": "HS HK EQUITY",
+      "category": "corporate_disclosure",
+      "title": "Hang Seng FTSE HONG KONG ETF &lt;03444&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:12",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102207.xlsx",
+      "sha256": "2e4b01631c809a8c"
+    },
+    {
+      "stock_code": "03579",
+      "stock_name": "EFUND MPF HK",
+      "category": "corporate_disclosure",
+      "title": "3579 NEWS",
+      "published_hkt": "31/12/2026 22:11",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102205.xlsx",
+      "sha256": "98d4b7114a4e3ce1"
+    },
+    {
+      "stock_code": "06908",
+      "stock_name": "HG SEMI",
+      "category": "corporate_disclosure",
+      "title": "Notification Letter and Request Form to Non-Registered Shareholders",
+      "published_hkt": "31/12/2026 22:10",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102203.pdf",
+      "sha256": "c6fad5b310d06a97"
+    },
+    {
+      "stock_code": "03170",
+      "stock_name": "HS GOLD ETF",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG GOLD ETF &lt; 03170&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:10",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102201.xlsx",
+      "sha256": "13171d24027ee27a"
+    },
+    {
+      "stock_code": "09955",
+      "stock_name": "CLOUDR",
+      "category": "share_buyback_or_return",
+      "title": "DISCLOSEABLE TRANSACTION IN RELATION TO AGREEMENTS FOR REPURCHASE OF APPROXIMATELY 8.51% EQUITY INTEREST IN ANHUI SHENGDA",
+      "published_hkt": "31/12/2026 22:10",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102199.pdf",
+      "sha256": "1606bf22b2a136a6"
+    },
+    {
+      "stock_code": "03456",
+      "stock_name": "EFUND HKEX TECH",
+      "category": "corporate_disclosure",
+      "title": "3456 NEWS",
+      "published_hkt": "31/12/2026 22:09",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102197.xlsx",
+      "sha256": "2a3747ce354de04f"
+    },
+    {
+      "stock_code": "03752",
+      "stock_name": "ROKAE ROBOTICS",
+      "category": "corporate_disclosure",
+      "title": "PROPOSED ADOPTION OF THE 2027 SHARE AWARD SCHEME",
+      "published_hkt": "31/12/2026 22:09",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102195.pdf",
+      "sha256": "d58079cfeb08dec7"
+    },
+    {
+      "stock_code": "06908",
+      "stock_name": "HG SEMI",
+      "category": "corporate_disclosure",
+      "title": "Notification Letter and Request Form to Registered Shareholders",
+      "published_hkt": "31/12/2026 22:08",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102193.pdf",
+      "sha256": "2f4abe6380fa5b5b"
+    },
+    {
+      "stock_code": "03466",
+      "stock_name": "HS HIGH DIV",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG HIGH DIVIDEND 30 INDEX ETF &lt;03466&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:07",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102191.xlsx",
+      "sha256": "8529ebd56d2b1b8b"
+    },
+    {
+      "stock_code": "00607",
+      "stock_name": "FULLSHARE",
+      "category": "corporate_disclosure",
+      "title": "Letter to Non-registered holders - Notification of Publication of Circular containing Notice of Extraordinary General Meeting and Request Form",
+      "published_hkt": "31/12/2026 22:05",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102189.pdf",
+      "sha256": "c552f73df5938426"
+    },
+    {
+      "stock_code": "06908",
+      "stock_name": "HG SEMI",
+      "category": "corporate_disclosure",
+      "title": "Documents on Display",
+      "published_hkt": "31/12/2026 22:04",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102174.htm",
+      "sha256": "d5f7bb1aa414c08b"
+    },
+    {
+      "stock_code": "03410",
+      "stock_name": "HS JAPAN TPX100",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG JAPAN TOPIX 100 INDEX ETF &lt; 03410&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:04",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102171.xlsx",
+      "sha256": "a237abeac711dbee"
+    },
+    {
+      "stock_code": "02098",
+      "stock_name": "ZALL SMARTCOM",
+      "category": "insider_or_equity",
+      "title": "LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS",
+      "published_hkt": "31/12/2026 22:03",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102169.pdf",
+      "sha256": "45bae0a45e3c8dcb"
+    },
+    {
+      "stock_code": "00607",
+      "stock_name": "FULLSHARE",
+      "category": "corporate_disclosure",
+      "title": "Letter to Registered Shareholders - Notification of Publication of Circular containing Notice of Extraordinary General Meeting and Proxy Form and Change Request",
+      "published_hkt": "31/12/2026 22:03",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102167.pdf",
+      "sha256": "723a41be190d0966"
+    },
+    {
+      "stock_code": "08529",
+      "stock_name": "UBOT HOLDING",
+      "category": "corporate_disclosure",
+      "title": "COMPANY INFORMATION SHEET",
+      "published_hkt": "31/12/2026 22:02",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102165.pdf",
+      "sha256": "b37bf42e0ca5f35f"
+    },
+    {
+      "stock_code": "02098",
+      "stock_name": "ZALL SMARTCOM",
+      "category": "insider_or_equity",
+      "title": "RESIGNATION OF EXECUTIVE DIRECTOR",
+      "published_hkt": "31/12/2026 22:02",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102161.pdf",
+      "sha256": "130940153ece765d"
+    },
+    {
+      "stock_code": "09690",
+      "stock_name": "TUHU-W",
       "category": "share_buyback_or_return",
       "title": "Next Day Disclosure Return",
-      "published_hkt": "30/12/2026 22:18",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001723.pdf",
-      "sha256": "9595fa67295671f4"
+      "published_hkt": "31/12/2026 22:02",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102163.pdf",
+      "sha256": "08c26149cec9adbf"
     },
     {
-      "stock_code": "03004",
-      "stock_name": "CSOP VIETNAM30",
+      "stock_code": "03931",
+      "stock_name": "CALB",
       "category": "corporate_disclosure",
-      "title": "3004 NEWS",
-      "published_hkt": "30/12/2026 22:14",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001721.xlsx",
-      "sha256": "d3565e033ad24c12"
+      "title": "CONNECTED AND DISCLOSEABLE TRANSACTION\nCAPITAL INJECTION IN HEFEI COMPANY",
+      "published_hkt": "31/12/2026 22:01",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102159.pdf",
+      "sha256": "8873a25c4200fdfc"
     },
     {
-      "stock_code": "02603",
-      "stock_name": "JIHONG CO",
+      "stock_code": "03136",
+      "stock_name": "HSI ESG ETF",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:14",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001720.htm",
-      "sha256": "4a165367b1ec2d0a"
+      "title": "HSI ESG ENHANCED SELECT INDEX ETF&lt;03136&gt; INFORMATION",
+      "published_hkt": "31/12/2026 22:01",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102157.xlsx",
+      "sha256": "6efbc04d2897c73c"
     },
     {
-      "stock_code": "03003",
-      "stock_name": "CSOP MSCI A 50",
+      "stock_code": "08021",
+      "stock_name": "WLS HOLDINGS",
       "category": "corporate_disclosure",
-      "title": "3003 NEWS",
-      "published_hkt": "30/12/2026 22:13",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001717.xlsx",
-      "sha256": "4e1d0e3a487d97d5"
+      "title": "INTERIM RESULTS ANNOUNCEMENT\nFOR THE SIX MONTHS ENDED 31 OCTOBER 2026",
+      "published_hkt": "31/12/2026 22:01",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102155.pdf",
+      "sha256": "490a2491c306233b"
     },
     {
-      "stock_code": "01193",
-      "stock_name": "CHINA RES GAS",
+      "stock_code": "03377",
+      "stock_name": "SINO-OCEAN GP",
       "category": "corporate_disclosure",
-      "title": "CONNECTED TRANSACTION\nACQUISITION OF EQUITY INTERESTS IN SHENZHEN RUNCHENG",
-      "published_hkt": "30/12/2026 22:12",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001715.pdf",
-      "sha256": "7cf6ba3b074cb203"
+      "title": "INSIDE INFORMATION - INFORMATION UPDATE ON BONDS OF A SUBSIDIARY",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102153.pdf",
+      "sha256": "c18faf8f0fcf9663"
     },
     {
-      "stock_code": "02603",
-      "stock_name": "JIHONG CO",
+      "stock_code": "08529",
+      "stock_name": "UBOT HOLDING",
+      "category": "insider_or_equity",
+      "title": "LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102151.pdf",
+      "sha256": "273e6b5db0b32bc5"
+    },
+    {
+      "stock_code": "08149",
+      "stock_name": "ALTUS HLDGS",
+      "category": "insider_or_equity",
+      "title": "(1) RESIGNATION OF INDEPENDENT NON-EXECUTIVE DIRECTOR&#x3b; AND (2) CHANGE OF COMPOSITION OF BOARD COMMITTEES",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102149.pdf",
+      "sha256": "ad8fc4b9b69db2d6"
+    },
+    {
+      "stock_code": "02362",
+      "stock_name": "JINCHUAN INTL",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:12",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001712.htm",
-      "sha256": "0b8b0804453ff73d"
+      "title": "COMPLETION OF DISCLOSEABLE AND CONNECTED TRANSACTION - DISPOSAL OF AN INTEREST IN A SUBSIDIARY IN RELATION TO RENEWAL OF MINING PERMIT",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102145.pdf",
+      "sha256": "f653f61cf79f0d04"
     },
     {
-      "stock_code": "02618",
-      "stock_name": "JD LOGISTICS",
-      "category": "share_buyback_or_return",
-      "title": "Next Day Disclosure Return",
-      "published_hkt": "30/12/2026 22:12",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001713.pdf",
-      "sha256": "60a6da440e89935e"
-    },
-    {
-      "stock_code": "01919",
-      "stock_name": "COSCO SHIP HOLD",
+      "stock_code": "08321",
+      "stock_name": "TAI KAM HLDGS",
       "category": "corporate_disclosure",
-      "title": "An announcement has just been published by the issuer in the Chinese section of this website, a corresponding version of which may or may not be published in th",
-      "published_hkt": "30/12/2026 22:11",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001710.htm",
-      "sha256": "70bd9f625b7345c8"
+      "title": "INTERIM RESULTS ANNOUNCEMENT\nFOR THE SIX MONTHS ENDED 31 OCTOBER 2026",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102143.pdf",
+      "sha256": "e9e1d9ff08fdf29e"
+    },
+    {
+      "stock_code": "00285",
+      "stock_name": "BYD ELECTRONIC",
+      "category": "insider_or_equity",
+      "title": "(1)INSIDE INFORMATION &#x3b; AND (2)SUSPENSION OF DUTIES AND POWERS OF EXECUTIVE DIRECTOR AND THE MEMBER OF  BOARD COMMITTEES",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102141.pdf",
+      "sha256": "5abedafa6dfcdd40"
+    },
+    {
+      "stock_code": "02533",
+      "stock_name": "BLACK SESAME",
+      "category": "insider_or_equity",
+      "title": "Announcement - Corporate Personnel &#x2f; List of Directors and their Role and Function",
+      "published_hkt": "31/12/2026 22:00",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102147.pdf",
+      "sha256": "bb7f50b3455f406f"
+    },
+    {
+      "stock_code": "06908",
+      "stock_name": "HG SEMI",
+      "category": "corporate_disclosure",
+      "title": "Proxy Form for use by the shareholders of HG Semiconductor Limited (the &quot;Company&quot;) at the Extraordinary General Meeting (the &quot;Meeting&quot;) to b",
+      "published_hkt": "31/12/2026 21:59",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102139.pdf",
+      "sha256": "b9efa2498d19a99a"
+    },
+    {
+      "stock_code": "03128 83128",
+      "stock_name": "HS AINDTOPETF HS AINDTOPETF-R",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG CHINA A INDUSTRY TOP INDEX ETF &lt;83128&gt; INFORMATION",
+      "published_hkt": "31/12/2026 21:58",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102137.xlsx",
+      "sha256": "aab5f0abbeb0543c"
+    },
+    {
+      "stock_code": "00914",
+      "stock_name": "CONCH CEMENT",
+      "category": "corporate_disclosure",
+      "title": "CONTINUING CONNECTED TRANSACTIONS: FRAMEWORK AGREEMENT FOR SALES AND PROCUREMENT OF COMMODITIES",
+      "published_hkt": "31/12/2026 21:57",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102135.pdf",
+      "sha256": "45f7c588387efc33"
+    },
+    {
+      "stock_code": "03032",
+      "stock_name": "HSTECH ETF",
+      "category": "corporate_disclosure",
+      "title": "HANG SENG TECH INDEX ETF &lt; 03032&gt; INFORMATION",
+      "published_hkt": "31/12/2026 21:57",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102133.xlsx",
+      "sha256": "f801e58b7409081e"
     }
   ],
   "sec_form4_clusters": [
     {
-      "issuer": "Expensify, Inc.  (EXFY)  (CIK 0001476840)",
+      "issuer": "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)",
       "form": "4",
-      "filing_count": 20,
-      "latest_file_date": "2026-12-29"
+      "filing_count": 9,
+      "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "Freightos Ltd  (CRGO, CRGOW)  (CIK 0001927719)",
+      "issuer": "Outlook Therapeutics, Inc.  (OTLK)  (CIK 0001649989)",
       "form": "4",
       "filing_count": 7,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Ambros Therapeutics, Inc.  (AMBX, HOWL)  (CIK 0001785530)",
+      "form": "4",
+      "filing_count": 6,
       "latest_file_date": "2026-12-30"
     },
     {
-      "issuer": "Nayax Ltd.  (NYAX)  (CIK 0001901279)",
+      "issuer": "CAMPBELL'S Co  (CPB)  (CIK 0000016732)",
       "form": "4",
       "filing_count": 5,
-      "latest_file_date": "2026-12-29"
+      "latest_file_date": "2026-12-30"
     },
     {
-      "issuer": "TerrAscend Corp.  (TSNDF)  (CIK 0001778129)",
-      "form": "4",
-      "filing_count": 4,
-      "latest_file_date": "2026-12-29"
-    },
-    {
-      "issuer": "Sable Offshore Corp.  (SOC)  (CIK 0001831481)",
-      "form": "4",
-      "filing_count": 4,
-      "latest_file_date": "2026-12-29"
-    },
-    {
-      "issuer": "Nexera Technologies Ltd  (NEXR, NEXRW)  (CIK 0001885408)",
+      "issuer": "Lifeway Foods, Inc.  (LWAY)  (CIK 0000814586)",
       "form": "4",
       "filing_count": 3,
       "latest_file_date": "2026-12-30"
     },
     {
+      "issuer": "INSEEGO CORP.  (INSG)  (CIK 0001022652)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "American Picture House Corp  (APHP)  (CIK 0001771995)",
+      "form": "4",
+      "filing_count": 2,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)",
+      "form": "4",
+      "filing_count": 2,
+      "latest_file_date": "2026-12-31"
+    },
+    {
       "issuer": "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)",
       "form": "4",
       "filing_count": 2,
-      "latest_file_date": "2026-12-30"
+      "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "EMCOR Group, Inc.  (EME)  (CIK 0000105634)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Supernus, Inc.  (SUPN)  (CIK 0001625297)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-29"
-    },
-    {
-      "issuer": "Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)",
+      "issuer": "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)",
       "form": "4/A",
       "filing_count": 2,
-      "latest_file_date": "2026-12-29"
+      "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "WEALTHFRONT CORP  (WLTH)  (CIK 0001524566)",
+      "issuer": "NCR Atleos Corp  (NATL)  (CIK 0001974138)",
       "form": "4",
       "filing_count": 2,
-      "latest_file_date": "2026-12-29"
+      "latest_file_date": "2026-12-30"
     },
     {
-      "issuer": "Solo Brands, Inc.  (SBDS)  (CIK 0001870600)",
+      "issuer": "Grindr Inc.  (GRND)  (CIK 0001820144)",
       "form": "4",
       "filing_count": 2,
-      "latest_file_date": "2026-12-29"
+      "latest_file_date": "2026-12-30"
     },
     {
-      "issuer": "Virgin Galactic Holdings, Inc  (SPCE)  (CIK 0001706946)",
+      "issuer": "Calumet, Inc. /DE  (CLMT)  (CIK 0002013745)",
       "form": "4",
       "filing_count": 2,
-      "latest_file_date": "2026-12-29"
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "Atlassian Corp  (TEAM)  (CIK 0001650372)",
+      "form": "4",
+      "filing_count": 2,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "CITIZENS, INC.  (CIA)  (CIK 0000024090)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Nayax Ltd.  (NYAX)  (CIK 0001901279)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Star Bulk Carriers Corp.  (SBLK)  (CIK 0001386716)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "MCDONALDS CORP  (MCD)  (CIK 0000063908)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Nexxen International Ltd.  (NEXN)  (CIK 0001849396)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Cohen & Co Inc.  (COHN)  (CIK 0001270436)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "AFLAC INC  (AFL)  (CIK 0000004977)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "EchoStar CORP  (ECHO)  (CIK 0001415404)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
     },
     {
       "issuer": "GAIA, INC  (GAIA)  (CIK 0001089872)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "Freenome, Inc.  (FRNM)  (CIK 0002017526)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "BayFirst Financial Corp.  (BAFN)  (CIK 0001649739)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "DROPBOX, INC.  (DBX)  (CIK 0001467623)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "LeonaBio, Inc.  (LONA)  (CIK 0001620463)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "SEALSQ Corp  (LAES)  (CIK 0001951222)",
+      "form": "4/A",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "Expensify, Inc.  (EXFY)  (CIK 0001476840)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-30"
+    },
+    {
+      "issuer": "Criteo S.A.  (CRTO)  (CIK 0001576427)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-30"
@@ -827,145 +965,7 @@
       "latest_file_date": "2026-12-30"
     },
     {
-      "issuer": "Cognyte Software Ltd.  (CGNT)  (CIK 0001824814)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Securitize Corp.  (SECZ)  (CIK 0002094496)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Borr Drilling Ltd  (BORR)  (CIK 0001715497)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "SEI INVESTMENTS CO  (SEIC)  (CIK 0000350894)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Costamare Inc.  (CMRE, CMRE-PB, CMRE-PC, CMRE-PD)  (CIK 0001503584)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "AIM ImmunoTech Inc.  (AIM)  (CIK 0000946644)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "PERMA FIX ENVIRONMENTAL SERVICES INC  (PESI)  (CIK 0000891532)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Stock Yards Bancorp, Inc.  (SYBT)  (CIK 0000835324)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "RENN Fund, Inc.  (RCG)  (CIK 0000919567)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "HUNT J B TRANSPORT SERVICES INC  (JBHT)  (CIK 0000728535)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Yatsen Holding Ltd  (YSG)  (CIK 0001819580)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd  (MSC)  (CIK 0001713334)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "ELTEK LTD  (ELTK)  (CIK 0001024672)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Yuanbao Inc.  (YB)  (CIK 0001995520)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "NOAH HOLDINGS LTD  (NOAH)  (CIK 0001499543)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Aurora Mobile Ltd  (JG)  (CIK 0001737339)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "PDD Holdings Inc.  (PDD)  (CIK 0001737806)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "SECURITY NATIONAL FINANCIAL CORP  (SNFCA)  (CIK 0000318673)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "PROTHENA CORP PUBLIC LTD CO  (PRTA)  (CIK 0001559053)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "AMETEK INC/  (AME)  (CIK 0001037868)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "SUN COMMUNITIES INC  (SUI)  (CIK 0000912593)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "TEEKAY CORP LTD  (TK)  (CIK 0000911971)",
+      "issuer": "Crexendo, Inc.  (CXDO)  (CIK 0001075736)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-30"

@@ -11,3 +11,4 @@
 {"date": "2026-12-28", "generated_at": "2026-12-28T17:03:04Z", "hkex_count": 80, "hkex_buyback_count": 9, "sec_form4_total": 64, "snapshot_sha256": "6349e859fa22f131fac9cf8d97cd0a9f1a98278ab056ec4949aa9358fbc840cc"}
 {"date": "2026-12-29", "generated_at": "2026-12-29T17:19:06Z", "hkex_count": 80, "hkex_buyback_count": 10, "sec_form4_total": 480, "snapshot_sha256": "651c0bca4d925f312907395492b812ecdb74bf684b8b1a04593ac0bf437d6100"}
 {"date": "2026-12-30", "generated_at": "2026-12-30T17:04:29Z", "hkex_count": 80, "hkex_buyback_count": 5, "sec_form4_total": 805, "snapshot_sha256": "2f4394e70779e8e49754aa9552512ca56de5f211e95a1b5b0e3f8d55ee249db0"}
+{"date": "2026-12-31", "generated_at": "2026-12-31T17:04:35Z", "hkex_count": 80, "hkex_buyback_count": 5, "sec_form4_total": 1112, "snapshot_sha256": "00ae952ce487dd469d7dad93e665b9d1c11a94fe1f930b595c9289bbe1d69470"}
