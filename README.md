@@ -1,14 +1,34 @@
 # FinVerity
 
 [![FinVerity CI](https://github.com/shuteng8787-sudo/finverity/actions/workflows/ci.yml/badge.svg)](https://github.com/shuteng8787-sudo/finverity/actions/workflows/ci.yml)
+[![Live Portal](https://img.shields.io/badge/Live_Portal-GitHub_Pages-0f766e)](https://shuteng8787-sudo.github.io/finverity/)
+[![Release](https://img.shields.io/github/v/release/shuteng8787-sudo/finverity)](https://github.com/shuteng8787-sudo/finverity/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Open-source, provenance-hashed financial intelligence & risk-calibration infrastructure for both **human researchers** and **autonomous AI agents**.
 
-**Live Site:** https://shuteng8787-sudo.github.io/finverity/  
-**Live Edge API (`x402`-ready):** https://finverity-api.veritylab.workers.dev/v1/health
+- **Live Portal:** <https://shuteng8787-sudo.github.io/finverity/>
+- **Edge API Template (`x402`-ready):** `edge-worker/` (`https://finverity-api.veritylab.workers.dev/v1/health`)
 
 > **Disclaimer:** FinVerity provides objective regulatory filings, deterministic rule-risk audits, structural DeFi health metrics, and SHA-256 committed probability calibration snapshots strictly for informational and research purposes. Nothing published here constitutes investment, legal, or financial advice.
+
+## What It Answers
+
+- **Which high-volume prediction markets carry ambiguous resolution phrasing or UMA dispute risk?** → Deterministic 0–100 rule-risk audits ([`/b1/`](https://shuteng8787-sudo.github.io/finverity/b1/)).
+- **What HKEXnews disclosures and US SEC EDGAR Form 4 clusters appeared today?** → Point-in-time SHA-256 stamped filing snapshots ([`/b2/`](https://shuteng8787-sudo.github.io/finverity/b2/)).
+- **How well do base-rate-anchored forecasts perform over time?** → Append-only SHA-256 committed probability ledger & rolling Brier scores ([`/b3/`](https://shuteng8787-sudo.github.io/finverity/b3/)).
+- **Are major USD stablecoins or DeFi lending pools showing peg deviation or abnormal APY spikes?** → DeFiLlama public feed monitoring ([`/b4/`](https://shuteng8787-sudo.github.io/finverity/b4/)).
+
+## 30-Second Local Check (Zero External Dependencies)
+
+```bash
+# Inspect the latest live rule-risk snapshot directly
+curl -s https://shuteng8787-sudo.github.io/finverity/b1/data/markets_risk.json | python -m json.tool
+
+# Or clone and verify all deterministic unit tests locally
+git clone --depth 1 https://github.com/shuteng8787-sudo/finverity.git && cd finverity
+python -m unittest discover -s b1-prediction-risk/tests -v
+```
 
 ## Four Pillars
 
