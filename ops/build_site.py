@@ -39,6 +39,7 @@ def _render_home(b1: dict[str, Any], b2: dict[str, Any], b3: dict[str, Any], b4:
 <meta property="og:description" content="Provenance-hashed HKEX/SEC filings, prediction market dispute risk, probability calibration, and stablecoin depeg telemetry." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://shuteng8787-sudo.github.io/finverity/" />
+<script type="application/ld+json">{json.dumps([{"@context": "https://schema.org", "@type": "Organization", "name": "FinVerity", "url": "https://shuteng8787-sudo.github.io/finverity/", "description": "Open-source financial risk analytics and regulatory filings telemetry (informational only; not investment advice)."}, {"@context": "https://schema.org", "@type": "Dataset", "name": "FinVerity Open-Data Financial Risk & Regulatory Filings Telemetry", "description": "Provenance-hashed HKEX/SEC filings, prediction market dispute risk, forecast calibration ledger, and stablecoin depeg telemetry. Informational only; not investment advice.", "url": "https://shuteng8787-sudo.github.io/finverity/", "license": "https://opensource.org/licenses/MIT", "dateModified": built_at, "creator": {"@type": "Organization", "name": "FinVerity"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/finverity/b1/data/markets_risk.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/finverity/b2/data/filings_latest.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/finverity/b3/data/forecasts_latest.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/finverity/b4/data/defi_risk.json"}]}], ensure_ascii=False)}</script>
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 1080px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.55; }}
   h1 {{ font-size: 1.9rem; margin-bottom: .3rem; }}
@@ -93,10 +94,13 @@ def _render_home(b1: dict[str, Any], b2: dict[str, Any], b3: dict[str, Any], b4:
 
 
 def build_all() -> dict[str, Any]:
+    meta_bak = (DIST_DIR / ".build_meta.json").read_text(encoding="utf-8") if (DIST_DIR / ".build_meta.json").exists() else None
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
+    if meta_bak is not None:
+        (DIST_DIR / ".build_meta.json").write_text(meta_bak, encoding="utf-8")
 
     b1 = _read_json(ROOT_DIR / "b1-prediction-risk" / "data" / "markets_risk.json")
     b2 = _read_json(ROOT_DIR / "b2-crossborder-filings" / "data" / "filings_latest.json")
