@@ -1,19 +1,19 @@
 {
   "schema_version": "finverity-b1-v1",
-  "generated_at": "2026-12-31T17:04:29Z",
+  "generated_at": "2027-01-01T17:02:55Z",
   "source": "https://gamma-api.polymarket.com/markets",
   "total_audited": 80,
-  "grade_a_count": 24,
-  "high_risk_count": 27,
+  "grade_a_count": 22,
+  "high_risk_count": 20,
   "markets": [
     {
       "id": "7488575",
       "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
       "question": "US x Iran effective ceasefire continues through December 31, 2026?",
       "end_date": "2027-01-01",
-      "yes_prob": 0.1085,
-      "volume_24h_usd": 1499763.56,
-      "volume_total_usd": 2528255.33,
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 3279559.79,
+      "volume_total_usd": 5807825.13,
       "safety_score": 37,
       "grade": "F",
       "dispute_risk": "high",
@@ -37,818 +37,24 @@
         {
           "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
           "severity": "high",
-          "evidence": "Volume $2,528,255 combined with ambiguous resolution language."
+          "evidence": "Volume $5,807,825 combined with ambiguous resolution language."
         }
       ],
       "rule_sha256": "b3c7a7988962dcae296bc08779b3aec7daf075df17fb208246d8632d910324a8",
       "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
     },
     {
-      "id": "663583",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "question": "Will the Iranian regime fall before 2027?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 887800.86,
-      "volume_total_usd": 36909997.56,
-      "safety_score": 37,
-      "grade": "F",
-      "dispute_risk": "high",
-      "flags_count": 4,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "olution source will be a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "system or otherwise lost de facto power over a majority of the popul"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $36,909,998 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "dceea0a5d6c60d2e7a39ae67f169208c1030061130278d0c2a06c4517ecd6619",
-      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026"
-    },
-    {
-      "id": "1107878",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0065,
-      "volume_24h_usd": 835844.48,
-      "volume_total_usd": 10945355.64,
-      "safety_score": 67,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "ses of this market, land de facto controlled by Cuba or the United S"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "5458518e3779496ad8668456a158ec21ace207eaa92bebb64d5eb943d54d9359",
-      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026"
-    },
-    {
-      "id": "3215013",
-      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "end_date": "2027-01-28",
-      "yes_prob": 0.905,
-      "volume_24h_usd": 745781.75,
-      "volume_total_usd": 9503850.19,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "4faae03fedb18dbff115ac0d667ea313a4459d6c42c4753c629e5ff53d622561",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
-    },
-    {
-      "id": "560317",
-      "slug": "putin-out-before-2027-346",
-      "question": "Putin out as President of Russia by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0015,
-      "volume_24h_usd": 597740.46,
-      "volume_total_usd": 31973099.55,
-      "safety_score": 52,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "nt of Russia; however, a consensus of credible reporting may also be used."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $31,973,100 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "c61fd7245fb8ee6bb1604a0ccc2fcd516f46a5d383f3566e8691e9419526db57",
-      "url": "https://polymarket.com/event/putin-out-before-2027-346"
-    },
-    {
-      "id": "3215014",
-      "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-      "end_date": "2027-01-28",
-      "yes_prob": 0.0105,
-      "volume_24h_usd": 535232.93,
-      "volume_total_usd": 5331317.72,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "2e25f79e5524bf24f4c3acce72a99c9c88220e872102a501e6d0f50e21f2024e",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
-    },
-    {
-      "id": "665374",
-      "slug": "will-the-us-invade-iran-before-2027",
-      "question": "Will the U.S. invade Iran before 2027?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0035,
-      "volume_24h_usd": 490249.54,
-      "volume_total_usd": 87037877.51,
-      "safety_score": 67,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "ses of this market, land de facto controlled by Iran or the United S"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "83d6475a8a244bdd4fe443d73d279b1c5558c7b0b698a41b960d5da97eeb6630",
-      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027"
-    },
-    {
-      "id": "1144471",
-      "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.003,
-      "volume_24h_usd": 460390.84,
-      "volume_total_usd": 25625434.97,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "da52b97256c6556f8f5279a1a8c57ba35d5ce7ebb8bf18d16dc213c0ce289a44",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
-    },
-    {
-      "id": "3215010",
-      "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-      "end_date": "2027-01-28",
-      "yes_prob": 0.0035,
-      "volume_24h_usd": 431303.78,
-      "volume_total_usd": 5356320.61,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "9f85f8f8118bb6f0e99d345fcc6fb9f6e87b0936ee5165e8adcc9ef2b6f29a8c",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503"
-    },
-    {
-      "id": "1633611",
-      "slug": "will-china-invade-taiwan-by-december-31-2027",
-      "question": "Will China invade Taiwan by December 31, 2027?",
-      "end_date": "2028-01-01",
-      "yes_prob": 0.105,
-      "volume_24h_usd": 431165.43,
-      "volume_total_usd": 5489876.49,
-      "safety_score": 52,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "rity Council; however, a consensus of credible reporting will also be used."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $5,489,876 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "48feb72af03bd7dc959691a63de724889089685cff35fa686658dc7a037a2e8e",
-      "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
-    },
-    {
-      "id": "616902",
-      "slug": "will-no-fed-rate-cuts-happen-in-2026",
-      "question": "Will no Fed rate cuts happen in 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.9985,
-      "volume_24h_usd": 384788.64,
-      "volume_total_usd": 10832324.63,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "58ea719a839f6b125d360abfe3eaacd9afdef12e1d1a67ce76b036138ad00623",
-      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2026"
-    },
-    {
-      "id": "559691",
-      "slug": "will-chris-murphy-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.0015,
-      "volume_24h_usd": 367112.37,
-      "volume_total_usd": 18308354.43,
-      "safety_score": 72,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "f04a2b58a730f71f1f14b2c1fa10b6925efc6cca6d6794344610b4ad64f06cb2",
-      "url": "https://polymarket.com/event/will-chris-murphy-win-the-2028-democratic-presidential-nomination"
-    },
-    {
-      "id": "7561663",
-      "slug": "will-bitcoin-reach-55k-in-december-2026",
-      "question": "Will Bitcoin reach $55,000 in December?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0095,
-      "volume_24h_usd": 341592.23,
-      "volume_total_usd": 1210076.35,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "7476c8079e5154b6d49f08191d18ddd6cf43182fa99746590176fe4f14ce129e",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-december-2026"
-    },
-    {
-      "id": "561288",
-      "slug": "will-stephen-miller-win-the-2028-us-presidential-election",
-      "question": "Will Stephen Miller win the 2028 US Presidential Election?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.0015,
-      "volume_24h_usd": 335812.16,
-      "volume_total_usd": 1305856.01,
-      "safety_score": 72,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "f01a2e3476dd752e377d0af9cdc6750b991d140dd3cd6e439b800aa6641459aa",
-      "url": "https://polymarket.com/event/will-stephen-miller-win-the-2028-us-presidential-election"
-    },
-    {
-      "id": "7745901",
-      "slug": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-      "question": "US x Iran effective ceasefire continues through January 8, 2027?",
-      "end_date": "2027-01-09",
-      "yes_prob": 0.335,
-      "volume_24h_usd": 326143.45,
-      "volume_total_usd": 667309.23,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Iran and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Iran as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "459c9d0d483d92ffc73854a737cbd2ac8cbd8d876a0f170f5c6dc9d268155d52",
-      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130"
-    },
-    {
-      "id": "3399468",
-      "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.9745,
-      "volume_24h_usd": 291272.89,
-      "volume_total_usd": 6725627.23,
-      "safety_score": 67,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of the relevant state as o"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "2ff62919f6e8a0de5a6f5fc214f92c786dac16f1dcd027d6e367fcfb1532afb4",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415"
-    },
-    {
-      "id": "7580708",
-      "slug": "will-bitcoin-reach-52pt5k-in-december-2026",
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0195,
-      "volume_24h_usd": 279576.29,
-      "volume_total_usd": 1422653.35,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "b2d376dfa44ce177f5eff130ff46728c0002a59c1caa2cbe5a100c63dce6f62b",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026"
-    },
-    {
-      "id": "6999516",
-      "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.65,
-      "volume_24h_usd": 271122.57,
-      "volume_total_usd": 1369515.01,
-      "safety_score": 82,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "e1518580d66414a8695b908c4987105188228fe037f720245e945f314c6561d9",
-      "url": "https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31"
-    },
-    {
-      "id": "7704664",
-      "slug": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0095,
-      "volume_24h_usd": 266829.6,
-      "volume_total_usd": 1050610.68,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "b752d339d07fc8e7d155cb74a813759ae1eb1364335dd4fb4876f29ca9baefa3",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9"
-    },
-    {
-      "id": "8024604",
-      "slug": "will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "question": "Will Bitcoin dip to $47,500 in December?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.1375,
-      "volume_24h_usd": 242553.72,
-      "volume_total_usd": 620476.26,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "c57d88f8aba92c00997734f3f23a500c645479bd24ac9e6ae7e87859a94bb46c",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24"
-    },
-    {
-      "id": "7972846",
-      "slug": "cfb-fl-nebr-2026-12-31",
-      "question": "Florida vs. Nebraska",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.505,
-      "volume_24h_usd": 231237.79,
-      "volume_total_usd": 231466.16,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "chools after the game. A consensus of credible reporting may also be used.  Recognizable ab"
-        }
-      ],
-      "rule_sha256": "6be01d389cd0f7e8e9f9c43c56dae2f56b7b2e1bf2ba0ecd36d03270a66cbcc6",
-      "url": "https://polymarket.com/event/cfb-fl-nebr-2026-12-31"
-    },
-    {
-      "id": "8102654",
-      "slug": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-      "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.9725,
-      "volume_24h_usd": 224589.86,
-      "volume_total_usd": 413654.48,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Cuba and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "49a061e5a21cfbc02eda5115c3387b9c26d0588106e518dc322151023d8f0180",
-      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-december-31-2026"
-    },
-    {
-      "id": "8076048",
-      "slug": "spl-kho-haz-2026-12-31-kho",
-      "question": "Will Al Kholood Saudi Club win on 2026-12-31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.0205,
-      "volume_24h_usd": 212113.94,
-      "volume_total_usd": 212324.4,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
-        }
-      ],
-      "rule_sha256": "ec0d699166f1c6ef691bfa27cd6c262bb493c70a75f191fdabb1d839e1eba55f",
-      "url": "https://polymarket.com/event/spl-kho-haz-2026-12-31-kho"
-    },
-    {
-      "id": "567621",
-      "slug": "will-china-invade-taiwan-before-2027",
-      "question": "Will China invade Taiwan by end of 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0015,
-      "volume_24h_usd": 210328.17,
-      "volume_total_usd": 51300353.16,
-      "safety_score": 52,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "urity Council, however a consensus of credible reporting will also be used."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $51,300,353 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "519ad583370b189ce5d2f88de223a9134d27d97a046542387e8075ae85d2af36",
-      "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027"
-    },
-    {
-      "id": "3215012",
-      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "end_date": "2027-01-28",
-      "yes_prob": 0.085,
-      "volume_24h_usd": 209309.45,
-      "volume_total_usd": 7206801.04,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "984a982c8cc00b1f63a7dd8c922fa757a793414755244fb8a540e6eb068e76ed",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
-    },
-    {
-      "id": "8024405",
-      "slug": "bitcoin-above-50k-on-december-31-2026",
-      "question": "Will the price of Bitcoin be above $50,000 on December 31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 190155.47,
-      "volume_total_usd": 218855.11,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "1e3e790c7248195ea5fc9c41125af3acb50571c65c9be98256a6c85910802043",
-      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-31-2026"
-    },
-    {
-      "id": "2431412",
-      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0045,
-      "volume_24h_usd": 183776.56,
-      "volume_total_usd": 2416937.86,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "f65bbcbe73d79d44b17b506b263ff2de622ae541edd4bb1bb78530d2d2261e36",
-      "url": "https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026"
-    },
-    {
-      "id": "3215011",
-      "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-      "end_date": "2027-01-28",
-      "yes_prob": 0.0025,
-      "volume_24h_usd": 180715.0,
-      "volume_total_usd": 6116744.31,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "27a75208e0d2ef4b7f35df3f9144ac45e6043d007f36e753b9eb36b94726286f",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504"
-    },
-    {
-      "id": "690683",
-      "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 180048.26,
-      "volume_total_usd": 3574380.1,
-      "safety_score": 70,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "riational_io), however a consensus of credible reporting will also be used."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $3,574,380 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "b609855ab7840633b58fff97111614d0a4cb477e17a49c85844d5437560b6809",
-      "url": "https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621"
-    },
-    {
-      "id": "8024401",
-      "slug": "bitcoin-above-48k-on-december-31-2026",
-      "question": "Will the price of Bitcoin be above $48,000 on December 31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.9995,
-      "volume_24h_usd": 173220.84,
-      "volume_total_usd": 195112.58,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "e1c51ac13ae19de372d5124fc4553e6edb262516b016f7bddefe29d8261b948c",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-31-2026"
-    },
-    {
-      "id": "7503885",
-      "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-      "question": "US x Iran effective ceasefire continues through January 15, 2027?",
-      "end_date": "2027-01-16",
-      "yes_prob": 0.08,
-      "volume_24h_usd": 172426.5,
-      "volume_total_usd": 350601.44,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Iran and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Iran as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "3144fd4a9a38b9380fa4a4e1a5d9eda177c8e88a30f3f393a7eaaea1c5e91206",
-      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130"
-    },
-    {
-      "id": "2431414",
-      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.9935,
-      "volume_24h_usd": 171475.41,
-      "volume_total_usd": 2014921.2,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "73531782ea062f0b377e2c97d17164bbf22ba1b38572224670ce586aa0674fb7",
-      "url": "https://polymarket.com/event/will-openai-have-the-best-ai-model-at-the-end-of-december-2026"
-    },
-    {
-      "id": "1553591",
-      "slug": "cuban-regime-falls-in-2026",
-      "question": "Cuban regime falls by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0025,
-      "volume_24h_usd": 169487.73,
-      "volume_total_usd": 4177201.7,
-      "safety_score": 37,
-      "grade": "F",
-      "dispute_risk": "high",
-      "flags_count": 4,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ion requires a clear and widely reported break from the PCC’s historical co"
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "(PCC) ceases to exercise de facto governing control over Cuba by Dec"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $4,177,202 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "3b422863f62ca84a08d29b3d29e03fed181d1e1f92111b62b592cac73cc6c1db",
-      "url": "https://polymarket.com/event/cuban-regime-falls-in-2026"
-    },
-    {
       "id": "8139997",
       "slug": "israel-x-iran-ceasefire-continues-through-january-2-2027",
       "question": "Israel x Iran ceasefire continues through January 2, 2027?",
       "end_date": "2027-01-03",
-      "yes_prob": 0.785,
-      "volume_24h_usd": 142849.02,
-      "volume_total_usd": 145406.75,
-      "safety_score": 47,
-      "grade": "D",
+      "yes_prob": 0.73,
+      "volume_24h_usd": 982161.0,
+      "volume_total_usd": 1127567.76,
+      "safety_score": 37,
+      "grade": "F",
       "dispute_risk": "high",
-      "flags_count": 3,
+      "flags_count": 4,
       "flags": [
         {
           "code": "AMBIGUOUS_REPORTING",
@@ -864,117 +70,24 @@
           "code": "MISSING_PRIMARY_URL",
           "severity": "medium",
           "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $1,127,568 combined with ambiguous resolution language."
         }
       ],
       "rule_sha256": "17ffe89fc2ed06375e6eda145ce25d70b2ea98ad1a22e632a55cc299f9e49820",
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-2-2027"
     },
     {
-      "id": "7488576",
-      "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-      "question": "US x Iran effective ceasefire continues through January 31, 2027?",
-      "end_date": "2027-02-01",
-      "yes_prob": 0.064,
-      "volume_24h_usd": 142729.48,
-      "volume_total_usd": 468942.58,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Iran and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Iran as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "e592d43cecd5db2e01a674c39511c69e7945b1b7a619e42864abf6d88bb26cf6",
-      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130"
-    },
-    {
-      "id": "7908705",
-      "slug": "nba-sas-cha-2026-12-31",
-      "question": "Spurs vs. Hornets",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.775,
-      "volume_24h_usd": 138993.68,
-      "volume_total_usd": 151501.16,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ial NBA.com box score. A consensus of credible reporting may also be used.  Recognizable ab"
-        }
-      ],
-      "rule_sha256": "5e090493ff527b788cae239448bed1a7893118b54db47fb145c986308bdb36a2",
-      "url": "https://polymarket.com/event/nba-sas-cha-2026-12-31"
-    },
-    {
-      "id": "8024415",
-      "slug": "bitcoin-above-52k-on-december-31-2026",
-      "question": "Will the price of Bitcoin be above $52,000 on December 31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 138634.01,
-      "volume_total_usd": 161339.4,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "a2238290dbd803dd0c0d19e5d769c167b378be02b5434eca7b28e83381dc8c14",
-      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-31-2026"
-    },
-    {
-      "id": "7561665",
-      "slug": "will-bitcoin-reach-57pt5k-in-december-2026",
-      "question": "Will Bitcoin reach $57,500 in December?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0035,
-      "volume_24h_usd": 135548.41,
-      "volume_total_usd": 876153.41,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "1437f832c43db3544d71daf2e94a780fbbecda2ed58ed56ecfac8c012007876b",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-57pt5k-in-december-2026"
-    },
-    {
       "id": "8139999",
       "slug": "israel-x-iran-ceasefire-continues-through-january-1-2027",
       "question": "Israel x Iran ceasefire continues through January 1, 2027?",
       "end_date": "2027-01-02",
-      "yes_prob": 0.865,
-      "volume_24h_usd": 131562.99,
-      "volume_total_usd": 131787.34,
+      "yes_prob": 0.938,
+      "volume_24h_usd": 836995.51,
+      "volume_total_usd": 968782.86,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -1000,485 +113,39 @@
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-1-2027"
     },
     {
-      "id": "679023",
-      "slug": "will-xavier-bertrand-win-the-2027-french-presidential-election",
-      "question": "Will Xavier Bertrand win the 2027 French presidential election?",
-      "end_date": "2027-04-19",
-      "yes_prob": 0.0025,
-      "volume_24h_usd": 129419.22,
-      "volume_total_usd": 8078348.75,
-      "safety_score": 58,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 3,
+      "id": "7973054",
+      "slug": "cfb-iowa-nd-2027-01-01",
+      "question": "Iowa vs. Notre Dame",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.215,
+      "volume_24h_usd": 508483.68,
+      "volume_total_usd": 541407.06,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
       "flags": [
         {
           "code": "AMBIGUOUS_REPORTING",
           "severity": "high",
-          "evidence": "ection as indicated by a consensus of credible reporting. If there is ambiguity, this marke"
-        },
-        {
-          "code": "SUBJECTIVE_EVENT",
-          "severity": "medium",
-          "evidence": "al election is currently expected to be held around April 2027.  This mark"
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $8,078,349 combined with ambiguous resolution language."
+          "evidence": "efootballplayoff.com). A consensus of credible reporting may also be used.  Recognizable ab"
         }
       ],
-      "rule_sha256": "a93d8a16cc34992785c3dfb8126c2ff5d07fac89e1e2674545d5af02f8b5cacf",
-      "url": "https://polymarket.com/event/will-xavier-bertrand-win-the-2027-french-presidential-election"
+      "rule_sha256": "c02dce8867cec4ebc7105f1e16e1861d348c7f60ea76ad472d1833c72802e6e5",
+      "url": "https://polymarket.com/event/cfb-iowa-nd-2027-01-01"
     },
     {
-      "id": "1117222",
-      "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
-      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.004,
-      "volume_24h_usd": 128407.96,
-      "volume_total_usd": 2275034.34,
+      "id": "1633611",
+      "slug": "will-china-invade-taiwan-by-december-31-2027",
+      "question": "Will China invade Taiwan by December 31, 2027?",
+      "end_date": "2028-01-01",
+      "yes_prob": 0.085,
+      "volume_24h_usd": 455388.73,
+      "volume_total_usd": 5945265.21,
       "safety_score": 52,
       "grade": "D",
       "dispute_risk": "high",
       "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ment of Cuba; however, a consensus of credible reporting may also be used."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $2,275,034 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "2c43c614c63c3310153ae03e5c602b5cc0966077d3591e58aff3feab945efd45",
-      "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682"
-    },
-    {
-      "id": "8102655",
-      "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-      "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
-      "end_date": "2027-01-16",
-      "yes_prob": 0.655,
-      "volume_24h_usd": 122554.62,
-      "volume_total_usd": 366921.86,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Cuba and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "4d60b962062763de3cd9a4cf79a3bfe59f2bd90e5107a83cfc51d776b79b74b4",
-      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-january-15-2027"
-    },
-    {
-      "id": "679028",
-      "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
-      "question": "Will François Hollande win the 2027 French presidential election?",
-      "end_date": "2027-04-19",
-      "yes_prob": 0.0635,
-      "volume_24h_usd": 119122.62,
-      "volume_total_usd": 6316378.53,
-      "safety_score": 58,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ection as indicated by a consensus of credible reporting. If there is ambiguity, this marke"
-        },
-        {
-          "code": "SUBJECTIVE_EVENT",
-          "severity": "medium",
-          "evidence": "al election is currently expected to be held around April 2027.  This mark"
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $6,316,379 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "13bbdaa89f40af3411d5187685341d719cdcc6a1fa518eb0d2de0837e16b9ebe",
-      "url": "https://polymarket.com/event/will-franois-hollande-win-the-2027-french-presidential-election"
-    },
-    {
-      "id": "1927582",
-      "slug": "will-satoshis-identity-be-revealed-by-december-31",
-      "question": "Will Satoshi's identity be revealed by December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 117995.42,
-      "volume_total_usd": 1433933.83,
-      "safety_score": 82,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "e93dacf0411ee2ceb965402ac7dbec8e7981edd2c0dfab49af91860a0307f42f",
-      "url": "https://polymarket.com/event/will-satoshis-identity-be-revealed-by-december-31"
-    },
-    {
-      "id": "7287077",
-      "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0015,
-      "volume_24h_usd": 111210.34,
-      "volume_total_usd": 5532444.58,
-      "safety_score": 70,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "g and NVIDIA; however, a consensus of credible reporting may also be used."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $5,532,445 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "627feb028f20cbf5a8b5acd60858f91bc9b9a8d731a2b8f3f1c5953e33ccc505",
-      "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026"
-    },
-    {
-      "id": "2243316",
-      "slug": "will-los-angeles-lakers-win-the-2027-nba-finals",
-      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
-      "end_date": "2027-07-01",
-      "yes_prob": 0.0525,
-      "volume_24h_usd": 109888.94,
-      "volume_total_usd": 2037850.78,
-      "safety_score": 52,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "from the NBA: however a consensus of credible reporting may also be used."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $2,037,851 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "4d822303eea1478495ac0484261a6670a55ee58efcb2677576c1c609c1365048",
-      "url": "https://polymarket.com/event/will-los-angeles-lakers-win-the-2027-nba-finals"
-    },
-    {
-      "id": "8083200",
-      "slug": "spl-kho-haz-2026-12-31-total-3pt5",
-      "question": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 3.5",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.325,
-      "volume_24h_usd": 107309.18,
-      "volume_total_usd": 107309.18,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
-        }
-      ],
-      "rule_sha256": "c0d173fd45dd9a7229b2f5d7ee6ee584599fb3a570d16ac62b9195167fdc1632",
-      "url": "https://polymarket.com/event/spl-kho-haz-2026-12-31-total-3pt5"
-    },
-    {
-      "id": "7559111",
-      "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
-      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
-      "end_date": "2027-07-01",
-      "yes_prob": 0.185,
-      "volume_24h_usd": 107102.89,
-      "volume_total_usd": 1707888.85,
-      "safety_score": 100,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "9ce3f76edbc86974b8e2b8134f2eff1258af010bb85e0b0ddb0856ae8b2b7626",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027"
-    },
-    {
-      "id": "561287",
-      "slug": "will-chris-van-hollen-win-the-2028-us-presidential-election",
-      "question": "Will Chris Van Hollen win the 2028 US Presidential Election?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.006,
-      "volume_24h_usd": 106638.6,
-      "volume_total_usd": 1369220.51,
-      "safety_score": 72,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "d4d52c03dba5b749733ee76c2da90d1c9551b213b4da1ce774200e85751bff1c",
-      "url": "https://polymarket.com/event/will-chris-van-hollen-win-the-2028-us-presidential-election"
-    },
-    {
-      "id": "8083199",
-      "slug": "spl-kho-haz-2026-12-31-total-2pt5",
-      "question": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 2.5",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.9995,
-      "volume_24h_usd": 105363.8,
-      "volume_total_usd": 105952.32,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
-        }
-      ],
-      "rule_sha256": "e9031eda5ebd517ea078b342725fcf5bbd7593edf849010a50f144a93ec27e70",
-      "url": "https://polymarket.com/event/spl-kho-haz-2026-12-31-total-2pt5"
-    },
-    {
-      "id": "8024417",
-      "slug": "bitcoin-above-54k-on-december-31-2026",
-      "question": "Will the price of Bitcoin be above $54,000 on December 31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 104478.12,
-      "volume_total_usd": 111315.65,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "578b799d3f46b29b38dc93cb2cc7f7433e181cfea8ee7a853bf702a1b5fb73f7",
-      "url": "https://polymarket.com/event/bitcoin-above-54k-on-december-31-2026"
-    },
-    {
-      "id": "1535973",
-      "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
-      "question": "Iran leadership change by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0035,
-      "volume_24h_usd": 104281.26,
-      "volume_total_usd": 7594694.41,
-      "safety_score": 37,
-      "grade": "F",
-      "dispute_risk": "high",
-      "flags_count": 4,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "or this market will be a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "amenei, ceases to be the de facto leader of Iran at any point betwee"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $7,594,694 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "1f53c546256e3f2882ce103506351a109057756cd8a88e79eaf2982e33ddde79",
-      "url": "https://polymarket.com/event/iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827"
-    },
-    {
-      "id": "2749439",
-      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
-      "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.007,
-      "volume_24h_usd": 102784.24,
-      "volume_total_usd": 1197485.02,
-      "safety_score": 52,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "he U.S. government and a consensus of credible reporting."
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $1,197,485 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "7d07057900d9ca27fb0a6789103c21f172bb23b8a4afed30f4713457a97dbddb",
-      "url": "https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31"
-    },
-    {
-      "id": "8076050",
-      "slug": "spl-kho-haz-2026-12-31-haz",
-      "question": "Will Al Hazem SC win on 2026-12-31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.795,
-      "volume_24h_usd": 100456.13,
-      "volume_total_usd": 100540.85,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
-        }
-      ],
-      "rule_sha256": "4d82bf572fbe0f3eb4c36690721c47bd935689d2fd0cbf170a961c5d6054b9ef",
-      "url": "https://polymarket.com/event/spl-kho-haz-2026-12-31-haz"
-    },
-    {
-      "id": "2264328",
-      "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
-      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0025,
-      "volume_24h_usd": 97778.36,
-      "volume_total_usd": 3915398.04,
-      "safety_score": 37,
-      "grade": "F",
-      "dispute_risk": "high",
-      "flags_count": 4,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ntries or confirmed by a consensus of credible reporting to have been mutually agreed by bo"
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "ained in effect for only approximately 7 days before wide-scale fighting"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $3,915,398 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "a6afc5e8a05248ea57568134e9390e44f3da25415a0c07b1272747a5ec2e5eef",
-      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
-    },
-    {
-      "id": "8077292",
-      "slug": "spl-ith-taa-2026-12-31-ith",
-      "question": "Will Al Ittihad Saudi Club win on 2026-12-31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.665,
-      "volume_24h_usd": 97430.55,
-      "volume_total_usd": 97787.49,
-      "safety_score": 80,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
-        }
-      ],
-      "rule_sha256": "b6d8229f6704a4ffeaa86d9d7dd5d3be6900ccc85205645bafa1480c546c1310",
-      "url": "https://polymarket.com/event/spl-ith-taa-2026-12-31-ith"
-    },
-    {
-      "id": "1811266",
-      "slug": "will-china-invade-taiwan-by-june-30-2027",
-      "question": "Will China invade Taiwan by June 30, 2027?",
-      "end_date": "2027-07-01",
-      "yes_prob": 0.071,
-      "volume_24h_usd": 96586.86,
-      "volume_total_usd": 866227.27,
-      "safety_score": 62,
-      "grade": "C",
-      "dispute_risk": "medium",
-      "flags_count": 2,
       "flags": [
         {
           "code": "AMBIGUOUS_REPORTING",
@@ -1489,19 +156,78 @@
           "code": "MISSING_PRIMARY_URL",
           "severity": "medium",
           "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $5,945,265 combined with ambiguous resolution language."
         }
       ],
-      "rule_sha256": "9f89610f53b1ba73c708fb5d43c69e485070899939a5a31476e9130ad7e1fb01",
-      "url": "https://polymarket.com/event/will-china-invade-taiwan-by-june-30-2027"
+      "rule_sha256": "48feb72af03bd7dc959691a63de724889089685cff35fa686658dc7a037a2e8e",
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+    },
+    {
+      "id": "3215013",
+      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "end_date": "2027-01-28",
+      "yes_prob": 0.915,
+      "volume_24h_usd": 386422.71,
+      "volume_total_usd": 9890272.9,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "4faae03fedb18dbff115ac0d667ea313a4459d6c42c4753c629e5ff53d622561",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
+    },
+    {
+      "id": "8087888",
+      "slug": "cuban-regime-falls-by-january-31-2027",
+      "question": "Cuban regime falls by January 31, 2027?",
+      "end_date": "2027-02-01",
+      "yes_prob": 0.0205,
+      "volume_24h_usd": 364375.18,
+      "volume_total_usd": 728240.37,
+      "safety_score": 47,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ion requires a clear and widely reported break from the PCC’s historical co"
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "(PCC) ceases to exercise de facto governing control over Cuba by Jan"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "4dbb7aa919ae13d1697a75697f4798006bde7497d491fa0592bb9fcc7b766a66",
+      "url": "https://polymarket.com/event/cuban-regime-falls-by-january-31-2027"
     },
     {
       "id": "8139994",
       "slug": "israel-x-iran-ceasefire-continues-through-january-3-2027",
       "question": "Israel x Iran ceasefire continues through January 3, 2027?",
       "end_date": "2027-01-04",
-      "yes_prob": 0.745,
-      "volume_24h_usd": 95882.08,
-      "volume_total_usd": 104586.04,
+      "yes_prob": 0.705,
+      "volume_24h_usd": 350487.59,
+      "volume_total_usd": 455073.63,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -1527,72 +253,51 @@
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-3-2027"
     },
     {
-      "id": "8123290",
-      "slug": "us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
-      "question": "US x Cuba effective ceasefire continues through February 28, 2027?",
-      "end_date": "2027-03-01",
-      "yes_prob": 0.445,
-      "volume_24h_usd": 95575.66,
-      "volume_total_usd": 128310.04,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Cuba and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "86bc21e93010ab95b54e8b59cee44e15e515e7762e403db92d77bafb5cfea24d",
-      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-february-28-2027"
+      "id": "7978157",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-380-399",
+      "question": "Will Elon Musk post 380-399 tweets from December 25 to January 1, 2027?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 343137.09,
+      "volume_total_usd": 426784.12,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "e7f84481fcfc30844cfb67e35448cf8263ac2c0ea5c47efb06f065450785d5c6",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-380-399"
     },
     {
-      "id": "3128768",
-      "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
-      "question": "Iran full airspace closure by December 31?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.015,
-      "volume_24h_usd": 91039.17,
-      "volume_total_usd": 2376679.04,
-      "safety_score": 70,
+      "id": "3090817",
+      "slug": "will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2027-20260723160122981",
+      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+      "end_date": "2028-01-01",
+      "yes_prob": 0.095,
+      "volume_24h_usd": 307823.1,
+      "volume_total_usd": 560351.1,
+      "safety_score": 80,
       "grade": "B",
       "dispute_risk": "low",
-      "flags_count": 2,
+      "flags_count": 1,
       "flags": [
         {
           "code": "AMBIGUOUS_REPORTING",
           "severity": "high",
-          "evidence": "iation authorities and a consensus of credible reporting."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $2,376,679 combined with ambiguous resolution language."
+          "evidence": "laymath.org); however, a consensus of credible reporting may be used to confirm that a qual"
         }
       ],
-      "rule_sha256": "34ab2d638662bce30aaeeda6636190a2a41c012e61fe888d2f57fc487cca54a5",
-      "url": "https://polymarket.com/event/iran-full-airspace-closure-by-december-31-20260727170429885"
+      "rule_sha256": "3348d3dd248e36ab50a254b2415762d767c8a1782e93ec5074543153b8bb2dce",
+      "url": "https://polymarket.com/event/will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2027-20260723160122981"
     },
     {
-      "id": "561232",
-      "slug": "will-pete-buttigieg-win-the-2028-us-presidential-election",
-      "question": "Will Pete Buttigieg win the 2028 US Presidential Election?",
+      "id": "561276",
+      "slug": "will-tom-cotton-win-the-2028-us-presidential-election",
+      "question": "Will Tom Cotton win the 2028 US Presidential Election?",
       "end_date": "2028-11-08",
-      "yes_prob": 0.0605,
-      "volume_24h_usd": 90044.44,
-      "volume_total_usd": 9297276.35,
+      "yes_prob": 0.0015,
+      "volume_24h_usd": 282000.0,
+      "volume_total_usd": 2943107.63,
       "safety_score": 72,
       "grade": "B",
       "dispute_risk": "low",
@@ -1609,17 +314,60 @@
           "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
         }
       ],
-      "rule_sha256": "6e88fcb5c9788ef40df7fb40004e3bd07b16d004e23070047e845055da82ac8f",
-      "url": "https://polymarket.com/event/will-pete-buttigieg-win-the-2028-us-presidential-election"
+      "rule_sha256": "8ef81307f83fe679139c4c1378317797db7984701b80dc38cb65ee7a8f6d415a",
+      "url": "https://polymarket.com/event/will-tom-cotton-win-the-2028-us-presidential-election"
     },
     {
-      "id": "8023093",
-      "slug": "bkbbl-alb-ros-2026-12-31",
-      "question": "Alba Berlin vs. Rostock Seawolves",
-      "end_date": "2027-01-07",
-      "yes_prob": 0.0005,
-      "volume_24h_usd": 89063.03,
-      "volume_total_usd": 89063.03,
+      "id": "7978156",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-360-379",
+      "question": "Will Elon Musk post 360-379 tweets from December 25 to January 1, 2027?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.014,
+      "volume_24h_usd": 280557.39,
+      "volume_total_usd": 352776.5,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "70bf9186c7c69c473f0d96424c2581de12322428f30f201a8348e9b94e77b67d",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-360-379"
+    },
+    {
+      "id": "4368235",
+      "slug": "will-roma-finish-last-in-ucl-league-phase",
+      "question": "Will Roma finish last in UCL league phase?",
+      "end_date": "2027-02-28",
+      "yes_prob": 0.0015,
+      "volume_24h_usd": 269037.55,
+      "volume_total_usd": 269293.51,
+      "safety_score": 62,
+      "grade": "C",
+      "dispute_risk": "medium",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "information from UEFA. A consensus of credible reporting may also be used."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "65e9c657f7e4b7155b9e05bfde84f2507aae9dc10ebf112264e9f3220e0f56b1",
+      "url": "https://polymarket.com/event/will-roma-finish-last-in-ucl-league-phase"
+    },
+    {
+      "id": "7973076",
+      "slug": "cfb-iowa-nd-2027-01-01-spread-home-10pt5",
+      "question": "Spread: Notre Dame (-10.5)",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.515,
+      "volume_24h_usd": 265967.8,
+      "volume_total_usd": 271475.37,
       "safety_score": 80,
       "grade": "B",
       "dispute_risk": "low",
@@ -1628,21 +376,205 @@
         {
           "code": "AMBIGUOUS_REPORTING",
           "severity": "high",
-          "evidence": "lished after the game. A consensus of credible reporting may also be used.  Recognizable ab"
+          "evidence": "not be accounted for. A consensus of credible reporting may also be used.  Recognizable ab"
         }
       ],
-      "rule_sha256": "c267966f2fa6d0f3467adc1874f0a11d141bbf4ea8964073591fe25140818a62",
-      "url": "https://polymarket.com/event/bkbbl-alb-ros-2026-12-31"
+      "rule_sha256": "40daa49e1627bf7de0555b37310d898874a42718dc117ee15b5e6fc252c7cc25",
+      "url": "https://polymarket.com/event/cfb-iowa-nd-2027-01-01-spread-home-10pt5"
     },
     {
-      "id": "666861",
-      "slug": "trump-out-as-president-before-2027",
-      "question": "Trump out as President before 2027?",
+      "id": "7978155",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-340-359",
+      "question": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.995,
+      "volume_24h_usd": 254604.86,
+      "volume_total_usd": 362875.42,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "27910a599300af8cc01ca8a3b107b562908171ef777c8da6bb42c9b044ab895a",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-340-359"
+    },
+    {
+      "id": "7978154",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-320-339",
+      "question": "Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?",
       "end_date": "2027-01-01",
       "yes_prob": 0.0005,
-      "volume_24h_usd": 88329.25,
-      "volume_total_usd": 20690509.44,
+      "volume_24h_usd": 234693.22,
+      "volume_total_usd": 314603.77,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "dda7517959a90424489b42a1693cf20296b0d86d1a5c0e18bb6a23917e517f83",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-320-339"
+    },
+    {
+      "id": "561229",
+      "slug": "will-jd-vance-win-the-2028-us-presidential-election",
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "end_date": "2028-11-08",
+      "yes_prob": 0.132,
+      "volume_24h_usd": 215074.89,
+      "volume_total_usd": 20700261.89,
+      "safety_score": 72,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "98207f3492769ed1b3c8053fcb8afc557a2d5f90a69fa5ef24e16067e07cad79",
+      "url": "https://polymarket.com/event/will-jd-vance-win-the-2028-us-presidential-election"
+    },
+    {
+      "id": "8091291",
+      "slug": "elc-nor-lin-2027-01-01-nor",
+      "question": "Will Norwich City FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 209826.06,
+      "volume_total_usd": 211375.01,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "50750ad6aaef2dd2fd83bdd5d16ae6be5d892f04332693620f045188f3f178db",
+      "url": "https://polymarket.com/event/elc-nor-lin-2027-01-01-nor"
+    },
+    {
+      "id": "8091278",
+      "slug": "elc-bri-whu-2027-01-01-whu",
+      "question": "Will West Ham United FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 200553.67,
+      "volume_total_usd": 202536.08,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "40d499a5a757f91877037c4076cee943e48fa7fd18e7062d2a3dccc2c4edc7f1",
+      "url": "https://polymarket.com/event/elc-bri-whu-2027-01-01-whu"
+    },
+    {
+      "id": "8165524",
+      "slug": "us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231",
+      "question": "US x Iran effective ceasefire continues through January 2, 2027?",
+      "end_date": "2027-01-03",
+      "yes_prob": 0.745,
+      "volume_24h_usd": 193463.77,
+      "volume_total_usd": 193463.77,
+      "safety_score": 67,
+      "grade": "C",
+      "dispute_risk": "medium",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "claimed by and under the de facto control of Iran as of market creat"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "f9973b001c89a79863fd5196a60eb8e4b0b441454f4963935cc294a54000530e",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
+    },
+    {
+      "id": "8028155",
+      "slug": "epl-lee-eve-2027-01-01-lee",
+      "question": "Will Leeds United FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.525,
+      "volume_24h_usd": 189745.12,
+      "volume_total_usd": 200976.39,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "0f3873d07ba3f575ab37e40a34e953abec47c61febdb54c3a23dd4d91eb0dde6",
+      "url": "https://polymarket.com/event/epl-lee-eve-2027-01-01-lee"
+    },
+    {
+      "id": "703257",
+      "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 185085.26,
+      "volume_total_usd": 51706859.08,
       "safety_score": 52,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "United States, however a consensus of credible reporting will also be used."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $51,706,859 combined with ambiguous resolution language."
+        }
+      ],
+      "rule_sha256": "23d1a799b5ed5dc2c2c09f5e157f1733db256a7527325b816bc97445b8a770be",
+      "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249"
+    },
+    {
+      "id": "8114514",
+      "slug": "iran-leadership-change-by-january-31-2027",
+      "question": "Iran leadership change by January 31, 2027?",
+      "end_date": "2027-02-01",
+      "yes_prob": 0.095,
+      "volume_24h_usd": 174127.75,
+      "volume_total_usd": 232342.64,
+      "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
       "flags_count": 3,
@@ -1653,27 +585,71 @@
           "evidence": "or this market will be a consensus of credible reporting."
         },
         {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "amenei, ceases to be the de facto leader of Iran at any point betwee"
+        },
+        {
           "code": "MISSING_PRIMARY_URL",
           "severity": "medium",
           "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $20,690,509 combined with ambiguous resolution language."
         }
       ],
-      "rule_sha256": "1775f2140fbf8b2b9f3d5f67410bb8db4becc0c4c552e3635bad5edfa7e29931",
-      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
+      "rule_sha256": "d9b98f75e82bd92891904594b8178b8df76118c866386b1ffe002dbeff560da8",
+      "url": "https://polymarket.com/event/iran-leadership-change-by-january-31-2027"
     },
     {
-      "id": "7675499",
-      "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
-      "question": "Israel x Iran ceasefire continues through February 28, 2027?",
-      "end_date": "2027-03-01",
-      "yes_prob": 0.475,
-      "volume_24h_usd": 87392.51,
-      "volume_total_usd": 329730.86,
+      "id": "8039305",
+      "slug": "bitcoin-above-50k-on-january-1-2027",
+      "question": "Will the price of Bitcoin be above $50,000 on January 1?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 164136.02,
+      "volume_total_usd": 222341.0,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "NUMERIC_BOUNDARY_GAP",
+          "severity": "medium",
+          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
+        }
+      ],
+      "rule_sha256": "ee15ff17e87f5abcb9222218a0c16084b568521d2dc1f72cdfc7aebea9a5f92b",
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-january-1-2027"
+    },
+    {
+      "id": "7908836",
+      "slug": "nba-sas-was-2027-01-01",
+      "question": "Spurs vs. Wizards",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.855,
+      "volume_24h_usd": 154532.94,
+      "volume_total_usd": 156884.94,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ial NBA.com box score. A consensus of credible reporting may also be used.  Recognizable ab"
+        }
+      ],
+      "rule_sha256": "3c13af7ddf0b77b4af720b7bd6f2c6cfde4696dab41a290095e78af61985a795",
+      "url": "https://polymarket.com/event/nba-sas-was-2027-01-01"
+    },
+    {
+      "id": "8139995",
+      "slug": "israel-x-iran-ceasefire-continues-through-january-4-2027",
+      "question": "Israel x Iran ceasefire continues through January 4, 2027?",
+      "end_date": "2027-01-05",
+      "yes_prob": 0.675,
+      "volume_24h_usd": 150639.77,
+      "volume_total_usd": 218706.78,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -1695,87 +671,61 @@
           "evidence": "No explicit http(s) primary resolution source URL cited."
         }
       ],
-      "rule_sha256": "3a9dbf4041c73044b8742523055f0bc2e73e6dbbc3791e25dc3037a0cfcc1bbb",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-february-28-2027"
+      "rule_sha256": "cc2d89cb00a6f15ef2f68fd4deb0a757d01144dbae97d54e928cf1bc2c2c44ae",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-4-2027"
     },
     {
-      "id": "561979",
-      "slug": "will-ron-desantis-win-the-2028-republican-presidential-nomination",
-      "question": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.1065,
-      "volume_24h_usd": 86015.38,
-      "volume_total_usd": 17776835.17,
-      "safety_score": 72,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "97e5710d4e0f7f44bffac9cfb0bba34e6d1c8e66f3e5ff9bd3234355f93aefe2",
-      "url": "https://polymarket.com/event/will-ron-desantis-win-the-2028-republican-presidential-nomination"
-    },
-    {
-      "id": "561239",
-      "slug": "will-kamala-harris-win-the-2028-us-presidential-election",
-      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.033,
-      "volume_24h_usd": 85489.31,
-      "volume_total_usd": 10503192.9,
-      "safety_score": 72,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
-        }
-      ],
-      "rule_sha256": "6737c9476dea13f7beda529b280552aaab58b229bbddb2d20e6779682de501de",
-      "url": "https://polymarket.com/event/will-kamala-harris-win-the-2028-us-presidential-election"
-    },
-    {
-      "id": "7277658",
-      "slug": "b300-average-rental-price-in-january-2027-above-9pt00",
-      "question": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-      "end_date": "2027-02-01",
-      "yes_prob": 0.725,
-      "volume_24h_usd": 79617.89,
-      "volume_total_usd": 157418.46,
-      "safety_score": 100,
+      "id": "8039294",
+      "slug": "bitcoin-above-48k-on-january-1-2027",
+      "question": "Will the price of Bitcoin be above $48,000 on January 1?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 150267.82,
+      "volume_total_usd": 227437.49,
+      "safety_score": 90,
       "grade": "A",
       "dispute_risk": "low",
-      "flags_count": 0,
-      "flags": [],
-      "rule_sha256": "ac2f3a7251fbd41dbf39039fd522313902e98e1e29ff1bc9bdcdd921d995e6a3",
-      "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-9pt00"
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "NUMERIC_BOUNDARY_GAP",
+          "severity": "medium",
+          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
+        }
+      ],
+      "rule_sha256": "a93ae0fc899c7fd935404f638a3df468ffc53f4cd78ead418d0fa819c467fe50",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-1-2027"
+    },
+    {
+      "id": "3215012",
+      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "end_date": "2027-01-28",
+      "yes_prob": 0.075,
+      "volume_24h_usd": 142779.49,
+      "volume_total_usd": 7349580.53,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "984a982c8cc00b1f63a7dd8c922fa757a793414755244fb8a540e6eb068e76ed",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     },
     {
       "id": "7669610",
       "slug": "israel-x-iran-ceasefire-continues-through-january-31-2027",
       "question": "Israel x Iran ceasefire continues through January 31, 2027?",
       "end_date": "2027-02-01",
-      "yes_prob": 0.5,
-      "volume_24h_usd": 78534.65,
-      "volume_total_usd": 618545.4,
+      "yes_prob": 0.455,
+      "volume_24h_usd": 139778.09,
+      "volume_total_usd": 758323.49,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -1801,13 +751,13 @@
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-31-2027"
     },
     {
-      "id": "8102653",
-      "slug": "us-x-cuba-effective-ceasefire-continues-through-december-30-2026",
-      "question": "US x Cuba effective ceasefire continues through December 30, 2026?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.995,
-      "volume_24h_usd": 78314.25,
-      "volume_total_usd": 321834.93,
+      "id": "5998481",
+      "slug": "russia-x-ukraine-ceasefire-by-march-31-2027",
+      "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+      "end_date": "2027-04-01",
+      "yes_prob": 0.095,
+      "volume_24h_usd": 139614.4,
+      "volume_total_usd": 936255.41,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -1816,12 +766,12 @@
         {
           "code": "AMBIGUOUS_REPORTING",
           "severity": "high",
-          "evidence": "ed States and Cuba and a consensus of credible reporting."
+          "evidence": "ntries or confirmed by a consensus of credible reporting to have been mutually agreed by bo"
         },
         {
           "code": "VAGUE_THRESHOLD",
           "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
+          "evidence": "ained in effect for only approximately 7 days before wide-scale fighting"
         },
         {
           "code": "MISSING_PRIMARY_URL",
@@ -1829,88 +779,17 @@
           "evidence": "No explicit http(s) primary resolution source URL cited."
         }
       ],
-      "rule_sha256": "608a03a24be958d691428c88b8ec221fa5dcb274c97da2b6872de7f56498fc55",
-      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-december-30-2026"
+      "rule_sha256": "fa8de51fa9a2a14291360a8d91147ebbaa5c1cb9d2551b8f3ce4382a3803c33d",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-march-31-2027"
     },
     {
-      "id": "3128886",
-      "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-      "question": "US announces end of Iranian blockade by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0045,
-      "volume_24h_usd": 75898.66,
-      "volume_total_usd": 9041015.38,
-      "safety_score": 82,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "85f7710e0fb925704e628be0cb0257c5e2d3f0b65e9caaed23cb659f813a7d9a",
-      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857"
-    },
-    {
-      "id": "1105744",
-      "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.9985,
-      "volume_24h_usd": 74738.5,
-      "volume_total_usd": 7450008.66,
-      "safety_score": 70,
-      "grade": "B",
-      "dispute_risk": "low",
-      "flags_count": 2,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "mation from the UN and a consensus of credible reporting may be used.   Note: this market i"
-        },
-        {
-          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
-          "severity": "high",
-          "evidence": "Volume $7,450,009 combined with ambiguous resolution language."
-        }
-      ],
-      "rule_sha256": "3243f31265a00344c21e17fcd4d9d005f0e183a53b5cc1743a11cf4ee850eb4f",
-      "url": "https://polymarket.com/event/will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026"
-    },
-    {
-      "id": "8024361",
-      "slug": "ethereum-above-1600-on-december-31-2026",
-      "question": "Will the price of Ethereum be above $1,600 on December 31?",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.0065,
-      "volume_24h_usd": 74037.79,
-      "volume_total_usd": 76673.97,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "82d09c61c0b0f4f40a1a24da1cc1077d9e51ac90f1a895299ff8bfd725835be1",
-      "url": "https://polymarket.com/event/ethereum-above-1600-on-december-31-2026"
-    },
-    {
-      "id": "559703",
-      "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+      "id": "561974",
+      "slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
+      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
       "end_date": "2028-11-08",
-      "yes_prob": 0.008,
-      "volume_24h_usd": 73563.0,
-      "volume_total_usd": 4094410.57,
+      "yes_prob": 0.3475,
+      "volume_24h_usd": 134375.42,
+      "volume_total_usd": 18735618.99,
       "safety_score": 72,
       "grade": "B",
       "dispute_risk": "low",
@@ -1927,87 +806,87 @@
           "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
         }
       ],
-      "rule_sha256": "3e1113bce140c94b4cc8882bd0636b702909304152ad69c52d848f836d3485d3",
-      "url": "https://polymarket.com/event/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination"
+      "rule_sha256": "1b913527329b1ea14f0876106b615f79fca512d5692fb9dd4ebd1905cc823c05",
+      "url": "https://polymarket.com/event/will-jd-vance-win-the-2028-republican-presidential-nomination"
     },
     {
-      "id": "8039294",
-      "slug": "bitcoin-above-48k-on-january-1-2027",
-      "question": "Will the price of Bitcoin be above $48,000 on January 1?",
+      "id": "8141946",
+      "slug": "btc-updown-1d-1798736400",
+      "question": "Bitcoin Up or Down on January 1?",
       "end_date": "2027-01-01",
-      "yes_prob": 0.814,
-      "volume_24h_usd": 73502.61,
-      "volume_total_usd": 77169.66,
-      "safety_score": 90,
-      "grade": "A",
-      "dispute_risk": "low",
-      "flags_count": 1,
-      "flags": [
-        {
-          "code": "NUMERIC_BOUNDARY_GAP",
-          "severity": "medium",
-          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
-        }
-      ],
-      "rule_sha256": "a93ae0fc899c7fd935404f638a3df468ffc53f4cd78ead418d0fa819c467fe50",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-1-2027"
-    },
-    {
-      "id": "8102656",
-      "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-      "question": "US x Cuba effective ceasefire continues through January 31, 2027?",
-      "end_date": "2027-02-01",
-      "yes_prob": 0.565,
-      "volume_24h_usd": 72786.15,
-      "volume_total_usd": 225137.95,
-      "safety_score": 47,
-      "grade": "D",
-      "dispute_risk": "high",
-      "flags_count": 3,
-      "flags": [
-        {
-          "code": "AMBIGUOUS_REPORTING",
-          "severity": "high",
-          "evidence": "ed States and Cuba and a consensus of credible reporting."
-        },
-        {
-          "code": "VAGUE_THRESHOLD",
-          "severity": "medium",
-          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
-        },
-        {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        }
-      ],
-      "rule_sha256": "b99ca594163d230ef4a2478ad87808f41e96e777021e65869fe02260f6b5a261",
-      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-january-31-2027"
-    },
-    {
-      "id": "1339768",
-      "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "end_date": "2027-01-01",
-      "yes_prob": 0.0025,
-      "volume_24h_usd": 71825.08,
-      "volume_total_usd": 9661375.25,
+      "yes_prob": 0.205,
+      "volume_24h_usd": 129443.05,
+      "volume_total_usd": 129573.05,
       "safety_score": 100,
       "grade": "A",
       "dispute_risk": "low",
       "flags_count": 0,
       "flags": [],
-      "rule_sha256": "d1bcbd263a0ba6a3031a5d11e838c1b834bfe53169baa1d74e072a7bbde53705",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
+      "rule_sha256": "a2331f04af192fa04f171fcb7687e7e849d0e1aeee076e194fb4a02aed7a0442",
+      "url": "https://polymarket.com/event/btc-updown-1d-1798736400"
     },
     {
-      "id": "8141732",
-      "slug": "btc-updown-5m-1798736100",
-      "question": "Bitcoin Up or Down - December 31, 11:55AM-12:00PM ET",
-      "end_date": "2026-12-31",
-      "yes_prob": 0.995,
-      "volume_24h_usd": 71216.41,
-      "volume_total_usd": 71216.41,
+      "id": "2243321",
+      "slug": "will-phoenix-suns-win-the-2027-nba-finals",
+      "question": "Will Phoenix Suns win the 2027 NBA Finals?",
+      "end_date": "2027-07-01",
+      "yes_prob": 0.0035,
+      "volume_24h_usd": 129155.85,
+      "volume_total_usd": 2172098.45,
+      "safety_score": 52,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "from the NBA: however a consensus of credible reporting may also be used."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $2,172,098 combined with ambiguous resolution language."
+        }
+      ],
+      "rule_sha256": "265b0fe1711de3df4ad0d60c03677facc9e87ec6501af5d96acc26f97add1eec",
+      "url": "https://polymarket.com/event/will-phoenix-suns-win-the-2027-nba-finals"
+    },
+    {
+      "id": "8149081",
+      "slug": "pdcdarts-anderso-smit-2027-01-01",
+      "question": "PDC World Championship: Gary Anderson vs Ross Smith",
+      "end_date": "2027-01-08",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 121337.01,
+      "volume_total_usd": 121814.02,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "PDC, including pdc.tv. A consensus of credible reporting may also be used.  Recognizable ab"
+        }
+      ],
+      "rule_sha256": "585deef2ddaf0fe55c66f11901ac3c00867cb671b5de6a7ee874f6c9c8099ec4",
+      "url": "https://polymarket.com/event/pdcdarts-anderso-smit-2027-01-01"
+    },
+    {
+      "id": "3215010",
+      "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "end_date": "2027-01-28",
+      "yes_prob": 0.0035,
+      "volume_24h_usd": 120119.03,
+      "volume_total_usd": 5476439.64,
       "safety_score": 90,
       "grade": "A",
       "dispute_risk": "low",
@@ -2019,48 +898,97 @@
           "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
         }
       ],
-      "rule_sha256": "680c6b393150cadd43f1ed34207dd7a9e75154c8fb787e96638f6a0251d0f3e2",
-      "url": "https://polymarket.com/event/btc-updown-5m-1798736100"
+      "rule_sha256": "9f85f8f8118bb6f0e99d345fcc6fb9f6e87b0936ee5165e8adcc9ef2b6f29a8c",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503"
     },
     {
-      "id": "561988",
-      "slug": "will-josh-hawley-win-the-2028-republican-presidential-nomination",
-      "question": "Will Josh Hawley win the 2028 Republican presidential nomination?",
-      "end_date": "2028-11-08",
-      "yes_prob": 0.0145,
-      "volume_24h_usd": 70060.04,
-      "volume_total_usd": 21395861.14,
-      "safety_score": 72,
+      "id": "8091270",
+      "slug": "elc-sot-car-2027-01-01-sot",
+      "question": "Will Southampton FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 119397.16,
+      "volume_total_usd": 133879.78,
+      "safety_score": 80,
       "grade": "B",
       "dispute_risk": "low",
-      "flags_count": 2,
+      "flags_count": 1,
       "flags": [
         {
-          "code": "MISSING_PRIMARY_URL",
-          "severity": "medium",
-          "evidence": "No explicit http(s) primary resolution source URL cited."
-        },
-        {
-          "code": "MISSING_TIMEZONE_CUTOFF",
-          "severity": "low",
-          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
         }
       ],
-      "rule_sha256": "3ba79f8f2fa63e41fa646d5bad8a51ff1f600a32bf15a5326303923178b60a3b",
-      "url": "https://polymarket.com/event/will-josh-hawley-win-the-2028-republican-presidential-nomination"
+      "rule_sha256": "2866cb30be6f628746a649cca95791852ef4fdeb3977aae1aaeadc0f107531c2",
+      "url": "https://polymarket.com/event/elc-sot-car-2027-01-01-sot"
     },
     {
-      "id": "4713962",
-      "slug": "russia-military-action-against-eu-country-by-december-31-2026",
-      "question": "Russia military action against an EU country by December 31, 2026?",
+      "id": "7978158",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-400-419",
+      "question": "Will Elon Musk post 400-419 tweets from December 25 to January 1, 2027?",
       "end_date": "2027-01-01",
-      "yes_prob": 0.014,
-      "volume_24h_usd": 69959.72,
-      "volume_total_usd": 3654398.28,
-      "safety_score": 37,
-      "grade": "F",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 118191.81,
+      "volume_total_usd": 196950.44,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "99c7548026714490448661ed362cccb4a84a7b30b3b520cecaac4570cc0b381c",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-400-419"
+    },
+    {
+      "id": "2176270",
+      "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+      "question": "Strait of Hormuz traffic returns to normal by December 31?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 116363.13,
+      "volume_total_usd": 20149906.17,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "b25a661cbae11e2cb6832d4f44e4683ebaa398094c3ed8f83c572cfd346f89e1",
+      "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31"
+    },
+    {
+      "id": "8091288",
+      "slug": "elc-bir-por-2027-01-01-bir",
+      "question": "Will Birmingham City FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.905,
+      "volume_24h_usd": 115200.87,
+      "volume_total_usd": 115205.22,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "3ea09982268511dbfa055e025a6bf8eded8845321e97260053ddab39f8f10b20",
+      "url": "https://polymarket.com/event/elc-bir-por-2027-01-01-bir"
+    },
+    {
+      "id": "5203096",
+      "slug": "russia-military-action-against-an-eu-country-by-december-31-2027",
+      "question": "Russia military action against an EU country by December 31, 2027?",
+      "end_date": "2028-01-01",
+      "yes_prob": 0.335,
+      "volume_24h_usd": 111252.18,
+      "volume_total_usd": 379659.26,
+      "safety_score": 47,
+      "grade": "D",
       "dispute_risk": "high",
-      "flags_count": 4,
+      "flags_count": 3,
       "flags": [
         {
           "code": "AMBIGUOUS_REPORTING",
@@ -2076,24 +1004,349 @@
           "code": "MISSING_PRIMARY_URL",
           "severity": "medium",
           "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "9924f186247436433236f8551996e78b6e0d874379745fe1a2fb226263fdca92",
+      "url": "https://polymarket.com/event/russia-military-action-against-an-eu-country-by-december-31-2027"
+    },
+    {
+      "id": "2772191",
+      "slug": "will-club-brugge-win-the-2026-27-uefa-champions-league-championship-20260701202025575",
+      "question": "Will Club Brugge win the 2026-27 UEFA Champions League Championship?",
+      "end_date": "2027-06-20",
+      "yes_prob": 0.0015,
+      "volume_24h_usd": 110510.0,
+      "volume_total_usd": 1067769.89,
+      "safety_score": 52,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "pions League; however, a consensus of credible reporting may also be used."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
         },
         {
           "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
           "severity": "high",
-          "evidence": "Volume $3,654,398 combined with ambiguous resolution language."
+          "evidence": "Volume $1,067,770 combined with ambiguous resolution language."
         }
       ],
-      "rule_sha256": "c1bb748851788665536c07e7f2e7e51e988fbcd65d000fa047e603b7a3d7fc88",
-      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026"
+      "rule_sha256": "7962618191f12521884a8c9ed62b23a421592fa1046e3eb597de26273c78a6cb",
+      "url": "https://polymarket.com/event/will-club-brugge-win-the-2026-27-uefa-champions-league-championship-20260701202025575"
+    },
+    {
+      "id": "561975",
+      "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
+      "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+      "end_date": "2028-11-08",
+      "yes_prob": 0.2375,
+      "volume_24h_usd": 107344.39,
+      "volume_total_usd": 13592837.41,
+      "safety_score": 72,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "bbdfa8cd016e7a17975623fef5831b4b01baa081b56f26fe40c50c42569a67b0",
+      "url": "https://polymarket.com/event/will-marco-rubio-win-the-2028-republican-presidential-nomination"
+    },
+    {
+      "id": "6992295",
+      "slug": "next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026",
+      "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0805,
+      "volume_24h_usd": 104785.87,
+      "volume_total_usd": 292886.22,
+      "safety_score": 62,
+      "grade": "C",
+      "dispute_risk": "medium",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "Russia and Ukraine and a consensus of credible reporting."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "93c7d290fda2bd286a3f9e782bfcd07d0a7289e2a7800a689e9ebb19b221afe2",
+      "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026"
+    },
+    {
+      "id": "7826626",
+      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+      "question": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+      "end_date": "2027-04-01",
+      "yes_prob": 0.065,
+      "volume_24h_usd": 103758.57,
+      "volume_total_usd": 491042.84,
+      "safety_score": 62,
+      "grade": "C",
+      "dispute_risk": "medium",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "he U.S. government and a consensus of credible reporting."
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "70ffbf81b285a300732dcd84fe4a8597a32960e70fd868934ced4157fe35e08c",
+      "url": "https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027"
+    },
+    {
+      "id": "8091276",
+      "slug": "elc-bri-whu-2027-01-01-bri",
+      "question": "Will Bristol City FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 103258.53,
+      "volume_total_usd": 103353.06,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "aa7e1351d3854b20732f9800a61c5363c6f70b914742f7a000061cf8d93b55f7",
+      "url": "https://polymarket.com/event/elc-bri-whu-2027-01-01-bri"
+    },
+    {
+      "id": "3215014",
+      "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "end_date": "2027-01-28",
+      "yes_prob": 0.0085,
+      "volume_24h_usd": 103020.56,
+      "volume_total_usd": 5434338.28,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "2e25f79e5524bf24f4c3acce72a99c9c88220e872102a501e6d0f50e21f2024e",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
+    },
+    {
+      "id": "8113831",
+      "slug": "israel-x-iran-ceasefire-continues-through-january-5-2027",
+      "question": "Israel x Iran ceasefire continues through January 5, 2027?",
+      "end_date": "2027-01-06",
+      "yes_prob": 0.65,
+      "volume_24h_usd": 101047.87,
+      "volume_total_usd": 227812.6,
+      "safety_score": 47,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "of Israel and Iran and a consensus of credible reporting."
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "claimed by and under the de facto control of the relevant country as"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "ed1c392d24b9f8292196c3960c0069220c8683f1b23bd0c23daf1cdc21fcf4b4",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-5-2027"
+    },
+    {
+      "id": "8091285",
+      "slug": "elc-mid-pne-2027-01-01-mid",
+      "question": "Will Middlesbrough FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 98755.29,
+      "volume_total_usd": 99240.12,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "f363676b5ab5f4714275a1ce279b3c5301635f992dc25706511aa91d3e16de73",
+      "url": "https://polymarket.com/event/elc-mid-pne-2027-01-01-mid"
+    },
+    {
+      "id": "7182826",
+      "slug": "will-the-iranian-regime-fall-by-march-31-2027",
+      "question": "Will the Iranian regime fall by March 31, 2027?",
+      "end_date": "2027-04-01",
+      "yes_prob": 0.045,
+      "volume_24h_usd": 95470.69,
+      "volume_total_usd": 418823.02,
+      "safety_score": 47,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "olution source will be a consensus of credible reporting."
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "system or otherwise lost de facto power over a majority of the popul"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "0ad8636bfd78d0bb06bba2b27697f94ef251731e7a8aa895700c12356ade5d84",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-march-31-2027"
+    },
+    {
+      "id": "7155713",
+      "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
+      "question": "US announces end of Iranian blockade by January 31, 2027?",
+      "end_date": "2027-02-01",
+      "yes_prob": 0.075,
+      "volume_24h_usd": 93088.25,
+      "volume_total_usd": 787643.37,
+      "safety_score": 82,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "b54cc90b10b44613cc3f5c270cf4ee9a554bf40532e55a6b43a730e67e3490d4",
+      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-january-31-2027"
+    },
+    {
+      "id": "7278009",
+      "slug": "h100-average-rental-price-in-january-2027-above-2pt50",
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+      "end_date": "2027-02-01",
+      "yes_prob": 0.765,
+      "volume_24h_usd": 87190.23,
+      "volume_total_usd": 307788.32,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "5354422768996e4b22471b5ea2240dcad4f67c4ac047a307e040542a8f25f462",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt50"
+    },
+    {
+      "id": "559656",
+      "slug": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
+      "question": "Will Wes Moore win the 2028 Democratic presidential nomination?",
+      "end_date": "2028-11-08",
+      "yes_prob": 0.022,
+      "volume_24h_usd": 86480.8,
+      "volume_total_usd": 19233702.5,
+      "safety_score": 72,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 2,
+      "flags": [
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "f791355ac8c12c22b733147cd5b989e2db951350ab713a3bcc3c31000d43295b",
+      "url": "https://polymarket.com/event/will-wes-moore-win-the-2028-democratic-presidential-nomination-714"
+    },
+    {
+      "id": "8091287",
+      "slug": "elc-mid-pne-2027-01-01-pne",
+      "question": "Will Preston North End FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 82530.66,
+      "volume_total_usd": 83800.69,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "77af2a4a33e2be25fdd6b83df11b4730ddda7b09cf1bcca96b83d6a7a5898380",
+      "url": "https://polymarket.com/event/elc-mid-pne-2027-01-01-pne"
     },
     {
       "id": "8123291",
       "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
       "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
       "end_date": "2027-01-06",
-      "yes_prob": 0.775,
-      "volume_24h_usd": 69553.01,
-      "volume_total_usd": 148155.43,
+      "yes_prob": 0.885,
+      "volume_24h_usd": 80314.96,
+      "volume_total_usd": 228470.39,
       "safety_score": 47,
       "grade": "D",
       "dispute_risk": "high",
@@ -2117,6 +1370,599 @@
       ],
       "rule_sha256": "f146c0e00fcc70311153b79c1c2b3b81cb5799e954cd4d908ef3b15ad158ce11",
       "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-january-5-2027"
+    },
+    {
+      "id": "7559111",
+      "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+      "end_date": "2027-07-01",
+      "yes_prob": 0.175,
+      "volume_24h_usd": 79998.18,
+      "volume_total_usd": 1787887.03,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "9ce3f76edbc86974b8e2b8134f2eff1258af010bb85e0b0ddb0856ae8b2b7626",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027"
+    },
+    {
+      "id": "7987396",
+      "slug": "will-trump-veto-the-chip-export-bill",
+      "question": "Will Trump veto the chip export bill?",
+      "end_date": "2027-04-01",
+      "yes_prob": 0.0275,
+      "volume_24h_usd": 78469.29,
+      "volume_total_usd": 779053.47,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "White House; however, a consensus of credible reporting may also be used."
+        }
+      ],
+      "rule_sha256": "c6df093e194ce7bf88aa63bc85f0aba0c3367c0dca90c1965c6c840efb16dc78",
+      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill"
+    },
+    {
+      "id": "679028",
+      "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "end_date": "2027-04-19",
+      "yes_prob": 0.0575,
+      "volume_24h_usd": 77146.73,
+      "volume_total_usd": 6393525.26,
+      "safety_score": 58,
+      "grade": "C",
+      "dispute_risk": "medium",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ection as indicated by a consensus of credible reporting. If there is ambiguity, this marke"
+        },
+        {
+          "code": "SUBJECTIVE_EVENT",
+          "severity": "medium",
+          "evidence": "al election is currently expected to be held around April 2027.  This mark"
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $6,393,525 combined with ambiguous resolution language."
+        }
+      ],
+      "rule_sha256": "13bbdaa89f40af3411d5187685341d719cdcc6a1fa518eb0d2de0837e16b9ebe",
+      "url": "https://polymarket.com/event/will-franois-hollande-win-the-2027-french-presidential-election"
+    },
+    {
+      "id": "7908837",
+      "slug": "nba-orl-det-2027-01-01",
+      "question": "Magic vs. Pistons",
+      "end_date": "2027-01-02",
+      "yes_prob": 0.295,
+      "volume_24h_usd": 75375.61,
+      "volume_total_usd": 96403.22,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ial NBA.com box score. A consensus of credible reporting may also be used.  Recognizable ab"
+        }
+      ],
+      "rule_sha256": "c89fd575768feb438310df70f805d70fc0c31125b5c829bdfb2d71e17a6666d5",
+      "url": "https://polymarket.com/event/nba-orl-det-2027-01-01"
+    },
+    {
+      "id": "8091294",
+      "slug": "elc-swa-cha-2027-01-01-swa",
+      "question": "Will Swansea City AFC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 74794.49,
+      "volume_total_usd": 74835.13,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "42de8fb08f65dd4075521b778d0c51987f3cc855dd7e4f3807f3d326bb1dbebb",
+      "url": "https://polymarket.com/event/elc-swa-cha-2027-01-01-swa"
+    },
+    {
+      "id": "8039309",
+      "slug": "bitcoin-above-52k-on-january-1-2027",
+      "question": "Will the price of Bitcoin be above $52,000 on January 1?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 73891.51,
+      "volume_total_usd": 114666.23,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "NUMERIC_BOUNDARY_GAP",
+          "severity": "medium",
+          "evidence": "Numeric threshold in question lacks explicit rounding/tie-break wording."
+        }
+      ],
+      "rule_sha256": "5daf1f28c8c0296d1efdbc29c1304eb65ed72ff110b178af8d9c9f7ff5f91325",
+      "url": "https://polymarket.com/event/bitcoin-above-52k-on-january-1-2027"
+    },
+    {
+      "id": "8102654",
+      "slug": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+      "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9975,
+      "volume_24h_usd": 73447.14,
+      "volume_total_usd": 487101.62,
+      "safety_score": 47,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ed States and Cuba and a consensus of credible reporting."
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "claimed by and under the de facto control of Cuba as of market creat"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "49a061e5a21cfbc02eda5115c3387b9c26d0588106e518dc322151023d8f0180",
+      "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-december-31-2026"
+    },
+    {
+      "id": "8160430",
+      "slug": "elc-bri-whu-2027-01-01-total-2pt5",
+      "question": "Bristol City FC vs. West Ham United FC: O/U 2.5",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 73408.91,
+      "volume_total_usd": 73408.91,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "07daebe533fce5676db50a489c097e76bb77293a8a9c6ad91a128662d4855645",
+      "url": "https://polymarket.com/event/elc-bri-whu-2027-01-01-total-2pt5"
+    },
+    {
+      "id": "7978159",
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027-420-439",
+      "question": "Will Elon Musk post 420-439 tweets from December 25 to January 1, 2027?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 72227.26,
+      "volume_total_usd": 132706.2,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "be3291317af4457e55b1799c63208252f0ffaa08257fb53dd9de4059ad4bdefb",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027-420-439"
+    },
+    {
+      "id": "8094348",
+      "slug": "spl-nsr-hil-2027-01-01-hil",
+      "question": "Will Al Hilal Saudi Club win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.455,
+      "volume_24h_usd": 71540.14,
+      "volume_total_usd": 72329.95,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "5bb05c0068532d3da52dc4e78aca33a0eaeefe74948998096eafcc2b652564be",
+      "url": "https://polymarket.com/event/spl-nsr-hil-2027-01-01-hil"
+    },
+    {
+      "id": "3215011",
+      "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "end_date": "2027-01-28",
+      "yes_prob": 0.0025,
+      "volume_24h_usd": 69780.56,
+      "volume_total_usd": 6186524.87,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "27a75208e0d2ef4b7f35df3f9144ac45e6043d007f36e753b9eb36b94726286f",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504"
+    },
+    {
+      "id": "8049883",
+      "slug": "el1-rea-mkd-2027-01-01-total-1pt5",
+      "question": "Reading FC vs. Milton Keynes Dons FC: O/U 1.5",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 69616.49,
+      "volume_total_usd": 69773.32,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "07035feeb54f997507209544bb0f3c4b6a73234cc4d19d47d3a2025d75d3186e",
+      "url": "https://polymarket.com/event/el1-rea-mkd-2027-01-01-total-1pt5"
+    },
+    {
+      "id": "8094172",
+      "slug": "elon-musk-of-tweets-december-31-january-2-2027-240plus",
+      "question": "Will Elon Musk post 240+ tweets from December 31 to January 2, 2027?",
+      "end_date": "2027-01-02",
+      "yes_prob": 0.044,
+      "volume_24h_usd": 69430.58,
+      "volume_total_usd": 70272.04,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "3c180acd80f1c0c4aada5a0be735ca55c7b462c97d166b468c7bd17d96f3e1eb",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-31-january-2-2027-240plus"
+    },
+    {
+      "id": "8028157",
+      "slug": "epl-lee-eve-2027-01-01-eve",
+      "question": "Will Everton FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.205,
+      "volume_24h_usd": 68807.57,
+      "volume_total_usd": 72600.63,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "414eb272a4205ad9e949c2bd7791c99378f91b74f79f72a92872315a3ba1c3b6",
+      "url": "https://polymarket.com/event/epl-lee-eve-2027-01-01-eve"
+    },
+    {
+      "id": "8160244",
+      "slug": "elc-bir-por-2027-01-01-total-2pt5",
+      "question": "Birmingham City FC vs. Portsmouth FC: O/U 2.5",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.9995,
+      "volume_24h_usd": 68281.5,
+      "volume_total_usd": 68281.5,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "2cfec969fbd4bb27bada67a6171bc2e180bd90bb201221299af4bfa92ace525b",
+      "url": "https://polymarket.com/event/elc-bir-por-2027-01-01-total-2pt5"
+    },
+    {
+      "id": "8094346",
+      "slug": "spl-nsr-hil-2027-01-01-nsr",
+      "question": "Will Al Nassr Saudi Club win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.275,
+      "volume_24h_usd": 67168.75,
+      "volume_total_usd": 67727.29,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "d4a3ad7157a72daa998bffb7a3246c464803b104242c49f3e79b768dc7be79b4",
+      "url": "https://polymarket.com/event/spl-nsr-hil-2027-01-01-nsr"
+    },
+    {
+      "id": "7973075",
+      "slug": "cfb-iowa-nd-2027-01-01-spread-home-9pt5",
+      "question": "Spread: Notre Dame (-9.5)",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.565,
+      "volume_24h_usd": 65732.16,
+      "volume_total_usd": 77828.94,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "not be accounted for. A consensus of credible reporting may also be used.  Recognizable ab"
+        }
+      ],
+      "rule_sha256": "0069d37cbb402342992efc43eca724e3e01a05180b1f104a9ea26b912a7275a5",
+      "url": "https://polymarket.com/event/cfb-iowa-nd-2027-01-01-spread-home-9pt5"
+    },
+    {
+      "id": "8091272",
+      "slug": "elc-sot-car-2027-01-01-car",
+      "question": "Will Cardiff City FC win on 2027-01-01?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 63798.29,
+      "volume_total_usd": 66641.79,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "8b7b83ca0243476d079d4ba81b587bfe84f2055739029a57297ac083cfc6bff1",
+      "url": "https://polymarket.com/event/elc-sot-car-2027-01-01-car"
+    },
+    {
+      "id": "8161033",
+      "slug": "btc-updown-5m-1798822500",
+      "question": "Bitcoin Up or Down - January 1, 11:55AM-12:00PM ET",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.783,
+      "volume_24h_usd": 61544.45,
+      "volume_total_usd": 61544.45,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "56b02d1bd492530b9e981168d5b1cf2987e20db0ef45967bd0685d0eacaed67f",
+      "url": "https://polymarket.com/event/btc-updown-5m-1798822500"
+    },
+    {
+      "id": "8091277",
+      "slug": "elc-bri-whu-2027-01-01-draw",
+      "question": "Will Bristol City FC vs. West Ham United FC end in a draw?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 60747.91,
+      "volume_total_usd": 60765.06,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "6fcf221920af8daca0a5f6909f980abd860aaf1b542bc86b41c0993dc29b6e7a",
+      "url": "https://polymarket.com/event/elc-bri-whu-2027-01-01-draw"
+    },
+    {
+      "id": "8157574",
+      "slug": "btc-updown-4h-1798808400",
+      "question": "Bitcoin Up or Down - January 1, 8:00AM-12:00PM ET",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0045,
+      "volume_24h_usd": 60500.78,
+      "volume_total_usd": 60500.78,
+      "safety_score": 90,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "MISSING_TIMEZONE_CUTOFF",
+          "severity": "low",
+          "evidence": "No explicit UTC/ET/GMT or HH:MM cutoff specified in rules."
+        }
+      ],
+      "rule_sha256": "59e813f0ffd4d20951a9daa0ef542652e6961222d972e6c92381a0f12c73329a",
+      "url": "https://polymarket.com/event/btc-updown-4h-1798808400"
+    },
+    {
+      "id": "2264328",
+      "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
+      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.002,
+      "volume_24h_usd": 60315.51,
+      "volume_total_usd": 3975713.55,
+      "safety_score": 37,
+      "grade": "F",
+      "dispute_risk": "high",
+      "flags_count": 4,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ntries or confirmed by a consensus of credible reporting to have been mutually agreed by bo"
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "ained in effect for only approximately 7 days before wide-scale fighting"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        },
+        {
+          "code": "HIGH_STAKES_DISPUTE_EXPOSURE",
+          "severity": "high",
+          "evidence": "Volume $3,975,714 combined with ambiguous resolution language."
+        }
+      ],
+      "rule_sha256": "a6afc5e8a05248ea57568134e9390e44f3da25415a0c07b1272747a5ec2e5eef",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
+    },
+    {
+      "id": "7908861",
+      "slug": "nba-bos-uta-2027-01-01",
+      "question": "Celtics vs. Jazz",
+      "end_date": "2027-01-02",
+      "yes_prob": 0.765,
+      "volume_24h_usd": 60171.21,
+      "volume_total_usd": 61210.33,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "ial NBA.com box score. A consensus of credible reporting may also be used.  Recognizable ab"
+        }
+      ],
+      "rule_sha256": "9969919d8f97df0d80c675247b91b7f91d19ce3195367fd3e4f3bcfe7ac686d9",
+      "url": "https://polymarket.com/event/nba-bos-uta-2027-01-01"
+    },
+    {
+      "id": "7277665",
+      "slug": "b300-average-rental-price-in-february-2027-above-11pt00",
+      "question": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+      "end_date": "2027-03-01",
+      "yes_prob": 0.195,
+      "volume_24h_usd": 59778.15,
+      "volume_total_usd": 305780.48,
+      "safety_score": 100,
+      "grade": "A",
+      "dispute_risk": "low",
+      "flags_count": 0,
+      "flags": [],
+      "rule_sha256": "4b75967fe88eafb3aea6de415e4d16fe6bf5ee28f440ec61905a54ff3fc014d6",
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-february-2027-above-11pt00"
+    },
+    {
+      "id": "8160051",
+      "slug": "elc-der-bbr-2027-01-01-total-2pt5",
+      "question": "Derby County FC vs. Blackburn Rovers FC: O/U 2.5",
+      "end_date": "2027-01-01",
+      "yes_prob": 0.0005,
+      "volume_24h_usd": 57803.32,
+      "volume_total_usd": 57803.32,
+      "safety_score": 80,
+      "grade": "B",
+      "dispute_risk": "low",
+      "flags_count": 1,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "neither is available, a consensus of credible reporting may be used. Revisions to official"
+        }
+      ],
+      "rule_sha256": "5b0450f972266aad976bb5684d6b9b703710141ea04e0c9949b3ea7b1647d738",
+      "url": "https://polymarket.com/event/elc-der-bbr-2027-01-01-total-2pt5"
+    },
+    {
+      "id": "7675499",
+      "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
+      "question": "Israel x Iran ceasefire continues through February 28, 2027?",
+      "end_date": "2027-03-01",
+      "yes_prob": 0.39,
+      "volume_24h_usd": 57123.96,
+      "volume_total_usd": 386854.82,
+      "safety_score": 47,
+      "grade": "D",
+      "dispute_risk": "high",
+      "flags_count": 3,
+      "flags": [
+        {
+          "code": "AMBIGUOUS_REPORTING",
+          "severity": "high",
+          "evidence": "of Israel and Iran and a consensus of credible reporting."
+        },
+        {
+          "code": "VAGUE_THRESHOLD",
+          "severity": "medium",
+          "evidence": "claimed by and under the de facto control of the relevant country as"
+        },
+        {
+          "code": "MISSING_PRIMARY_URL",
+          "severity": "medium",
+          "evidence": "No explicit http(s) primary resolution source URL cited."
+        }
+      ],
+      "rule_sha256": "3a9dbf4041c73044b8742523055f0bc2e73e6dbbc3791e25dc3037a0cfcc1bbb",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-february-28-2027"
     }
   ]
 }

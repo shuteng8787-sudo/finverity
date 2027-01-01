@@ -1,10 +1,10 @@
 {
   "schema_version": "finverity-b2-v1",
-  "generated_at": "2026-12-31T17:04:35Z",
-  "snapshot_sha256": "00ae952ce487dd469d7dad93e665b9d1c11a94fe1f930b595c9289bbe1d69470",
+  "generated_at": "2027-01-01T17:03:01Z",
+  "snapshot_sha256": "0614108319bd1129199c248cc8fd8ae4a5bd9f9b1e9c1246c23195a8be527b4e",
   "hkex_count": 80,
   "hkex_buyback_count": 5,
-  "sec_form4_total": 1112,
+  "sec_form4_total": 1374,
   "sec_clusters_count": 40,
   "errors": [],
   "hkex_filings": [
@@ -731,91 +731,133 @@
   ],
   "sec_form4_clusters": [
     {
+      "issuer": "AMKOR TECHNOLOGY, INC.  (AMKR)  (CIK 0001047127)",
+      "form": "4",
+      "filing_count": 10,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Data Storage Corp  (DTST)  (CIK 0001419951)",
+      "form": "4",
+      "filing_count": 8,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "VERIZON COMMUNICATIONS INC  (VZ)  (CIK 0000732712)",
+      "form": "4",
+      "filing_count": 5,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "CapsoVision, Inc  (CV)  (CIK 0001378325)",
+      "form": "4",
+      "filing_count": 4,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "5E Advanced Materials, Inc.  (FEAM, FEAV)  (CIK 0001888654)",
+      "form": "4",
+      "filing_count": 4,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "MERCER INTERNATIONAL INC.  (MERCQ)  (CIK 0001333274)",
+      "form": "4",
+      "filing_count": 4,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "NORTHERN OIL & GAS, INC.  (NOG)  (CIK 0001104485)",
+      "form": "4",
+      "filing_count": 4,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Atlassian Corp  (TEAM)  (CIK 0001650372)",
+      "form": "4",
+      "filing_count": 4,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Newton Golf Company, Inc.  (NWTG)  (CIK 0001934245)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "OneSpan Inc.  (OSPN)  (CIK 0001044777)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
       "issuer": "PRICE T ROWE GROUP INC  (TROW)  (CIK 0001113169)",
       "form": "4",
-      "filing_count": 9,
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "NeoVolta Inc.  (NEOV, NEOVW)  (CIK 0001748137)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Gossamer Bio, Inc.  (GOSS)  (CIK 0001728117)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "APi Group Corp  (APG)  (CIK 0001796209)",
+      "form": "4",
+      "filing_count": 3,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "COGENT COMMUNICATIONS HOLDINGS, INC.  (CCOI)  (CIK 0001158324)",
+      "form": "4",
+      "filing_count": 2,
       "latest_file_date": "2026-12-31"
     },
     {
       "issuer": "Outlook Therapeutics, Inc.  (OTLK)  (CIK 0001649989)",
       "form": "4",
-      "filing_count": 7,
-      "latest_file_date": "2026-12-31"
-    },
-    {
-      "issuer": "Ambros Therapeutics, Inc.  (AMBX, HOWL)  (CIK 0001785530)",
-      "form": "4",
-      "filing_count": 6,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "CAMPBELL'S Co  (CPB)  (CIK 0000016732)",
-      "form": "4",
-      "filing_count": 5,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Lifeway Foods, Inc.  (LWAY)  (CIK 0000814586)",
-      "form": "4",
-      "filing_count": 3,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "INSEEGO CORP.  (INSG)  (CIK 0001022652)",
-      "form": "4",
-      "filing_count": 3,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "American Picture House Corp  (APHP)  (CIK 0001771995)",
-      "form": "4",
       "filing_count": 2,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "ZOOZ Strategy Ltd.  (ZOOZ, ZOOZW)  (CIK 0001992818)",
+      "issuer": "Surgery Partners, Inc.  (SGRY)  (CIK 0001638833)",
       "form": "4",
       "filing_count": 2,
       "latest_file_date": "2026-12-31"
-    },
-    {
-      "issuer": "NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-31"
-    },
-    {
-      "issuer": "FST Corp.  (KBSX, FSTWF)  (CIK 0002014254)",
-      "form": "4/A",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-31"
-    },
-    {
-      "issuer": "NCR Atleos Corp  (NATL)  (CIK 0001974138)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Grindr Inc.  (GRND)  (CIK 0001820144)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Calumet, Inc. /DE  (CLMT)  (CIK 0002013745)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Atlassian Corp  (TEAM)  (CIK 0001650372)",
-      "form": "4",
-      "filing_count": 2,
-      "latest_file_date": "2026-12-30"
     },
     {
       "issuer": "OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Lamb Weston Holdings, Inc.  (LW)  (CIK 0001679273)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Organogenesis Holdings Inc.  (ORGO)  (CIK 0001661181)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "BARRETT BUSINESS SERVICES INC  (BBSI)  (CIK 0000902791)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Walmart Inc.  (WMT)  (CIK 0000104169)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
@@ -827,7 +869,31 @@
       "latest_file_date": "2026-12-31"
     },
     {
+      "issuer": "OP Bancorp  (OPBK)  (CIK 0001722010)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Western Asset Diversified Income Fund (WDI)  (WDI)  (CIK 0001819559)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "ANALOG DEVICES INC  (ADI)  (CIK 0000006281)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
       "issuer": "Nayax Ltd.  (NYAX)  (CIK 0001901279)",
+      "form": "4",
+      "filing_count": 1,
+      "latest_file_date": "2026-12-31"
+    },
+    {
+      "issuer": "Blend Labs, Inc.  (BLND)  (CIK 0001855747)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
@@ -845,130 +911,64 @@
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "Construction Partners, Inc.  (ROAD)  (CIK 0001718227)",
+      "issuer": "AGNT, Inc.  (AGNT)  (CIK 0001495932)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "AgomAb Therapeutics NV  (AGMB)  (CIK 0002020932)",
+      "issuer": "FIRST KEYSTONE CORP  (FKYS)  (CIK 0000737875)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "17 Education & Technology Group Inc.  (YQ)  (CIK 0001821468)",
+      "issuer": "SailPoint, Inc.  (SAIL)  (CIK 0002030781)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "Nexxen International Ltd.  (NEXN)  (CIK 0001849396)",
+      "issuer": "Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "Cohen & Co Inc.  (COHN)  (CIK 0001270436)",
+      "issuer": "HALLIBURTON CO  (HAL)  (CIK 0000045012)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "AFLAC INC  (AFL)  (CIK 0000004977)",
+      "issuer": "Jackson Financial Inc.  (JXN, JXN-PA)  (CIK 0001822993)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "Amber International Holding Ltd  (AMBR)  (CIK 0001697818)",
+      "issuer": "Hilton Worldwide Holdings Inc.  (HLT)  (CIK 0001585689)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "H World Group Ltd  (HTHT, HWLDF)  (CIK 0001483994)",
+      "issuer": "MP Materials Corp. / DE  (MP)  (CIK 0001801368)",
       "form": "4",
       "filing_count": 1,
       "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "EchoStar CORP  (ECHO)  (CIK 0001415404)",
+      "issuer": "Adaptive Biotechnologies Corp  (ADPT)  (CIK 0001478320)",
       "form": "4",
       "filing_count": 1,
-      "latest_file_date": "2026-12-30"
+      "latest_file_date": "2026-12-31"
     },
     {
-      "issuer": "GAIA, INC  (GAIA)  (CIK 0001089872)",
+      "issuer": "El Pollo Loco Holdings, Inc.  (LOCO)  (CIK 0001606366)",
       "form": "4",
       "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Freenome, Inc.  (FRNM)  (CIK 0002017526)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "BayFirst Financial Corp.  (BAFN)  (CIK 0001649739)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "DROPBOX, INC.  (DBX)  (CIK 0001467623)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "LeonaBio, Inc.  (LONA)  (CIK 0001620463)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "SEALSQ Corp  (LAES)  (CIK 0001951222)",
-      "form": "4/A",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Expensify, Inc.  (EXFY)  (CIK 0001476840)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Criteo S.A.  (CRTO)  (CIK 0001576427)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "51Talk Online Education Group  (COE)  (CIK 0001659494)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "LEE ENTERPRISES, Inc  (LEE)  (CIK 0000058361)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
-    },
-    {
-      "issuer": "Crexendo, Inc.  (CXDO)  (CIK 0001075736)",
-      "form": "4",
-      "filing_count": 1,
-      "latest_file_date": "2026-12-30"
+      "latest_file_date": "2026-12-31"
     }
   ]
 }
