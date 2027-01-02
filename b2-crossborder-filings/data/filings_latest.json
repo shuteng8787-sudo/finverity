@@ -1,10 +1,11 @@
 {
   "schema_version": "finverity-b2-v1",
-  "generated_at": "2027-01-01T17:03:01Z",
+  "generated_at": "2027-01-02T17:03:17Z",
+  "date_cst": "2027-01-03",
   "snapshot_sha256": "0614108319bd1129199c248cc8fd8ae4a5bd9f9b1e9c1246c23195a8be527b4e",
   "hkex_count": 80,
   "hkex_buyback_count": 5,
-  "sec_form4_total": 1374,
+  "sec_form4_total": 959,
   "sec_clusters_count": 40,
   "errors": [],
   "hkex_filings": [

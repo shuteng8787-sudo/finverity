@@ -228,7 +228,9 @@ def run_collector() -> dict[str, Any]:
         raise RuntimeError(f"Both HKEX and SEC sources failed: {errors}")
 
     buyback_count = sum(1 for r in hkex_filings if r["category"] == "share_buyback_or_return")
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    date_cst = now_utc.astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
     payload_digest = hashlib.sha256(
         json.dumps({"hkex": hkex_filings, "sec": sec_clusters}, sort_keys=True, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
@@ -236,6 +238,7 @@ def run_collector() -> dict[str, Any]:
     snapshot = {
         "schema_version": "finverity-b2-v1",
         "generated_at": now_iso,
+        "date_cst": date_cst,
         "snapshot_sha256": payload_digest,
         "hkex_count": len(hkex_filings),
         "hkex_buyback_count": buyback_count,
@@ -251,7 +254,8 @@ def run_collector() -> dict[str, Any]:
     # Append-only Point-in-Time history index
     hist_path = DATA_DIR / "pit_history.jsonl"
     hist_row = {
-        "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "date": now_utc.strftime("%Y-%m-%d"),
+        "date_cst": date_cst,
         "generated_at": now_iso,
         "hkex_count": len(hkex_filings),
         "hkex_buyback_count": buyback_count,

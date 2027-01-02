@@ -13,7 +13,7 @@ import hashlib
 import html
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -186,6 +186,7 @@ def run_forecaster(max_items: int = 25) -> dict[str, Any]:
 
     now = datetime.now(timezone.utc)
     date_str = now.strftime("%Y-%m-%d")
+    date_cst = now.astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     ledger_path = DATA_DIR / "calibration_ledger.jsonl"
@@ -226,6 +227,7 @@ def run_forecaster(max_items: int = 25) -> dict[str, Any]:
     snapshot = {
         "schema_version": "finverity-b3-v1",
         "generated_at": now_iso,
+        "date_cst": date_cst,
         "metaculus_mode": "dry_run_ready",
         "today_count": len(today_forecasts),
         "new_commitments": len(new_rows),

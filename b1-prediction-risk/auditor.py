@@ -17,7 +17,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -242,11 +242,14 @@ def run_auditor(limit: int = 100) -> dict[str, Any]:
     audited.sort(key=lambda x: (-x["volume_24h_usd"], x["safety_score"]))
     high_risk = sum(1 for x in audited if x["grade"] in ("D", "F"))
     grade_a = sum(1 for x in audited if x["grade"] == "A")
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    date_cst = now_utc.astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 
     snapshot = {
         "schema_version": "finverity-b1-v1",
         "generated_at": now_iso,
+        "date_cst": date_cst,
         "source": "https://gamma-api.polymarket.com/markets",
         "total_audited": len(audited),
         "grade_a_count": grade_a,

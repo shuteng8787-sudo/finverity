@@ -16,7 +16,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -240,10 +240,13 @@ def run_oracle() -> dict[str, Any]:
     spikes = detect_yield_spikes(yd_raw.get("data", []) if isinstance(yd_raw, dict) else [])
     depeg_alerts = sum(1 for s in stablecoins if s["peg_grade"] in ("C", "F"))
 
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    date_cst = now_utc.astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
     snapshot = {
         "schema_version": "finverity-b4-v1",
         "generated_at": now_iso,
+        "date_cst": date_cst,
         "depeg_alerts_count": depeg_alerts,
         "stablecoins_count": len(stablecoins),
         "lending_count": len(lending),
